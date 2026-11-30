@@ -1,8 +1,8 @@
 name: Build, test and screenshots
 
 # On every push and by hand: runs the detection tests, builds HU-Suite-Plus.exe on Windows, checks the version inside
-# the exe, and takes screenshots of the real windows (home page in Italian and English, a module opened from the
-# suite, the question shown when the module is closed). Exe and screenshots are kept as artifacts of the run.
+# the exe, and takes screenshots of the real windows (home page in Italian and English, modules opened from the
+# suite, the question shown when a module is closed, the home page again after answering Yes). Exe and screenshots are kept as artifacts of the run.
 
 on:
   push:
@@ -96,11 +96,28 @@ jobs:
               Click $q "No"
               Start-Sleep -Seconds 3
             }
+            if ($lang -eq "en") {
+              # back to the home page: closing a module and answering Yes starts a new, clean instance
+              Click $w "Open Entry Plus"
+              $m = Find-Window "Entry Plus" 60
+              Start-Sleep -Seconds 8
+              Shot "4-module-entry-plus-$lang"
+              $m.GetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern).Close()
+              Start-Sleep -Seconds 3
+              $q = Find-Window "HU Suite Plus" 20
+              Click $q "Yes"
+              Start-Sleep -Seconds 12
+              $h = Find-Window "by DeathWalkeR" 30
+              if ($h -eq $null) { throw "home page not shown again" }
+              Shot "5-back-home-$lang"
+              Get-Process HU-Suite-Plus -ErrorAction SilentlyContinue | Stop-Process -Force
+            }
             if (-not $p.HasExited) { Stop-Process -Id $p.Id -Force }
             Start-Sleep -Seconds 2
           }
           Copy-Item (Join-Path $settings "logs\*.log") shots/ -ErrorAction SilentlyContinue
           Copy-Item (Join-Path $env:LOCALAPPDATA "NBT-Companion\logs\*.log") shots/ -ErrorAction SilentlyContinue
+          Copy-Item (Join-Path $env:LOCALAPPDATA "Entry-Plus\logs\*.log") shots/ -ErrorAction SilentlyContinue
 
       - uses: actions/upload-artifact@v4
         if: always()

@@ -118,6 +118,7 @@ namespace HuSuite
             form.FormClosed += (s, e) =>
             {
                 Log.Write(m.Name + " closed");
+                form.Hide();
                 DialogResult r = MessageBox.Show(
                     L.T("Tornare alla pagina iniziale di HU Suite Plus (per un'altra auto o un altro programma)?\n\nNo = chiudi HU Suite Plus.",
                         "Back to the home page of HU Suite Plus (for another car or another program)?\n\nNo = close HU Suite Plus."),

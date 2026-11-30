@@ -22,6 +22,8 @@ namespace HuSuite.UI
         private readonly Settings _settings;
         private readonly Func<ModuleSpec, bool> _open;
         private readonly System.Windows.Forms.Timer _timer = new System.Windows.Forms.Timer { Interval = DetectIntervalMs };
+        /// <summary>Log blocks written before the window exists: shown as soon as it does.</summary>
+        private readonly List<string> _early = new List<string>();
         private Detection? _last;
         private string _lastLogged = "";
         private volatile bool _detecting;
@@ -62,6 +64,19 @@ namespace HuSuite.UI
                 // default icon
             }
             Log.Line += OnLogLine;
+            HandleCreated += (s, e) =>
+            {
+                List<string> early;
+                lock (_early)
+                {
+                    early = new List<string>(_early);
+                    _early.Clear();
+                }
+                foreach (string block in early)
+                {
+                    OnLogLine(block);
+                }
+            };
             BuildUi();
             Log.Write(AppInfo.Name + " " + AppInfo.Version + " started. Complete log: " + Log.FilePath);
             foreach (ModuleSpec m in ModuleCatalog.All)
@@ -530,6 +545,14 @@ namespace HuSuite.UI
         {
             if (IsDisposed)
             {
+                return;
+            }
+            if (!IsHandleCreated)
+            {
+                lock (_early)
+                {
+                    _early.Add(block);
+                }
                 return;
             }
             if (InvokeRequired)
