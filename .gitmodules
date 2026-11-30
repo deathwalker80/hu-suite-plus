@@ -7,3 +7,6 @@
 [submodule "modules/entry-plus"]
 	path = modules/entry-plus
 	url = https://github.com/deathwalker80/entry-plus
+[submodule "modules/mgu-plus"]
+	path = modules/mgu-plus
+	url = https://github.com/deathwalker80/mgu-plus

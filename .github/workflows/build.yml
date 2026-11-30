@@ -2,7 +2,8 @@ name: Build, test and screenshots
 
 # On every push and by hand: runs the detection tests, builds HU-Suite-Plus.exe on Windows, checks the version inside
 # the exe, and takes screenshots of the real windows (home page in Italian and English, modules opened from the
-# suite, the question shown when a module is closed, the home page again after answering Yes). Exe and screenshots are kept as artifacts of the run.
+# suite - NBT Companion, MGU Plus, Entry Plus -, the question shown when a module is closed, the home page again after
+# answering Yes). Exe and screenshots are kept as artifacts of the run.
 
 on:
   push:
@@ -95,6 +96,20 @@ jobs:
               $q = Find-Window "HU Suite Plus" 20
               Click $q "No"
               Start-Sleep -Seconds 3
+              # "No" closed the suite: started again for MGU Plus
+              $p = Start-Process out/HU-Suite-Plus.exe -PassThru
+              $w = Find-Window "HU Suite Plus" 60
+              if ($w -eq $null) { throw "home page not shown again" }
+              Start-Sleep -Seconds 8
+              Click $w "Apri MGU Plus"
+              $m = Find-Window "MGU Plus" 60
+              Start-Sleep -Seconds 12
+              Shot "2b-module-mgu-plus-$lang"
+              $m.GetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern).Close()
+              Start-Sleep -Seconds 3
+              $q = Find-Window "HU Suite Plus" 20
+              Click $q "No"
+              Start-Sleep -Seconds 3
             }
             if ($lang -eq "en") {
               # back to the home page: closing a module and answering Yes starts a new, clean instance
@@ -118,6 +133,7 @@ jobs:
           Copy-Item (Join-Path $settings "logs\*.log") shots/ -ErrorAction SilentlyContinue
           Copy-Item (Join-Path $env:LOCALAPPDATA "NBT-Companion\logs\*.log") shots/ -ErrorAction SilentlyContinue
           Copy-Item (Join-Path $env:LOCALAPPDATA "Entry-Plus\logs\*.log") shots/ -ErrorAction SilentlyContinue
+          Copy-Item (Join-Path $env:LOCALAPPDATA "MGU-Plus\data\logs\*.log") shots/ -ErrorAction SilentlyContinue
 
       - uses: actions/upload-artifact@v4
         if: always()
