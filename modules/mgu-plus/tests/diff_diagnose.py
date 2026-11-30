@@ -15,7 +15,14 @@ import diagnose  # noqa: E402
 
 
 def strip(text):
-    return [l for l in text.replace('\r\n', '\n').split('\n') if not l.startswith('Quando:')]
+    # the time stamp, and the operating system's own words for a refused connection ("[Errno 111] Connection
+    # refused" in Python, "Connection refused 127.0.0.2:6801" in .NET): only that the line is there is compared
+    out = []
+    for l in text.replace('\r\n', '\n').split('\n'):
+        if l.startswith('Quando:'):
+            continue
+        out.append('ERRORE: <system message>' if l.startswith('ERRORE: ') else l)
+    return out
 
 
 def main():
