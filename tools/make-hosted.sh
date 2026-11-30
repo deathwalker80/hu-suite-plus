@@ -10,3 +10,4 @@ gen() {
 gen NbtEvo NbtCompanion "NBT Companion" deathwalker80/nbt-companion NBT-Companion.exe
 gen NbtClassic NbtClassic "NBT Companion Classic" deathwalker80/nbt-companion-classic NBT-Companion-Classic.exe
 gen Entry EntryPlus "Entry Plus" deathwalker80/entry-plus Entry-Plus.exe
+gen Mgu MguPlus "MGU Plus" deathwalker80/mgu-plus MGU-Plus.exe

@@ -20,6 +20,15 @@ namespace EntryPlus.Core
             public GhRelease Release { get; set; } = new GhRelease();
             public GhAsset Asset { get; set; } = new GhAsset();
             public Version Version { get; set; } = new Version(0, 0);
+
+            /// <summary>Pre-release (only MGU Plus shows it): never set inside the suite.</summary>
+            public bool Beta { get; set; }
+        }
+
+        /// <summary>Only MGU Plus reads it: inside the suite the version is the one the suite carries.</summary>
+        public static bool CurrentIsBeta
+        {
+            get { return false; }
         }
 
         public static Version? ParseVersion(string tag)

@@ -104,11 +104,17 @@ namespace HuSuite.UI
                 Name = "MGU Plus",
                 UnitsIt = "MGU iDrive 7 / iDrive 8 - BMW, MINI, Toyota",
                 UnitsEn = "MGU iDrive 7 / iDrive 8 - BMW, MINI, Toyota",
-                Version = "",
+                Version = AssemblyVersion(typeof(MguPlus.UI.MainForm).Assembly),
                 Repo = "deathwalker80/mgu-plus",
-                MutexName = "",
-                Create = null,
-                Logo = () => Resource(typeof(ModuleCatalog).Assembly, "MguPlus.png"),
+                MutexName = "MGU-Plus-DeathWalkeR",
+                Create = () => new MguPlus.UI.MainForm(),
+                SetEnglish = en =>
+                {
+                    MguPlus.Core.Settings s = MguPlus.Core.Settings.Load();
+                    s.Language = en ? "en" : "it";
+                    s.Save();
+                },
+                Logo = () => Resource(typeof(MguPlus.UI.MainForm).Assembly, "MguPlus.png"),
             },
         };
 

@@ -4,17 +4,18 @@ One Windows program (a single `.exe`, nothing to install) for people who work on
 head unit is connected with the ENET cable and opens the right program for it. It brings together DeathWalkeR's single
 apps, which stay available on their own for those who work only on their own car.
 
-**Status: 0.1.0, not tested in a car yet.** The detection was checked against MGU Plus's own parser (410 SVK answers,
-same result case by case) and against a simulated HSFZ gateway.
+**Status: 0.2.0, not tested in a car yet.** The detection was checked against MGU Plus's own parser (410 SVK answers,
+same result case by case) and against a simulated HSFZ gateway. MGU Plus 2.0.0 (C#) was checked against MGU Plus
+1.4.1 (Python) byte for byte and against a simulated MGU, see its repository.
 
 ## Modules
 
-| Module | Head units | In 0.1.0 | Source |
+| Module | Head units | In 0.2.0 | Source |
 |---|---|---|---|
 | NBT Companion | NBT EVO (ID4 / ID5 / ID6) - BMW, MINI, Toyota Supra | 1.2.0 | [deathwalker80/nbt-companion](https://github.com/deathwalker80/nbt-companion) |
 | NBT Companion Classic | Original NBT (2013-2016) - BMW, MINI | 1.0.0 | [deathwalker80/nbt-companion-classic](https://github.com/deathwalker80/nbt-companion-classic) |
 | Entry Plus | EntryNav2 / Entry Evo - BMW, MINI | 1.0.3 | [deathwalker80/entry-plus](https://github.com/deathwalker80/entry-plus) |
-| MGU Plus | MGU iDrive 7 / iDrive 8 | recognised, not in the suite yet: use [MGU Plus](https://github.com/deathwalker80/mgu-plus) | Python, being ported to C# |
+| MGU Plus | MGU iDrive 7 / iDrive 8 - BMW, MINI, Toyota | 2.0.0 | [deathwalker80/mgu-plus](https://github.com/deathwalker80/mgu-plus) |
 
 The modules are **not copies**: the suite repository holds the single apps as git submodules (`modules/`) at a fixed
 commit, and compiles their sources as they are. Only two files of each app are left out: `Program.cs` (the suite has its
@@ -74,7 +75,7 @@ PolyForm Noncommercial 1.0.0 (see `LICENSE.md`), like the single apps.
 # HU Suite Plus (italiano)
 
 Un solo programma Windows per chi lavora su piu' auto: legge che testata e' collegata col cavo ENET e apre il programma
-giusto (NBT Companion, NBT Companion Classic, Entry Plus; MGU Plus riconosciuta ma non ancora nella suite). Le app
+giusto (NBT Companion, NBT Companion Classic, Entry Plus, MGU Plus). Le app
 singole restano disponibili per chi lavora solo sulla propria auto. Il rilevamento e' in sola lettura: annuncio HSFZ
 (UDP 6811) e una sola lettura SVK (`22 F1 01`) per auto. Quello che la tabella non sa lo scegli tu, e la scelta viene
 ricordata su quel PC come proposta. Ogni lettura viene salvata in `Documenti\HU-Suite-Plus\units\`.
