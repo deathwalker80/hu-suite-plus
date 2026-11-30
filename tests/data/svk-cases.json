@@ -1,0 +1,5047 @@
+{
+ "svk": [
+  {
+   "payload": "62f1010100005f311e10020600003f360102030800004a111e1002",
+   "records": [
+    "HWEL 00005F31_030.016.002",
+    "BTLD 00003F36_001.002.003",
+    "SWFL 00004A11_030.016.002"
+   ],
+   "variant": {
+    "code": "id7",
+    "family": "id7",
+    "confidence": "sure",
+    "software": "001.002.003",
+    "it": "MGU iDrive 7 (MGU18, hardware 00005F31, software 001.002.003): variante impostata in automatico.",
+    "en": "MGU iDrive 7 (MGU18, hardware 00005F31, software 001.002.003): variant set automatically."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "62f10101000070000101010800004a11240000",
+   "records": [
+    "HWEL 00007000_001.001.001",
+    "SWFL 00004A11_036.000.000"
+   ],
+   "variant": {
+    "code": null,
+    "family": "id8",
+    "confidence": "partial",
+    "software": null,
+    "it": "MGU iDrive 8 (software ?): conferma tu se è BDC3 o BCP prima del flash.",
+    "en": "MGU iDrive 8 (software ?): confirm whether it is BDC3 or BCP before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101010000123401000006000012750203040800001111050607",
+   "records": [
+    "HWEL 00001234_001.000.000",
+    "BTLD 00001275_002.003.004",
+    "SWFL 00001111_005.006.007"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "002.003.004",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f10101000012340100000600001ffd0203040600001275020304",
+   "records": [
+    "HWEL 00001234_001.000.000",
+    "BTLD 00001FFD_002.003.004",
+    "BTLD 00001275_002.003.004"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "002.003.004",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f10101000022220909090600003333240101",
+   "records": [
+    "HWEL 00002222_009.009.009",
+    "BTLD 00003333_036.001.001"
+   ],
+   "variant": {
+    "code": null,
+    "family": "id8",
+    "confidence": "partial",
+    "software": "036.001.001",
+    "it": "MGU iDrive 8 (software 036.001.001): conferma tu se è BDC3 o BCP prima del flash.",
+    "en": "MGU iDrive 8 (software 036.001.001): confirm whether it is BDC3 or BCP before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101030000000101010101000000020202020600003f36030303",
+   "records": [
+    "HWEL 00000002_002.002.002",
+    "BTLD 00003F36_003.003.003"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "003.003.003",
+    "it": "MGU riconosciuta (hardware 00000002, software 003.003.003): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware 00000002, software 003.003.003): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "",
+   "error": "The SVK response is missing."
+  },
+  {
+   "payload": "0102030405",
+   "error": "The SVK response does not contain 62 F1 01."
+  },
+  {
+   "payload": "62f101ffffffffffffffffffffffffffffffffffffffff",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f10101020304",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "c187250d2562f1010100003f2a992e560d00005f313278af",
+   "records": [
+    "HWEL 00003F2A_153.046.086",
+    "SWFK 00005F31_050.120.175"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f10108000012756e66b00500005f328c42220d00003f2a4091150200001b7667d45d0900001275d5762720cdf44b866cec",
+   "records": [
+    "SWFL 00001275_110.102.176",
+    "CAFD 00005F32_140.066.034",
+    "SWFK 00003F2A_064.145.021"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800005f32665d1b0800003f2a7cb90a0300003f368e7bfb0300004a11e9ffbb0700001275fa9dd90300003f2adb02e30200009593a12ef40200003f2a65ecb30800005f32a69f430d00005f316e6afa",
+   "records": [
+    "SWFL 00005F32_102.093.027",
+    "SWFL 00003F2A_124.185.010",
+    "SWFL 00005F32_166.159.067",
+    "SWFK 00005F31_110.106.250"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010700003f365e75140700004a11f0d4810700005f31c8107c0900003f2a9fff080300003f2ac6b8310d00001ffd6616620d00003f2ad93b160700003f2aac8c03cff82d",
+   "records": [
+    "SWFK 00001FFD_102.022.098",
+    "SWFK 00003F2A_217.059.022"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "617189647362f1010200004a1188f7540800001ffd8a20951b",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "831c90934f62f10101000019ccedef5a0900002de84ea506",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "371762f1010d00004a11f7ad0e",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "97e93a74aa62f1010600005f327401c00100001ffd9e0db4090000127523409f0100009a88f3cd570200001275a224830500004a1116a0c4",
+   "records": [
+    "BTLD 00005F32_116.001.192",
+    "HWEL 00001FFD_158.013.180",
+    "HWEL 00009A88_243.205.087",
+    "CAFD 00004A11_022.160.196"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "116.001.192",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "f33362f1010300003f2aa7d87d0100001ffde57a8e0900001ffd11ba020300001275396c0a0d00005f3203c26ee6",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "bd0662f1010300005f32dd058d0200005f32231ded020000a0297693760200003f3625460e0800004a11615b0b0700005f32bd33070800003f3680317d0900005f327d98d50d00003f2a668369bc",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "6491174b8362f1017f8bfcd3c10640e1d55e5a50c487b29493e10215",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "1862f101020000bbe64ecebb0d00005f3140a1d6c25ddb",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010100001ffd4568750d00001275b539f10d00005f31d4bef10200003f36a0252a0200005f323205e3030000127552fd9f0500007b3a7dc5750100005f3146138a0500005f3213dd3d0200001ffdbeceb0d025af",
+   "records": [
+    "HWEL 00001FFD_069.104.117",
+    "SWFK 00001275_181.057.241",
+    "SWFK 00005F31_212.190.241",
+    "CAFD 00007B3A_125.197.117",
+    "HWEL 00005F31_070.019.138",
+    "CAFD 00005F32_019.221.061"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f10182b27beb9b4801b97c4bd919270d2ab40fc8772922e319173f4c6826331bbcf483d7ab5d916f191a7b39",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "7bfe62f101",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010600003f36c5a7c493",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010100005f319de197",
+   "records": [
+    "HWEL 00005F31_157.225.151"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "df62f1010900005f326acff0",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "6b62f1018a425e",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "5162f1010300003f36b562ba",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "5e62f1010300005f325c104a0100003f360743240100003f3611d3950600001ffd63c042030000127528cbc90600003f2a586e39010000127548785a",
+   "records": [
+    "HWEL 00003F36_007.067.036",
+    "HWEL 00003F36_017.211.149",
+    "BTLD 00001FFD_099.192.066",
+    "BTLD 00003F2A_088.110.057",
+    "HWEL 00001275_072.120.090"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "099.192.066",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101562ff70680793f041348597de8105bf99c3bf7dd6719abb23fa65176454c",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "62f10105000012753cf1c90900003f36c174d40d000012755d677c0d00005f318f0d9a0600005f32b823a60300001ffd050a2df764f5",
+   "records": [
+    "SWFK 00001275_093.103.124",
+    "SWFK 00005F31_143.013.154",
+    "BTLD 00005F32_184.035.166"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "184.035.166",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "d862f1010200005f3124ef770200004a11ba60700700003f2a870b890200001ffd071acd0700003f2a84d8db0d00003f36f49e040900003f2ae40dfe0d00006073e6e00102000082924149be0d000067440993540600004a115220c3a4",
+   "records": [
+    "SWFK 00006744_009.147.084",
+    "BTLD 00004A11_082.032.195"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "082.032.195",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800004a11e85a410300005f31511f9d0d00005f3112404c0200004a11eea0950700005f323a07f80d00005f315d62e60300003f36f8d3b60d0000127521255f",
+   "records": [
+    "SWFL 00004A11_232.090.065",
+    "SWFK 00005F31_018.064.076",
+    "SWFK 00005F31_093.098.230",
+    "SWFK 00001275_033.037.095"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010700001ffdcc9daf050000a77f35f6bf09000012751d196d0600005f311608ee0700003f36492e4e0600003f368ae5910d000012757634024b",
+   "records": [
+    "BTLD 00003F36_138.229.145",
+    "SWFK 00001275_118.052.002"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "138.229.145",
+    "it": "MGU riconosciuta (hardware ?, software 138.229.145): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware ?, software 138.229.145): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "62f1010900001275e4ddfb06000039835a41fe06000012759d9ef50900003f2a4b6d290200001ffd59c31c0800003f2a5551480d00003f2a5057930d00001ffd8408200100004a11d69d880500003f2a7e2e7e0a956f",
+   "records": [
+    "BTLD 00003983_090.065.254",
+    "BTLD 00001275_157.158.245",
+    "SWFL 00003F2A_085.081.072",
+    "SWFK 00003F2A_080.087.147",
+    "SWFK 00001FFD_132.008.032",
+    "HWEL 00004A11_214.157.136",
+    "CAFD 00003F2A_126.046.126"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "090.065.254",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "581d62f101ca944a7b593740fcd51c6e272e3dd243f4f086f2e834",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101d645088dfec0773bbdc5df82e08f2a58ee13be24c3",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "31bc35eeb862f10102000012754019e50d0000d3d49a081c0600004a112c56de",
+   "records": [
+    "SWFK 0000D3D4_154.008.028",
+    "BTLD 00004A11_044.086.222"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "044.086.222",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "f76e62f1010500004a11e2fd220800001275f7231c0600003f2ae73a680100003f2aff679d0700003f2a25dfa00800003f2a24d8e40800001275f892cf0200003f367f34910500005f3263442902000012751e594e",
+   "records": [
+    "CAFD 00004A11_226.253.034",
+    "SWFL 00001275_247.035.028",
+    "BTLD 00003F2A_231.058.104",
+    "HWEL 00003F2A_255.103.157",
+    "SWFL 00003F2A_036.216.228",
+    "SWFL 00001275_248.146.207",
+    "CAFD 00005F32_099.068.041"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "231.058.104",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "62f1010600005f328f17540700005f3225ae240100003f3684143f0300005f315289bf0100003f3666f73f0d00005f31be0c0e0500003f2ac20cca0200001ffda2eb9864",
+   "records": [
+    "HWEL 00003F36_102.247.063",
+    "SWFK 00005F31_190.012.014",
+    "CAFD 00003F2A_194.012.202"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101837947",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010800005f322ba16d0500004a114a67b50100005f32b034e9030000fbd8984b4e0800004a118117960d000012752986f30800001ffd6dee27b1c407",
+   "records": [
+    "SWFL 00005F32_043.161.109",
+    "CAFD 00004A11_074.103.181",
+    "HWEL 00005F32_176.052.233",
+    "SWFL 00004A11_129.023.150",
+    "SWFK 00001275_041.134.243",
+    "SWFL 00001FFD_109.238.039"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101058b96",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "e43d62f1010700005f311868730300001ffdc8475a0100003f36e433960100005f320667720300003f2a0e02a70900005f320a08720600003f36cd499e57",
+   "records": [
+    "HWEL 00003F36_228.051.150",
+    "HWEL 00005F32_006.103.114",
+    "BTLD 00003F36_205.073.158"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "205.073.158",
+    "it": "MGU riconosciuta (hardware 00003F36, software 205.073.158): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware 00003F36, software 205.073.158): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "62f1010700001275973f0e0900005f3216a7170200003f364df5c306000012750c279c0200003f362226060700003f365869250600005f3165a452",
+   "records": [
+    "BTLD 00001275_012.039.156",
+    "BTLD 00005F31_101.164.082"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "012.039.156",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010700001275085a230d00003f3634e7c20300003f3618780401000012758b3e510600003f2a6ab7890800003f2a85e2bc0300001ffde15d1f0500004a1144a15d0200003f2a434d522730e23c655bbc",
+   "records": [
+    "HWEL 00001275_139.062.081",
+    "BTLD 00003F2A_106.183.137",
+    "SWFL 00003F2A_133.226.188",
+    "CAFD 00004A11_068.161.093"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "106.183.137",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "5862f1010900005f31f0094e0900003f368e352d0800005f314db853060000b0745460bf0100003f367910be0300005f31c02c6cf5",
+   "records": [
+    "SWFL 00005F31_077.184.083",
+    "BTLD 0000B074_084.096.191",
+    "HWEL 00003F36_121.016.190"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "084.096.191",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "ce62f1010600005f32a5e0e20600003f36ee50590700003f2a062c8424",
+   "records": [
+    "BTLD 00005F32_165.224.226",
+    "BTLD 00003F36_238.080.089"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "165.224.226",
+    "it": "MGU riconosciuta (hardware ?, software 165.224.226): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware ?, software 165.224.226): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "a68d62f101f9",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101a3a3cf86883cd97f963110790f985e5ceb74925656e2bf9c2206e3a1995220c1d240e5092ae3f8669482cc8e5aeca0a64e4edef05e93",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010600005f327895ae0800001275fae5510900004a11a046fd0800004a11041a1a0700003f2a26b1d20900003f36411f9605000012754150520500004a11ec91e60700001ffd9bbeef",
+   "records": [
+    "BTLD 00005F32_120.149.174",
+    "SWFL 00001275_250.229.081",
+    "SWFL 00004A11_004.026.026",
+    "CAFD 00001275_065.080.082",
+    "CAFD 00004A11_236.145.230"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "120.149.174",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010600005f321cd3fc080000eb79631f8108000074489baf620900003f36d119330600003f2af5d2bb0900005f31af7e750200001275233fd80200003f3617dfdf",
+   "records": [
+    "BTLD 00005F32_028.211.252",
+    "SWFL 0000EB79_099.031.129",
+    "SWFL 00007448_155.175.098",
+    "BTLD 00003F2A_245.210.187"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "028.211.252",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "2e9c2566c462f1010600005f31c89e770500004cbf864bd40600003f2a58cf34",
+   "records": [
+    "BTLD 00005F31_200.158.119",
+    "CAFD 00004CBF_134.075.212",
+    "BTLD 00003F2A_088.207.052"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "200.158.119",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010100001ffd775ba606000070c62945080800005f320850040900001275c34b870900003f2a1fd6b30d00001ffd2fd83e0200005f326d0fcc0800001ffdc2c1fb0600001275f58e490d00004a117597f40100003f2ab610193788d2",
+   "records": [
+    "HWEL 00001FFD_119.091.166",
+    "BTLD 000070C6_041.069.008",
+    "SWFL 00005F32_008.080.004",
+    "SWFK 00001FFD_047.216.062",
+    "SWFL 00001FFD_194.193.251",
+    "BTLD 00001275_245.142.073",
+    "SWFK 00004A11_117.151.244",
+    "HWEL 00003F2A_182.016.025"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "041.069.008",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010100005f32a82daa0200005f31709842",
+   "records": [
+    "HWEL 00005F32_168.045.170"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800005f326b7bec0100003f36a3e103060000552dcb1a088e2cb2",
+   "records": [
+    "SWFL 00005F32_107.123.236",
+    "HWEL 00003F36_163.225.003",
+    "BTLD 0000552D_203.026.008"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "203.026.008",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010700005f32dffa370900007bbae6a84390c8f6",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010900005f3198a2eb0500005f3132e39a0800001ffd10aad00100003f36fb5d3d0300001ffdffac180600004a1148806f0d00005f32c89be3030000b6a376fc510700004a11ccc6550d00005f31e7861f3a1fc1",
+   "records": [
+    "CAFD 00005F31_050.227.154",
+    "SWFL 00001FFD_016.170.208",
+    "HWEL 00003F36_251.093.061",
+    "BTLD 00004A11_072.128.111",
+    "SWFK 00005F32_200.155.227",
+    "SWFK 00005F31_231.134.031"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "072.128.111",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800001275b5cde40200003f36191a6b0100003f367814c70800001ffdc7f86878",
+   "records": [
+    "HWEL 00003F36_120.020.199",
+    "SWFL 00001FFD_199.248.104"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "08ed62f1010d00003f2afec8510500003f2a8c0a9d02000012757d42640700002d11e4072d0800003f2abc775b0900003f2a4694adce4ad7",
+   "records": [
+    "SWFK 00003F2A_254.200.081",
+    "CAFD 00003F2A_140.010.157",
+    "SWFL 00003F2A_188.119.091"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "1562f10107000012759c957e0500001ffdb6ffb30200001ffdb9934f0100001275cbc37b0d0000e8ebb454210600000ca05daf290300003f2a1df4a374",
+   "records": [
+    "HWEL 00001275_203.195.123",
+    "SWFK 0000E8EB_180.084.033",
+    "BTLD 00000CA0_093.175.041"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "093.175.041",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "6162f101afad226e",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "549362f1010d00001ffd5506e80600004a111657c2020000713ea9ec2c",
+   "records": [
+    "SWFK 00001FFD_085.006.232",
+    "BTLD 00004A11_022.087.194"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "022.087.194",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010300003f3663ca500700001abe2cdac00200004a11b3ea810200005f31d27c24d5",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "7592bc7e0162f1010700003f36bc4aeb0900003f2a5e05880100003f2afb3e9407000012752479f90100003f2a05190b0900005f31afad680300004a112f0f07",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "0b360bf9ef62f1010d00003f360bd5220600006f6a2a86c10900001275c253850500004a11c048da0700001ffd8bc0610200005f3204f7020d00004a111a80d10100001275666eec090000d71090898f69",
+   "records": [
+    "SWFK 00003F36_011.213.034",
+    "BTLD 00006F6A_042.134.193",
+    "CAFD 00004A11_192.072.218",
+    "SWFK 00004A11_026.128.209",
+    "HWEL 00001275_102.110.236"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "042.134.193",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010d000012754bee9a0200003f360e0da1",
+   "records": [
+    "SWFK 00001275_075.238.154"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "3162f101a8",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010700005f3114a22b0900003f3601adf40d00003f2a53e8330500009d8aa1baf40500005f327af02f0d00001371171ebb",
+   "records": [
+    "SWFK 00003F2A_083.232.051",
+    "CAFD 00009D8A_161.186.244",
+    "CAFD 00005F32_122.240.047",
+    "SWFK 00001371_023.030.187"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "e4c862f10108000043927645b4",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f10106000012754da0160700004a1144033509000012752b6b010800004a11adc33a0500001ffdae58700100003f2a703ccb",
+   "records": [
+    "BTLD 00001275_077.160.022",
+    "SWFL 00004A11_173.195.058",
+    "CAFD 00001FFD_174.088.112",
+    "HWEL 00003F2A_112.060.203"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "077.160.022",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010100004a1168538078a8f66ff1f244",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "4862f1010700005f3266fd300900003f2aaba6ca",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "184262f10109f3180866ed68e0064a927bfa95b5b6aaa1fec923f5f54301f713a93f0d2eecadacdd7670eb20",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "4c62f1010500005f3216f7240900003f36ac84381a7b9d",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "6c8a075bed62f1010d00005f322b212e0900004a1140d7070800004a11b9b9cb0600005f318ef6fa163294",
+   "records": [
+    "SWFL 00004A11_185.185.203",
+    "BTLD 00005F31_142.246.250"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "142.246.250",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f10103000012751384ff0300003f2a34b8180800001ffd197d4d0100003f2ac70c9c0300003f2adbe8350800001ffd37da180300003f2a267d83070000ac9f18b4d10d00001275bdd9320700004a11705196",
+   "records": [
+    "SWFL 00001FFD_025.125.077",
+    "HWEL 00003F2A_199.012.156",
+    "SWFL 00001FFD_055.218.024",
+    "SWFK 00001275_189.217.050"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "818467e35e62f1010600004a118669460300001ffd930b670100005f3200bf32",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "bf62f101070000467c2b146a0100003f2a881064050000127574dd6402000089a10ac1370500001275d1e14d0700004a11faa8e501000070fe8f62eb0600003f36e941fb0800003f36ca2e8d964a67",
+   "records": [
+    "HWEL 00003F2A_136.016.100",
+    "CAFD 00001275_116.221.100",
+    "CAFD 00001275_209.225.077",
+    "HWEL 000070FE_143.098.235",
+    "BTLD 00003F36_233.065.251",
+    "SWFL 00003F36_202.046.141"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "233.065.251",
+    "it": "MGU riconosciuta (hardware 00003F2A, software 233.065.251): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware 00003F2A, software 233.065.251): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "8062f101",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "26df62f1010600003f2a4c1a4a0600001275822f750800004a1112bd9c0100005f3151cf940800005f3143190a0500003f2a04716d6b",
+   "records": [
+    "BTLD 00003F2A_076.026.074",
+    "BTLD 00001275_130.047.117",
+    "SWFL 00004A11_018.189.156",
+    "HWEL 00005F31_081.207.148",
+    "SWFL 00005F31_067.025.010",
+    "CAFD 00003F2A_004.113.109"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "076.026.074",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010300003f2a9f12780300004a116563100700003f2ae6cc830100001ffd78c3da0800005f320e0c0f060000de0e535fdd0500003f2aa8aaec0d00003f2ab7d16b0900003f36d85aa902000012758ed22411bf1f",
+   "records": [
+    "HWEL 00001FFD_120.195.218",
+    "SWFL 00005F32_014.012.015",
+    "BTLD 0000DE0E_083.095.221",
+    "CAFD 00003F2A_168.170.236",
+    "SWFK 00003F2A_183.209.107"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "083.095.221",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "4762f101fb9ea18b04001e5cae24",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "d862f101a868b5af224ed4",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "a962f10193a2fda377",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "3ba5d42bfc62f1010800005f32f4478c0700005f3180789b0500004a11969cc20d00001ffd5e9f700300006dca22df940700002a9c1987150600004a1135a3b60300003f2a4b07760800003f2ab7a81d0700005f32d0f4c851e1eb",
+   "records": [
+    "CAFD 00004A11_150.156.194",
+    "SWFK 00001FFD_094.159.112",
+    "BTLD 00004A11_053.163.182",
+    "SWFL 00003F2A_183.168.029"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "053.163.182",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "1d3d1d33ff62f101fbae5b834246a3",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "486a62f1010200003f2a7ebedf0700003f360862540500003f2a0c73670500001ffda228b806000013674bd5790500003f361b79cd0600003f36dfa0040700005f324316430500005f3146def4010000127567cf2e0500003f2a1fc32d",
+   "records": [
+    "CAFD 00003F2A_012.115.103",
+    "CAFD 00001FFD_162.040.184",
+    "BTLD 00001367_075.213.121",
+    "CAFD 00003F36_027.121.205",
+    "BTLD 00003F36_223.160.004",
+    "CAFD 00005F31_070.222.244",
+    "HWEL 00001275_103.207.046",
+    "CAFD 00003F2A_031.195.045"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "075.213.121",
+    "it": "MGU riconosciuta (hardware 00001275, software 075.213.121): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware 00001275, software 075.213.121): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800004a11977e720900003f2adce6640600003f2a0577d60200003f361676f80600001ffd1f39dc0500003f36a890ff0600003f2ade532b0600003f36fe7c6de7",
+   "records": [
+    "BTLD 00001FFD_031.057.220",
+    "CAFD 00003F36_168.144.255",
+    "BTLD 00003F2A_222.083.043",
+    "BTLD 00003F36_254.124.109"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "031.057.220",
+    "it": "MGU riconosciuta (hardware ?, software 031.057.220): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware ?, software 031.057.220): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010700005f3183e4240300003f36fa42e40300008c3c5906900700004a114c5ce10600004a115da0e10300005f317dd3df0800004a116936280200005f319edfe8",
+   "records": [
+    "BTLD 00004A11_093.160.225",
+    "SWFL 00004A11_105.054.040"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "093.160.225",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "566ddd1a4762f1010800001275631e6602000012750bd53c08000072edd72e860700005f31481bbe0d00001ffd70d3520700003f3686eede09000012759d11a20200003f2a9a56bc0700005f32de447088",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010200005f326c86fb0700005f31fd5c580500003f2a74dc170d00005f32b5da28",
+   "records": [
+    "CAFD 00003F2A_116.220.023",
+    "SWFK 00005F32_181.218.040"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "3062f1010100005f327e8f580700003f368b7a080700003f2a348b4663",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "4eac5eb31562f1010700004a11facbb10700004a119d5b920200005f31beb4fb0d00003f2aa479dd0600005f31ed1db10500004a11b257430200005f32bbcd1bf8dd5347d1bca3",
+   "records": [
+    "SWFK 00003F2A_164.121.221",
+    "BTLD 00005F31_237.029.177",
+    "CAFD 00004A11_178.087.067"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "237.029.177",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010d00001275f35d140500003f2a8ad7e80800003f36484c0b0600001275a92ee70700003f360fb5240600001ffd3d46b50800005f31c48dba0700004a118bd5a3ab09f082aaf7d6",
+   "records": [
+    "SWFK 00001275_243.093.020",
+    "CAFD 00003F2A_138.215.232",
+    "SWFL 00003F36_072.076.011",
+    "BTLD 00001275_169.046.231",
+    "BTLD 00001FFD_061.070.181",
+    "SWFL 00005F31_196.141.186"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "169.046.231",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010500003f365404a20500001ffd4e269c0900004a111020d7",
+   "records": [
+    "CAFD 00003F36_084.004.162",
+    "CAFD 00001FFD_078.038.156"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "4bf162f1010900001ffd889fb30d00004a11a4dbc40d00007ba5365bcf0300003f2aa7e19c0700001275b250b60200004a111f0541",
+   "records": [
+    "SWFK 00004A11_164.219.196",
+    "SWFK 00007BA5_054.091.207"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "d362f1010200005f3187a22905000012759d31230600005f32e17de20500003f363ffd34",
+   "records": [
+    "CAFD 00001275_157.049.035",
+    "BTLD 00005F32_225.125.226",
+    "CAFD 00003F36_063.253.052"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "225.125.226",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "710d62f1010500004a11d210d3080000d457d5a6b60200003f2a3c80830100001ffd3108ad0d00001ffd461c520900005f31e9dcd4",
+   "records": [
+    "CAFD 00004A11_210.016.211",
+    "SWFL 0000D457_213.166.182",
+    "HWEL 00001FFD_049.008.173",
+    "SWFK 00001FFD_070.028.082"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f10102000012753548d40600001275a1d42a0d00003f368518180300005f31e296b00500007f1bef98c00300003f2acaa9450200005f32cf987f0700003f36ae01511d5010e956742f",
+   "records": [
+    "BTLD 00001275_161.212.042",
+    "SWFK 00003F36_133.024.024",
+    "CAFD 00007F1B_239.152.192"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "161.212.042",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "5362f1010100001bedd531980700001ffd2451940100003f2a8d6d140300003f2aa05b2306000012758a378f0200004a11e9858b0900001275cfe0080100005f327082b06495aa",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010200003f367774bd0200001275ec42e80300009dd46df7860300003f2af53dba0100005f32f961e20800004a114f493303000099bfa4fd9d0300005f321b444f0d00003f368b48cf0800001ffdb27ded0200003f2a7032d1cd2d35101f0e43",
+   "records": [
+    "HWEL 00005F32_249.097.226",
+    "SWFL 00004A11_079.073.051",
+    "SWFK 00003F36_139.072.207",
+    "SWFL 00001FFD_178.125.237"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "b362f1010800001275aaac4f0300004a11d646540700001ffd8366c309000012757e9b090200003f2a8ed3980500005625ee5899",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "9f62f10181fe9e367c40ba5cd67d53fed598cf03cf9de11314884ec0f8030440e16d05264d7425",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101050000127570eb9d0800003f36aeb12d0600005f321b947b0600003f361126450500001ffd33257f",
+   "records": [
+    "CAFD 00001275_112.235.157",
+    "SWFL 00003F36_174.177.045",
+    "BTLD 00005F32_027.148.123",
+    "BTLD 00003F36_017.038.069",
+    "CAFD 00001FFD_051.037.127"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "027.148.123",
+    "it": "MGU riconosciuta (hardware ?, software 027.148.123): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware ?, software 027.148.123): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010200004a111cb1550100001275e1fac60900004a1177bff70d00001ffdb87ddf",
+   "records": [
+    "HWEL 00001275_225.250.198",
+    "SWFK 00001FFD_184.125.223"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010200003f36f339b10500005f317529350900001ffde378020200003f2adbf3349b537a6ad91d8f",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "87fc698a2762f1010800003f36e610940100005f320a69ba0100004a1193a03c020000ade77591680200003f36eeaa6b0800005f3191887a09",
+   "records": [
+    "SWFL 00003F36_230.016.148",
+    "HWEL 00005F32_010.105.186",
+    "HWEL 00004A11_147.160.060",
+    "SWFL 00005F31_145.136.122"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "3862f1010900005f327a3fda0300003f3605d8b60100005f32d23e720100001275725bca",
+   "records": [
+    "HWEL 00005F32_210.062.114",
+    "HWEL 00001275_114.091.202"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010200004a1110a0f90700005f32fa558c0d00005f32bac5320100004a11bf1b80",
+   "records": [
+    "SWFK 00005F32_186.197.050",
+    "HWEL 00004A11_191.027.128"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "2362f1010100005f31350afc0300001275d05a930100004a11c9e5110900004a111ba2350700001e9fcaa88c0700005f32daf6820d00005f32b5a76b0900005f31dc010f",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010600005f3101f1870300001275ed5317",
+   "records": [
+    "BTLD 00005F31_001.241.135"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "001.241.135",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101030000d80d3b1ebd0900005f3131c9540300005f313f288c4d",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "23b562f1010200003f3669b9e80600001f523a67f70600004a11b6dda80900003f3607069e",
+   "records": [
+    "BTLD 00001F52_058.103.247",
+    "BTLD 00004A11_182.221.168"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "058.103.247",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f10109000040aa4fd971080000127580a58b0600004a1162472f0200003f2ae339d40d00004a118a32080200004a11d84b7d0200005f32bada530d00001ffd11700d0800003f36df8edd",
+   "records": [
+    "SWFL 00001275_128.165.139",
+    "BTLD 00004A11_098.071.047",
+    "SWFK 00004A11_138.050.008",
+    "SWFK 00001FFD_017.112.013",
+    "SWFL 00003F36_223.142.221"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "098.071.047",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "4662f101012e8603c7ecbf1b5c9c9870c9d6f1",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101297baa830787510b0aaa69a686387d1cd5e0ac28014dbe81933df17870ef87bf39406af6b7fe1142ff47779d2ca2d59961f3c13db1",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "d843a7146b62f1010800005f32d212c00d00003f2abc42770200003f363d27ce0500002d7a9ceb800100004a112a8b730200005f32fc6646",
+   "records": [
+    "SWFL 00005F32_210.018.192",
+    "SWFK 00003F2A_188.066.119",
+    "CAFD 00002D7A_156.235.128",
+    "HWEL 00004A11_042.139.115"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "b3a362f1010800005f32b4793d09000012756cef9881",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010500005f31d258350900004a1198eebe0300004a11b7004d0500004a11978f11",
+   "records": [
+    "CAFD 00005F31_210.088.053",
+    "CAFD 00004A11_151.143.017"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010d0000704a096afa0600001275183d2702000012758661eb",
+   "records": [
+    "SWFK 0000704A_009.106.250",
+    "BTLD 00001275_024.061.039"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "024.061.039",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "3e62f101020000b528e4f2d80200005f3181b0fe0700003f3679f8700800005f321c59140800003f36ea665f0600005f313da79c0200003f362cd5470100005f3217911e0800004a111c971a0800001ffd8ad6e2",
+   "records": [
+    "SWFL 00005F32_028.089.020",
+    "SWFL 00003F36_234.102.095",
+    "BTLD 00005F31_061.167.156",
+    "HWEL 00005F32_023.145.030",
+    "SWFL 00004A11_028.151.026",
+    "SWFL 00001FFD_138.214.226"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "061.167.156",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "be5e62f1010200003f2aab8c6b0500005f3287720b0700003f3695e5b50900003f2a518d370600005f31da6e200600001275de31dc0700001ffd83e69b0700001ffd12663c06000012752b16f20800002b707149720500003f2aaf5db380f1dc",
+   "records": [
+    "BTLD 00005F31_218.110.032",
+    "BTLD 00001275_222.049.220",
+    "BTLD 00001275_043.022.242",
+    "SWFL 00002B70_113.073.114",
+    "CAFD 00003F2A_175.093.179"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "218.110.032",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010200003f2afb7fea0900005f321698cd7c",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101c9030035c406279e0ca2ae7975e3b2886f817251ef528e15c03e636259222e9f8cc4b20ea8d8f5c0d5",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010500001ffd36c5010200005f3125e4a109000012755da73701000012757bba010300003f2ad6b7980300003f2a356b950bd081",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101a78d512c9d8279675b",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010d00003f3600c2680700005f3100fee80500005f32e305210900005f327bef62080000127516ed16050000bef4c61db20700003f2ab505270600009c07f918810600001ffd1bd651",
+   "records": [
+    "SWFK 00003F36_000.194.104",
+    "CAFD 00005F32_227.005.033",
+    "SWFL 00001275_022.237.022",
+    "CAFD 0000BEF4_198.029.178",
+    "BTLD 00009C07_249.024.129",
+    "BTLD 00001FFD_027.214.081"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "249.024.129",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "12556a370662f1010d00003f2a4b2f600700005f32c4f3dc",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "89e58dd5d462f1010800001ffd94e72b0600004a11443e290700003f2a786470",
+   "records": [
+    "SWFL 00001FFD_148.231.043",
+    "BTLD 00004A11_068.062.041"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "068.062.041",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010900005f32b52c2b0800004a111237820300001275e3a8c9020000127567476409000059bd6a271f090000950300d59716d80c",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "df4262f1010d00001ffd8b0605d3",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "a435565e8162f1010300005f32f70a420300005f32e9c1e40100004a115908a30900005f32978e99cb193e6cbea8cc",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010500001275cadc240100003f368db0a70d00001ffd90d7ea0700005f31c7556b0d00005f325451950800001275ff63d50600003f368859a20100003f2a52946a0900001ffd473a660300005f31bffc150500003f2a3eea39",
+   "records": [
+    "CAFD 00001275_202.220.036",
+    "HWEL 00003F36_141.176.167",
+    "SWFK 00001FFD_144.215.234",
+    "SWFK 00005F32_084.081.149",
+    "SWFL 00001275_255.099.213",
+    "BTLD 00003F36_136.089.162",
+    "HWEL 00003F2A_082.148.106",
+    "CAFD 00003F2A_062.234.057"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "136.089.162",
+    "it": "MGU riconosciuta (hardware 00003F36, software 136.089.162): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware 00003F36, software 136.089.162): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "62f101",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "62f101",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "62f101788e274bfc6794926260a9",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010d0000127586ff9a0200005f32ca2b5c0200004a11fb52f80200003f2a2ec2e70300005f32bbd7c1a6319c",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "0a2c7fd88462f101050000308130752d0900005f32b1812a0100005f32723ed8",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010700005f31cd44c40600005f328a149506000012751a67400800001ffded99e80600001ffd8e5aa20d00003f3605e8d50700005f3208663a0d00003f2a6c2dff0100005f3135a237080000ca7b15ac68",
+   "records": [
+    "BTLD 00005F32_138.020.149",
+    "BTLD 00001275_026.103.064",
+    "SWFL 00001FFD_237.153.232",
+    "BTLD 00001FFD_142.090.162",
+    "SWFK 00003F36_005.232.213",
+    "SWFK 00003F2A_108.045.255",
+    "HWEL 00005F31_053.162.055",
+    "SWFL 0000CA7B_021.172.104"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "138.020.149",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "286e1af1ea62f10103000023867e743e0500003f2ac9000a08000012756e19ec0200005f31e2daffe0",
+   "records": [
+    "CAFD 00003F2A_201.000.010",
+    "SWFL 00001275_110.025.236"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1019b",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "907e62f1010200004a1198c89a0100003f2ab405050800001275f99e340100003f2abc08ce0d0000ce4e93a6e10100005f32fb2edb0800002b70f7ad570800005f32e45b290d00001ffdcfc72e0900004a11f34365080000eed17c43d6b4",
+   "records": [
+    "HWEL 00003F2A_180.005.005",
+    "SWFL 00001275_249.158.052",
+    "HWEL 00003F2A_188.008.206",
+    "SWFK 0000CE4E_147.166.225",
+    "HWEL 00005F32_251.046.219",
+    "SWFL 00002B70_247.173.087",
+    "SWFL 00005F32_228.091.041",
+    "SWFK 00001FFD_207.199.046",
+    "SWFL 0000EED1_124.067.214"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010700001ffdddb0410700003e24ca4f39",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "62f1010900003f36c2b5f20800005f319a75f60100001ffd2fe05c0900008ca0ee8d850900003f3668dca80200003f2a6c19440100003f2a9e093d0900001275907d760100003f2a24b59a010000ec426f1a64ae4414",
+   "records": [
+    "SWFL 00005F31_154.117.246",
+    "HWEL 00001FFD_047.224.092",
+    "HWEL 00003F2A_158.009.061",
+    "HWEL 00003F2A_036.181.154",
+    "HWEL 0000EC42_111.026.100"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "96bc62f1010100005f3158d55d09000012751788db0100004a1170ba38030000127523c5640600005f32db32f256",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "de0e62f1010600001275a4ab190700001ffdf683210d00005f325be1c50500003f2a5cfbf30600005f32facdce0600001ffd6016a30700004a1129c25e1db0c7",
+   "records": [
+    "SWFK 00005F32_091.225.197",
+    "CAFD 00003F2A_092.251.243",
+    "BTLD 00005F32_250.205.206",
+    "BTLD 00001FFD_096.022.163"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "250.205.206",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010d000012755cfa230500003f36bdb90d0600001ffd42801e",
+   "records": [
+    "SWFK 00001275_092.250.035",
+    "CAFD 00003F36_189.185.013",
+    "BTLD 00001FFD_066.128.030"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "066.128.030",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "be62f1010800004a11b3a753dd",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "356562f1010500005f32c0e16d",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "5c62f1010800003f2aa514850300003f365d31310200005f311f2f880100005f31fd78a20700005f3139ebb80700003f2a61747a",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "ea62f1010200005f31bca9670200003f368899420200001ffd9864df0d00003f2a6ef6590d0000d4d297748b0900001275ae25ed0500001ffdaa940ce44641",
+   "records": [
+    "SWFK 00003F2A_110.246.089",
+    "SWFK 0000D4D2_151.116.139",
+    "CAFD 00001FFD_170.148.012"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "13bb62f1010900001ffdd35d3e06000012759c53150200003f363e087f0600001ffdb8df9f0700003f2acee04014f207e86ec0cf",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "4c1a8ee19462f1010300005f3120ca260600003f2ae7c1410800001ffd090a9c0600004a119157c70900003f36600d880100001275c8e5760800001275b99c930700003f367568a50200003f2ae6bc635a63ea",
+   "records": [
+    "BTLD 00003F2A_231.193.065",
+    "SWFL 00001FFD_009.010.156",
+    "BTLD 00004A11_145.087.199",
+    "HWEL 00001275_200.229.118",
+    "SWFL 00001275_185.156.147"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "231.193.065",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "ef62f1010700003f36d3c7c00200001ffd68337106000067624904450500003f367745670800005f31e47b660600001ffd824b8a0800005f31c12cb20200003f2aec5f170500003f2a619b270300005f322aa523",
+   "records": [
+    "BTLD 00006762_073.004.069",
+    "CAFD 00003F36_119.069.103",
+    "SWFL 00005F31_228.123.102",
+    "BTLD 00001FFD_130.075.138",
+    "SWFL 00005F31_193.044.178",
+    "CAFD 00003F2A_097.155.039"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "073.004.069",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "d42362f1010d00003f36692dcd0500005f321f00540200005f321b033d0d00003f2ab96a690200004a11d680ed0800001ffd5d2b6d4d6601",
+   "records": [
+    "SWFK 00003F36_105.045.205",
+    "CAFD 00005F32_031.000.084",
+    "SWFK 00003F2A_185.106.105",
+    "SWFL 00001FFD_093.043.109"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010700005f322573120800003f36bb964a0d0000e517d007430900003f36d677210100005f31a76d4fa3ac39",
+   "records": [
+    "SWFL 00003F36_187.150.074",
+    "SWFK 0000E517_208.007.067",
+    "HWEL 00005F31_167.109.079"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010f6a18",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "5d62f101080000b1417c495a0d00003f2a0684530600005f315dd7b40d00004a11c66a6f0900005f32e493120500005f31346d86090000b7554c8b87",
+   "records": [
+    "SWFL 0000B141_124.073.090",
+    "SWFK 00003F2A_006.132.083",
+    "BTLD 00005F31_093.215.180",
+    "SWFK 00004A11_198.106.111",
+    "CAFD 00005F31_052.109.134"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "093.215.180",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "fa1bbbda6e62f1010d00001ffd16e08e050000e3cbdebbd70200003f363750bc08000012754c844c09000070030f8c3f0800001275c131a169557b",
+   "records": [
+    "SWFK 00001FFD_022.224.142",
+    "CAFD 0000E3CB_222.187.215",
+    "SWFL 00001275_076.132.076",
+    "SWFL 00001275_193.049.161"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f10101000012752479e20500001ffdba4ff30600005f313d868996",
+   "records": [
+    "HWEL 00001275_036.121.226",
+    "CAFD 00001FFD_186.079.243",
+    "BTLD 00005F31_061.134.137"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "061.134.137",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "62f1010100003f362d5f560500005f318395390700003f2a623b000200003f3615911d0500005f3218ac26090000127576acce0700003f36b7576c0500003f2a3ccb35480d421108776b",
+   "records": [
+    "HWEL 00003F36_045.095.086",
+    "CAFD 00005F31_131.149.057",
+    "CAFD 00005F32_024.172.038",
+    "CAFD 00003F2A_060.203.053"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010100005f321666b80100004a113c0e9b0900005f3196fa530800004a115d8bd60900004a11e60cd80d00005f31a0565c0d00003f36cc3d750d0000cbf103c0730500005f327589820800004a11c81e24",
+   "records": [
+    "HWEL 00005F32_022.102.184",
+    "HWEL 00004A11_060.014.155",
+    "SWFL 00004A11_093.139.214",
+    "SWFK 00005F31_160.086.092",
+    "SWFK 00003F36_204.061.117",
+    "SWFK 0000CBF1_003.192.115",
+    "CAFD 00005F32_117.137.130",
+    "SWFL 00004A11_200.030.036"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101050000bfe20d522105000052fa0f30680d00004a1154dfb20600003f3615996d0800003f36f2b12c0d00001ffdcfde730300001275f4bae40d00005f3272e2dd0200003f36a6d6c90700001ffd2c704c",
+   "records": [
+    "CAFD 0000BFE2_013.082.033",
+    "CAFD 000052FA_015.048.104",
+    "SWFK 00004A11_084.223.178",
+    "BTLD 00003F36_021.153.109",
+    "SWFL 00003F36_242.177.044",
+    "SWFK 00001FFD_207.222.115",
+    "SWFK 00005F32_114.226.221"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "021.153.109",
+    "it": "MGU riconosciuta (hardware ?, software 021.153.109): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware ?, software 021.153.109): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "0e1c9635a462f1010900005f31144c3e0500003f361db4920600004a1121a3530500005f316b6bf3",
+   "records": [
+    "CAFD 00003F36_029.180.146",
+    "BTLD 00004A11_033.163.083",
+    "CAFD 00005F31_107.107.243"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "033.163.083",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "bf35ca81ac62f1010800005f317b44b10800005f32c04b0262bb48",
+   "records": [
+    "SWFL 00005F31_123.068.177",
+    "SWFL 00005F32_192.075.002"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010d00005f3199d2850100005f3155eaca0300003f2a1f518606000012755a99d30200004a1169b156020000127580d1ffa4d3d0",
+   "records": [
+    "SWFK 00005F31_153.210.133",
+    "HWEL 00005F31_085.234.202",
+    "BTLD 00001275_090.153.211"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "090.153.211",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "5562f101080000127525263f060000ccb16262c10600004a1143401a0600003f362266000d00003f36d7716302000012750f6189",
+   "records": [
+    "SWFL 00001275_037.038.063",
+    "BTLD 0000CCB1_098.098.193",
+    "BTLD 00004A11_067.064.026",
+    "BTLD 00003F36_034.102.000",
+    "SWFK 00003F36_215.113.099"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "098.098.193",
+    "it": "MGU riconosciuta (hardware ?, software 098.098.193): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware ?, software 098.098.193): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "038ee3caf962f1010700003f2ab4605103000012755a8df50600003f2ae1c5090500005f3184eeeb97bebf35e34180",
+   "records": [
+    "BTLD 00003F2A_225.197.009",
+    "CAFD 00005F31_132.238.235"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "225.197.009",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "a662f1010300003f2ae0de820200005f3297ed8202000063b378c37e0700005f329026750800003f36faf4aa0d00003f3653a6c10700004a1149dd490d00003f2ab783190600005f32b748a90800002d46887b99",
+   "records": [
+    "SWFL 00003F36_250.244.170",
+    "SWFK 00003F36_083.166.193",
+    "SWFK 00003F2A_183.131.025",
+    "BTLD 00005F32_183.072.169",
+    "SWFL 00002D46_136.123.153"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "183.072.169",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "276193706b62f1010800004a115c55b90d00001ffdf9871f0800003f3680f69f",
+   "records": [
+    "SWFL 00004A11_092.085.185",
+    "SWFK 00001FFD_249.135.031",
+    "SWFL 00003F36_128.246.159"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "13994af9f962f1010d00005f32eccbb70300003f3628d5420d0000d9e49ad4fd07000012750847580200003f36ace3e1080000c7b040c81e0800005f310f1eb5d5d424",
+   "records": [
+    "SWFL 0000C7B0_064.200.030",
+    "SWFL 00005F31_015.030.181"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "7e053e0cba62f1010800005f328321d50500001ffd9d09b30300005f32944d01203874ce4e54d0",
+   "records": [
+    "SWFL 00005F32_131.033.213",
+    "CAFD 00001FFD_157.009.179"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "946262e33d62f1010800005f31ba5e6c0200001ffdb5af650600001ffdaa88010300004a11784943",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010800005f31916d800700005f32dcfedc",
+   "records": [
+    "SWFL 00005F31_145.109.128"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "b28ffcc87c62f1010600005f31e0cdb80900001275d65d0f0900003f366a6ac90500005f318c666f0700001ffdc051c40700005f32048cba0600004a11afcde50700009edea2ed26",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f10102000012757908eae7597b",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010d00003f36503259e59e0934ae38e6",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "5f2862f10102b627040925c717240ac7cf1e11bba9ea041f14cc3fbab2bf2da9cd53d8083101a4b5d14c3edb1a237368bcc1",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "3dbb87db0c62f1010d00005f3101e5b20900003f2a21271c0100005f32ee4ba80d000012753459580d00004a11ef69610600001275030e590600003f2a3dc5980600003f2ab5e94c25",
+   "records": [
+    "HWEL 00005F32_238.075.168",
+    "SWFK 00001275_052.089.088",
+    "SWFK 00004A11_239.105.097",
+    "BTLD 00001275_003.014.089",
+    "BTLD 00003F2A_061.197.152",
+    "BTLD 00003F2A_181.233.076"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "003.014.089",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "54c462f1010700005f31b3a57e0d00001ffd6acafe0800005f3100e45d0200005f31b43d680d00005f31892fbb06000016e38be9a605000012753de34a0d00003f2ac33447",
+   "records": [
+    "SWFK 00001FFD_106.202.254",
+    "SWFL 00005F31_000.228.093",
+    "SWFK 00005F31_137.047.187",
+    "BTLD 000016E3_139.233.166",
+    "CAFD 00001275_061.227.074",
+    "SWFK 00003F2A_195.052.071"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "139.233.166",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "13ba62f1010600004a11a011e40300001ffd52025d01000012751859260600005f32c25ce30100003f36b5ee64070000e60baf94ba",
+   "records": [
+    "HWEL 00001275_024.089.038",
+    "BTLD 00005F32_194.092.227",
+    "HWEL 00003F36_181.238.100"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "194.092.227",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010700003f2ab5c289080000127512ab260100003f2a81b8550300001ffd05b9fa0d00005f320c21e309000043d91cd655010000b8433a3e450200005f3279a8880500000da98cd78c0800001ffd158e110900005f31cdb5f435",
+   "records": [
+    "SWFL 00001275_018.171.038",
+    "HWEL 00003F2A_129.184.085",
+    "SWFK 00005F32_012.033.227",
+    "HWEL 0000B843_058.062.069",
+    "CAFD 00000DA9_140.215.140",
+    "SWFL 00001FFD_021.142.017"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010200000b016ffd7b0200004a11a4aae80300001ffd1ca6d90100004a11538463",
+   "records": [
+    "HWEL 00004A11_083.132.099"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "891e62f1010600001ffd835d150900003f2abdb72007000012752a29c8b1",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010800004a11bf45c703000024c4cc26687eec7e96506f61",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "767fb4e19d62f1010300005f32eb5a4c0500005f315e89cf0200004a116bf7f20300005f32dfcca00100001ffd3cd6e20100003f2a3b2ac60600005f329f4a99",
+   "records": [
+    "HWEL 00001FFD_060.214.226",
+    "HWEL 00003F2A_059.042.198",
+    "BTLD 00005F32_159.074.153"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "159.074.153",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101010000dedff20a860500005f322b528c0200003f36c336ea0100003f2ad6058a0800003f36913ca7a0",
+   "records": [
+    "HWEL 0000DEDF_242.010.134",
+    "CAFD 00005F32_043.082.140",
+    "HWEL 00003F2A_214.005.138",
+    "SWFL 00003F36_145.060.167"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1018620efe1f7b04eb8786201836ddba638bdff476c1a6c990940ae01072707a9b5aadbf9b25c9ccb892309b8c987c402d2cd8c9e500f0a0f",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "9662f10101000012758966970800003f36ca5b0c0100003f364d441b",
+   "records": [
+    "HWEL 00001275_137.102.151",
+    "SWFL 00003F36_202.091.012",
+    "HWEL 00003F36_077.068.027"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "890f2f9ea262f1010600003aa5840a89060000420ab491fc0600001275827b20",
+   "records": [
+    "BTLD 00003AA5_132.010.137",
+    "BTLD 0000420A_180.145.252",
+    "BTLD 00001275_130.123.032"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "132.010.137",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "4762f1010d000012756367960300005f321a3c96",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010900004a11f588db0800004a11fd31ec0700002f7fda687331",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010100004a112171e50800005f32215a990900005f323b4517",
+   "records": [
+    "HWEL 00004A11_033.113.229",
+    "SWFL 00005F32_033.090.153"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010200001ffd2f8582",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "62f1010600003f2a896dea0300003f36f96afe0500001ffd412197",
+   "records": [
+    "BTLD 00003F2A_137.109.234",
+    "CAFD 00001FFD_065.033.151"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "137.109.234",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010600003f3622c8ae0600004a11c352af0d00001ffd606269050000bed91a1ab507ba5a",
+   "records": [
+    "BTLD 00003F36_034.200.174",
+    "BTLD 00004A11_195.082.175",
+    "SWFK 00001FFD_096.098.105",
+    "CAFD 0000BED9_026.026.181"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "034.200.174",
+    "it": "MGU riconosciuta (hardware ?, software 034.200.174): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware ?, software 034.200.174): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010500004a11fdadb80600001ffd4b8ab30300004a11d705950300001ffdfa8ce80700005f32be32ea90a428",
+   "records": [
+    "CAFD 00004A11_253.173.184",
+    "BTLD 00001FFD_075.138.179"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "075.138.179",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "0db262f1010100005f31b6c7220200001ffd3f76280500004a115ad79d0500003f36a55aea0300004a118ea7bf0900005f31a248970d00003f36f3c3cf0100003f2a26ff6f0d00001275f335a9",
+   "records": [
+    "CAFD 00004A11_090.215.157",
+    "CAFD 00003F36_165.090.234",
+    "SWFK 00003F36_243.195.207",
+    "HWEL 00003F2A_038.255.111",
+    "SWFK 00001275_243.053.169"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800003f36af761b0200001ffd36560e0300004a11555b530500001275eef7da010000577977bc6502000012758e31ef0600005f31e66d6e0700005f32f102ca0d00005f3122f90b0100004a114a5ec40100001ffddb2275211794",
+   "records": [
+    "CAFD 00001275_238.247.218",
+    "HWEL 00005779_119.188.101",
+    "BTLD 00005F31_230.109.110",
+    "SWFK 00005F31_034.249.011",
+    "HWEL 00004A11_074.094.196",
+    "HWEL 00001FFD_219.034.117"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "230.109.110",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010200004a11465a1702000012752854e50700001ffd8787db0900009054091c840d00001ffde822bc0900006e6c332ce60800001ffdf7dce8056be29bc41e78",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f10102000012751321da0900003f36a02c1d0d00004a11e72a3507000012759ad66e908aa8f21cf52d",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "7162f1010200004a1140079a0300003f36193fcd0d00004a11d3dc8b0500005f32a4c88d0100003f2acbe9f00900001275515c2e0500003f2a326d4d0600005f32deab280900001275d983e70d00004cff39e7e55f3c95",
+   "records": [
+    "SWFK 00004A11_211.220.139",
+    "CAFD 00005F32_164.200.141",
+    "HWEL 00003F2A_203.233.240",
+    "CAFD 00003F2A_050.109.077",
+    "BTLD 00005F32_222.171.040",
+    "SWFK 00004CFF_057.231.229"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "222.171.040",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "b362f101",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010300003f2a0b2ca7060000f0e42a63b006000012755a65910d0000127560ab300100003f2a54b5a80d00005f32ad5d730100004a11b302cb0800005f32227ae50600003f361ab0480430cf507b7cb6",
+   "records": [
+    "BTLD 0000F0E4_042.099.176",
+    "BTLD 00001275_090.101.145",
+    "SWFK 00001275_096.171.048",
+    "HWEL 00003F2A_084.181.168",
+    "SWFK 00005F32_173.093.115",
+    "HWEL 00004A11_179.002.203",
+    "SWFL 00005F32_034.122.229",
+    "BTLD 00003F36_026.176.072"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "042.099.176",
+    "it": "MGU riconosciuta (hardware 00003F2A, software 042.099.176): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware 00003F2A, software 042.099.176): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010600001275bed8590800004a11ce5888070000f6c4e283560100003f2a41878f0600005f3254546a0500001ffd0e948e88",
+   "records": [
+    "BTLD 00001275_190.216.089",
+    "SWFL 00004A11_206.088.136",
+    "HWEL 00003F2A_065.135.143",
+    "BTLD 00005F32_084.084.106",
+    "CAFD 00001FFD_014.148.142"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "190.216.089",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "95056bee1d62f1010800003f3682e81b0700005f327da65f020000414a89df940500005f32bb4c560200003f36343d200d0000ca05ff93f0",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1012f",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f10109000012755204bb0100004a11976fc00700003f36601610d048dc57c0a8c1",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101fbed2b0678b054",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010d00005f31937dce0500001ffd2e6f830900004a11cb754807000019e71690230800005f3248fcba050000c81bc935d60200003f3667b1ed0600001ffd5569d80600003f2a38bd550600005f3268c752",
+   "records": [
+    "SWFK 00005F31_147.125.206",
+    "CAFD 00001FFD_046.111.131",
+    "SWFL 00005F32_072.252.186",
+    "CAFD 0000C81B_201.053.214",
+    "BTLD 00001FFD_085.105.216",
+    "BTLD 00003F2A_056.189.085",
+    "BTLD 00005F32_104.199.082"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "085.105.216",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "a9275c621062f1010300003f369bd53f0900001ffda8ca660300005f319339f101000016b0ab22490200003f2a5a63c70100005f32e5dd210300004a11e9c8ed0300005f3251c5c10d00005f310db7c676ba69",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "94d862f1010900003f2aed86640700003f36b886d2803196",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010200001ffd137c690500005f3193519e0700005f3146f01c0500004a11533e8c0500005f32a22dba0500001ffd3515ac0900004a11b44d560100005f312790cb0900001354945d050300003f3670f0570900001275bb27426fda01a5a801ab",
+   "records": [
+    "CAFD 00004A11_083.062.140",
+    "CAFD 00005F32_162.045.186",
+    "CAFD 00001FFD_053.021.172",
+    "HWEL 00005F31_039.144.203"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800005f31ccc14b0d00001ffd330a4f4eba5e00276fc4",
+   "records": [
+    "SWFL 00005F31_204.193.075",
+    "SWFK 00001FFD_051.010.079"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010d000012755bc4ff0700005f32a765a30d00003f2a9f4d880100005f3133584d0d00001ffd9819290600001ffd7c46780800000c93709057aa78961a456b2f",
+   "records": [
+    "SWFK 00003F2A_159.077.136",
+    "HWEL 00005F31_051.088.077",
+    "SWFK 00001FFD_152.025.041",
+    "BTLD 00001FFD_124.070.120",
+    "SWFL 00000C93_112.144.087"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "124.070.120",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "dd03c3be0162f1010500001ffd13a9580500003f2aba3a810100005f3295959bd90b1612e66cb6",
+   "records": [
+    "CAFD 00001FFD_019.169.088",
+    "CAFD 00003F2A_186.058.129",
+    "HWEL 00005F32_149.149.155"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "9b30d0e3cd62f1010100004a1118c79e0800004a11c5e5bb0200003f2af9bd330d0000127592cafd0600004a114c41910500005f31df19960d00003f36142ac40200005675f059c30e",
+   "records": [
+    "HWEL 00004A11_024.199.158",
+    "SWFL 00004A11_197.229.187",
+    "SWFK 00001275_146.202.253",
+    "BTLD 00004A11_076.065.145",
+    "CAFD 00005F31_223.025.150",
+    "SWFK 00003F36_020.042.196"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "076.065.145",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010300001275289d3f020000c8d6d35a0f0800003f2a134f850700003f2ac508c20500005f32ecbd810200001ffd47ccb00500004a11c15e270500001ffddadd441fefab",
+   "records": [
+    "CAFD 00004A11_193.094.039",
+    "CAFD 00001FFD_218.221.068"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "6b5e62f101c67dd217be43611fe537081c725e60d2",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f10119bd35b1d7827832d5ba9b1d79666d5b6d0dd8ed17772fce9c2a6af28c7028ad63eff28d0c852877e2663cc23714e7cdd855d178796abd802a5cedff",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010d00001ffd98b63e060000109c746e7402000012756b13dd0d00003f2a7be260020000127518d0c40200001ffddff4fa0d00003f2a64704f0600004a111e5e957b1d85",
+   "records": [
+    "SWFK 00001FFD_152.182.062",
+    "BTLD 0000109C_116.110.116",
+    "SWFK 00003F2A_123.226.096",
+    "SWFK 00003F2A_100.112.079",
+    "BTLD 00004A11_030.094.149"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "116.110.116",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "652f62f1010d000012751bc6830200001275431fcc0300003f2aee41d30800005f31fdb5b80100005f315b8f260200001ffdf54a8a0200005f3283896c0d00005f3172d6000300004a119c31d80800001275e12de6",
+   "records": [
+    "SWFL 00005F31_253.181.184",
+    "HWEL 00005F31_091.143.038",
+    "SWFK 00005F31_114.214.000",
+    "SWFL 00001275_225.045.230"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010500005fff0c34cf090000d0808c62020200003f36286be20900004a110d32520300003f36bc711d0100003f36eee6590500005f3182733e0d00005f32bbb08b0700005f320b0c970800005f314a9daf0200003f361cd998",
+   "records": [
+    "CAFD 00005FFF_012.052.207",
+    "HWEL 00003F36_238.230.089",
+    "CAFD 00005F31_130.115.062",
+    "SWFK 00005F32_187.176.139",
+    "SWFL 00005F31_074.157.175"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f10101c0df9a239b6227fae70a9e538209ded02f322ae66dd67859d90888275df1f6c9",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101068632a939d44b478e422f4cb57030ba085e6ecab5b71e570caf8c45c84c0a0fed5d0c386432fd1f3af7bb4ef902",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "b762f1010200005f3168bda80100003f2a9af282ec60b4",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "d262f1010d00001ffd424fd00200000e57a35a8c0300001ffda1044b0500003f2a57aa9c0900001a8d8d5a190700004a114bbaae030000331a0372480d00003f2a4711310600001ffd59432f",
+   "records": [
+    "SWFK 00003F2A_071.017.049",
+    "BTLD 00001FFD_089.067.047"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "089.067.047",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "a63f62f1010900003f3612e79e0500004a11bc395806000012757b42440600003f3697761b0700006a87140d0d0800003ff6700b0386",
+   "records": [
+    "CAFD 00004A11_188.057.088",
+    "BTLD 00001275_123.066.068",
+    "BTLD 00003F36_151.118.027",
+    "SWFL 00003FF6_112.011.003"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "123.066.068",
+    "it": "MGU riconosciuta (hardware ?, software 123.066.068): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware ?, software 123.066.068): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "6c62f10139eb4aec301b7aa96e080a58dd5b8721b7215e227f5f52c5de9a589d43c1e7378353c4be410b40d24ba8",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010200003f2a6edb490d00003f366614420500004a115e924f0700003f3639f25f0300003f36afa06d020000a4beeb4c1f0900005f329792d1",
+   "records": [
+    "SWFK 00003F36_102.020.066",
+    "CAFD 00004A11_094.146.079"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "5e50c33ecc62f1010300005f31d8cd030800004a11c75f6a0100003f363e6703",
+   "records": [
+    "SWFL 00004A11_199.095.106",
+    "HWEL 00003F36_062.103.003"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010900005f31e1598e080000814c6693f10d00003f2ac8359f0800004a1179a6500100001ffd450f380700005f32c036b10800003f365a6ecb0700004a11819b4b",
+   "records": [
+    "SWFL 0000814C_102.147.241",
+    "SWFK 00003F2A_200.053.159",
+    "SWFL 00004A11_121.166.080",
+    "HWEL 00001FFD_069.015.056",
+    "SWFL 00003F36_090.110.203"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "8eed62f101080ca7ad919e275b95c455e925bed746",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "b962f1010500005f323cf3720600003abd2cfd430900003f2a6512e60700003f36a0facb0700005f32c86c8e0800003f2a94beac0200003f2a3a9568",
+   "records": [
+    "CAFD 00005F32_060.243.114",
+    "BTLD 00003ABD_044.253.067",
+    "SWFL 00003F2A_148.190.172"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "044.253.067",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010900003f36b6073a0300005f3237579b0800004a119278230800003f2aa4bf7a0500005f31a4bb72049627",
+   "records": [
+    "SWFL 00004A11_146.120.035",
+    "SWFL 00003F2A_164.191.122",
+    "CAFD 00005F31_164.187.114"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "d98362f1010d00003f36315f5c0300004a11772b4b0900003f36a6ebcf0800004a117dc2ed0300005f314e23420100003f2a43a1cd",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010600001ffd2b06980900005f31451ad0860479",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101f03c51257397cdd03117b7163b53b2",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010300001275a4a0f40800003f369599980700003f36f4cf9e0300001275009b690300001275501b85",
+   "records": [
+    "SWFL 00003F36_149.153.152"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010300003f36d878cc0900001ffd5ebd020500001ffd7fbaae03000096611d5508bc",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010800005f3115b16f0d00001ffd04f6960100001ffdb5ec4aec",
+   "records": [
+    "SWFL 00005F31_021.177.111",
+    "SWFK 00001FFD_004.246.150",
+    "HWEL 00001FFD_181.236.074"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "207762f1010900001ffd9ef165090000416b34965e0100000e46cfedd60d00004a11b9e0a80700005f32b9bde5020000127508d4e50100003f36399d63",
+   "records": [
+    "HWEL 00000E46_207.237.214",
+    "SWFK 00004A11_185.224.168",
+    "HWEL 00003F36_057.157.099"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010300001ffdb275f90d0000ca8a5ae7ca0800004a110bd5ba0200005f324d5e870700001275e3fad00700001ffda4e630050000211df06ff40100006c9e2dac43",
+   "records": [
+    "SWFK 0000CA8A_090.231.202",
+    "SWFL 00004A11_011.213.186",
+    "CAFD 0000211D_240.111.244",
+    "HWEL 00006C9E_045.172.067"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f10197d2bff6c31cefc4c20f7cbf5d6a962992bbff3f47c39a219c94b33aea148b845bcc3ac7f4cb7ff94f",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101060000ae945770030700003f36f6f6010500001ffd9bd1b00500004a117bbca20200005f324e7a340800004a118b63700d00003f364431f30100001275d800c202000012751827cd0900005f313bed0f0300003f2affa77c",
+   "records": [
+    "BTLD 0000AE94_087.112.003",
+    "CAFD 00001FFD_155.209.176",
+    "CAFD 00004A11_123.188.162",
+    "SWFL 00004A11_139.099.112",
+    "SWFK 00003F36_068.049.243",
+    "HWEL 00001275_216.000.194"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "087.112.003",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010600003f36de87a80300005f315ab8900700004a11d819340700003f367b0f370100005f32bf0e37",
+   "records": [
+    "BTLD 00003F36_222.135.168",
+    "HWEL 00005F32_191.014.055"
+   ],
+   "variant": {
+    "code": "id7",
+    "family": "id7",
+    "confidence": "sure",
+    "software": "222.135.168",
+    "it": "MGU iDrive 7 (MGU18, hardware 00005F32, software 222.135.168): variante impostata in automatico.",
+    "en": "MGU iDrive 7 (MGU18, hardware 00005F32, software 222.135.168): variant set automatically."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "62f1010500005f3275dd138a",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010100003f2acdbfcf7e8c5b",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "773162f1010200003f2a7e520f0700005f3298c36b0600003f2ac987430800004a11f9ae82050000de0e6a4aa80500005f325137620300003f36d377023a4bdf",
+   "records": [
+    "BTLD 00003F2A_201.135.067",
+    "SWFL 00004A11_249.174.130",
+    "CAFD 0000DE0E_106.074.168",
+    "CAFD 00005F32_081.055.098"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "201.135.067",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f10107000012751aa25b0900005f3142f3790800005f3224de650500001ffd72e33a0600005f3224778a0500004a11b546bb0600003f2a9a67140800003f2a8d5eec0200004a1113344e",
+   "records": [
+    "SWFL 00005F32_036.222.101",
+    "CAFD 00001FFD_114.227.058",
+    "BTLD 00005F32_036.119.138",
+    "CAFD 00004A11_181.070.187",
+    "BTLD 00003F2A_154.103.020",
+    "SWFL 00003F2A_141.094.236"
+   ],
+   "variant": {
+    "code": null,
+    "family": "id8",
+    "confidence": "partial",
+    "software": "036.119.138",
+    "it": "MGU iDrive 8 (software 036.119.138): conferma tu se è BDC3 o BCP prima del flash.",
+    "en": "MGU iDrive 8 (software 036.119.138): confirm whether it is BDC3 or BCP before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "196c49079e62f1010500001ffddf7fdb0700003f2ac449740300001ffd2581de0100004a112d529a0500001275d3f0b6",
+   "records": [
+    "HWEL 00004A11_045.082.154",
+    "CAFD 00001275_211.240.182"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "037262f1010100005f31c37aee0100003f2a64ff750900004a11f194fb0300003f2a2f088e0500001ffd3e0a93a9",
+   "records": [
+    "HWEL 00005F31_195.122.238",
+    "HWEL 00003F2A_100.255.117",
+    "CAFD 00001FFD_062.010.147"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "7a62f1010800003f2a9637050600005f32855d760700001ffdea9c670d00003f2ae488cc0500001ffd7bb80c",
+   "records": [
+    "SWFL 00003F2A_150.055.005",
+    "BTLD 00005F32_133.093.118",
+    "SWFK 00003F2A_228.136.204",
+    "CAFD 00001FFD_123.184.012"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "133.093.118",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101ee0eaaf05e0e19",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1012fc12a6a674552",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f10105000012752809c60500005f3196307e0d00005f3104b4830300004a1154824c0800003f2ad19bdf",
+   "records": [
+    "CAFD 00001275_040.009.198",
+    "CAFD 00005F31_150.048.126",
+    "SWFK 00005F31_004.180.131",
+    "SWFL 00003F2A_209.155.223"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "62f1010700005f316750f00100001ffd135ba40d00004a117793b20200001275f8a72c0d00003f36d30761",
+   "records": [
+    "HWEL 00001FFD_019.091.164",
+    "SWFK 00004A11_119.147.178",
+    "SWFK 00003F36_211.007.097"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1019de76e6d",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101010c5f",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101fd38cb",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010100004a1192c8cf0700001ffdc6113c0200005f322f8fb5b4207cf71c1067",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "64e962f1010100003f368a588d0100001ffd19c02f0900001275ad7f3b0100003f36218ae90d00003f363f10660600003a8168ceb20200005f310740570900004a118ed4610100003f2aadfc3b0900001ffd7d9caf51ce0f",
+   "records": [
+    "HWEL 00003F36_138.088.141",
+    "HWEL 00001FFD_025.192.047",
+    "HWEL 00003F36_033.138.233",
+    "SWFK 00003F36_063.016.102",
+    "BTLD 00003A81_104.206.178",
+    "HWEL 00003F2A_173.252.059"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "104.206.178",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "6d62f1010200008b31c098de0700001ffda112280600004a11d6608a0100005f3125ae777fe2be",
+   "records": [
+    "BTLD 00004A11_214.096.138",
+    "HWEL 00005F31_037.174.119"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "214.096.138",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "3e62f1010100004a118de8360100005f313990730900001ffd310cdc0d00004a118940930d00005f32d50e5b0600003f3684440c0100003f2ae4d7c7fb178bd952b84d",
+   "records": [
+    "HWEL 00004A11_141.232.054",
+    "HWEL 00005F31_057.144.115",
+    "SWFK 00004A11_137.064.147",
+    "SWFK 00005F32_213.014.091",
+    "BTLD 00003F36_132.068.012",
+    "HWEL 00003F2A_228.215.199"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "132.068.012",
+    "it": "MGU riconosciuta (hardware 00004A11, software 132.068.012): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware 00004A11, software 132.068.012): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "62f1010900003f365ed7c6",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "62f101",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "62f10139c27307cc4863ef2e025bd52b648a71cd0ed4b8acf602dc03ac901ec27c6fa599d2ba073f",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "198506763762f10107000012758edf910300005f326661d301000012751ef9e70700005f316add770500003f2a96914402000012758744e801000012750cc73f0500001ffd626de00800005f312d55f70600001ffd3cea8a1a83c66250a6c4",
+   "records": [
+    "HWEL 00001275_012.199.063",
+    "CAFD 00001FFD_098.109.224",
+    "SWFL 00005F31_045.085.247",
+    "BTLD 00001FFD_060.234.138"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "060.234.138",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010700001ffd2827d60100003f366f8f510700003f2a86864c020000127510eb410600004a1185d0950600005f311079720800003f36918b950d00001275fa18470900005f32a509f00200004a11e43cbd020000dcc921ce60b467df",
+   "records": [
+    "BTLD 00004A11_133.208.149",
+    "BTLD 00005F31_016.121.114",
+    "SWFL 00003F36_145.139.149",
+    "SWFK 00001275_250.024.071"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "133.208.149",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "38b68b8a4462f1010100005f3156e79a03000012751f8a210800001ffd8864740500001ffd4590860700005f314a36da0d00001ffdcc44400100003f369edaa50d00001275e02e630600005f31b151280500004a11017407eb4d871f34de08",
+   "records": [
+    "SWFL 00001FFD_136.100.116",
+    "CAFD 00001FFD_069.144.134",
+    "SWFK 00001FFD_204.068.064",
+    "HWEL 00003F36_158.218.165",
+    "SWFK 00001275_224.046.099",
+    "BTLD 00005F31_177.081.040",
+    "CAFD 00004A11_001.116.007"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "177.081.040",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "6f624b2d4062f1010100001275246c500500003f2a76d74a0300001ffd2f7ec30600005f3139f8b00800005f31c7096907000012750cd9d00d00005f312693090200001ffd63ef7f0500005f321a6adb0700004a11b94cfa0100005f321e30b6cdc00d0526a1aa",
+   "records": [
+    "HWEL 00001275_036.108.080",
+    "CAFD 00003F2A_118.215.074",
+    "BTLD 00005F31_057.248.176",
+    "SWFL 00005F31_199.009.105",
+    "SWFK 00005F31_038.147.009",
+    "CAFD 00005F32_026.106.219",
+    "HWEL 00005F32_030.048.182"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "057.248.176",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010d00001275ff41830200003f369a3e6902000093bc4f13780100003f2a8435630600003f2ab257230100001275883ba0c0f78753ecece2",
+   "records": [
+    "HWEL 00003F2A_132.053.099",
+    "BTLD 00003F2A_178.087.035",
+    "HWEL 00001275_136.059.160"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "178.087.035",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010300005f3123787d0d0000127505cfd6",
+   "records": [
+    "SWFK 00001275_005.207.214"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101edf563e32a57ca4c41caf0699c0dee45bd45758310d4",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010700005f32b5dc69ebc92b6ec2849b",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "94d19de26662f10180fc5586c4bc36bfd6e0d3604fcc6edb5e4921cf536766393972ce07faee45f8730b48074e23070d3649e11a2f528dac6c",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010600005f31d115b503000099f6fff0230300001ffd2a7fcf0100005f31c7ad3f0700003f36101ec40d0000e34b4b6d1306000012753127900300003f36bb81f40700003f2a9224280200004a1147566b97",
+   "records": [
+    "SWFK 0000E34B_075.109.019",
+    "BTLD 00001275_049.039.144"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "049.039.144",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "1a62f1010600005f31c1d0a20d00005f32917fc503000095050c32ed0600001ffdbd8a7b0200003f2aff05cb0500004a11ce741e07000097787af0780200003f2ada556f5cedbdae308e75",
+   "records": [
+    "BTLD 00005F31_193.208.162",
+    "SWFK 00005F32_145.127.197",
+    "BTLD 00001FFD_189.138.123",
+    "CAFD 00004A11_206.116.030"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "193.208.162",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "508f62f10108000022a5b103730600003f2a365c920200004a11fd68d70600005f3112c18b01000064d04b8aca0200001ffd315f0f0300005f3134ce620900005f32d9632c0900005f32b25aa10200003f36a07e650700003f2a8238f5600e21c1229379",
+   "records": [
+    "SWFL 000022A5_177.003.115",
+    "BTLD 00003F2A_054.092.146",
+    "BTLD 00005F31_018.193.139",
+    "HWEL 000064D0_075.138.202"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "054.092.146",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "bd2262f101b1c6da859629686fb05f1173f8bf6f6e08c2e3e4",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010d00007fbda5b97f08000017b2ade2b5070000ca4c1aefcc0700005f3256b75c",
+   "records": [
+    "SWFK 00007FBD_165.185.127",
+    "SWFL 000017B2_173.226.181"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800003f2a0a16f40500001275f9db690700001987037e7c0100004a11c94fa907000012750fbfa40700003f2aa25a89",
+   "records": [
+    "SWFL 00003F2A_010.022.244",
+    "CAFD 00001275_249.219.105",
+    "HWEL 00004A11_201.079.169"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "0562f1012e6d50436e92c2",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010200001ffd8b04420300003f2a1de31e166cc00ce66d6f",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010500003f36062f140500001ffd4e29e70900005f3290a8ce",
+   "records": [
+    "CAFD 00003F36_006.047.020",
+    "CAFD 00001FFD_078.041.231"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "7aaeb7788f62f101a1f596",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010500003f36fcff490500001275939e350500001ffd42eb42cc",
+   "records": [
+    "CAFD 00003F36_252.255.073",
+    "CAFD 00001275_147.158.053",
+    "CAFD 00001FFD_066.235.066"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010200001ffd82322f0d00003f365a4cbd0900003f2a594d010800003f3651407209000012750d11d00800001275ac6492a9c387309cb952",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "1da162f1010600005f32bfbfa80300005f32b2c1d10e",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f10174b250",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "8db862f1010d00003f2a62e2650200001275338fe3020000058bbec7e10300001b0cf4e38f0500001ffd5a34060300001275d23f6e0300003f367205300d00005f32c7cb950300004a1147a0a5",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "3f62f1010500001ffdf68f4c0100005f31e8cf940900005f32bf940d0900005f31ce36bc0100001275f4e96c020000a96d9f21c8030000127546d7560300004a11e8893df950aa078c1212",
+   "records": [
+    "CAFD 00001FFD_246.143.076",
+    "HWEL 00005F31_232.207.148",
+    "HWEL 00001275_244.233.108"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "f0d3dfafdb62f1010300001ffd5cadec0600004a11d551100800003f36f052f50500001275d9de1e0800004a11a63c160800001ffdea26e30700005f31daf292030000f1ad20e10a0d0000127535c29907000007a35c54310600004a11372257",
+   "records": [
+    "BTLD 00004A11_213.081.016",
+    "SWFL 00003F36_240.082.245",
+    "CAFD 00001275_217.222.030",
+    "SWFL 00004A11_166.060.022",
+    "SWFL 00001FFD_234.038.227",
+    "SWFK 00001275_053.194.153",
+    "BTLD 00004A11_055.034.087"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "213.081.016",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "556b62f1010700001275925aba0700003f36753c9e0500001275b0484a",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "9a62f1010100003f36e04a220800003f2a71b76c0200001275733e7f",
+   "records": [
+    "HWEL 00003F36_224.074.034",
+    "SWFL 00003F2A_113.183.108"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010900005f31abc1290700001ffdf8a4d10500003f2ad1d373af",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "243e62f1010600005f32e87f410900005f326efbb60900003f36db759b010000cf1233cc6c0200005f32461b370100000b10a69a6c0800005f31e14dbf0800009b02626327",
+   "records": [
+    "HWEL 00000B10_166.154.108",
+    "SWFL 00005F31_225.077.191",
+    "SWFL 00009B02_098.099.039"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101070000cc6cc5971e0200005f31e1fe520200001ffdcfbbdc09000012751cbc180d00003f2ad128b60100004a11b57e530700003f363e257401000034eba6a4ce030000127573d6860300003f36b447660900001275b07398d256c2",
+   "records": [
+    "SWFK 00003F2A_209.040.182",
+    "HWEL 00004A11_181.126.083",
+    "HWEL 000034EB_166.164.206"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "111c7cd7fc62f101a3d52627364883f0beec3868b185c573f97c5921dc08baa2e86673768ed9d51d2b",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101c4f87e65410b3536dd796706787ad7159a7b5431331ea4a96a719be130fc7376f9473724947ffc04",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "07069e585262f101f6",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "1362f10162aaa690c37bde455d25f0e4ee62b13bb38f8c56c2a2a4f3a6d8ffe71576d93e85d805fc11f9c3a518d836ee28266403ce24cb",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101aa722d1d2c6aee",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010300005f323d16fd0500005f3247d5a10200003f2a0700f30300009fa2f2040f",
+   "records": [
+    "CAFD 00005F32_071.213.161"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "a4a362f1010800005f31152c77",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010100004a112b022b0300001ffd70be1561",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "265162f101",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "029b62f101",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010800003f2a7941080700005f325aa3ac0500004a116a4923080000d94edc52030800003f2a2473d20500003f2a28c2c00d00004a11f99de10600005f328fa8030700003f36260c1b0100001ffde70b540800005f31824f29",
+   "records": [
+    "SWFL 00003F2A_121.065.008",
+    "CAFD 00004A11_106.073.035",
+    "SWFL 0000D94E_220.082.003",
+    "SWFL 00003F2A_036.115.210",
+    "CAFD 00003F2A_040.194.192",
+    "SWFK 00004A11_249.157.225",
+    "BTLD 00005F32_143.168.003",
+    "HWEL 00001FFD_231.011.084",
+    "SWFL 00005F31_130.079.041"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "143.168.003",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "bbb962f101",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f10119bf440b",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "2862f10106000078afbda4520600001275997ef60700001275eeaac30900003f2a63ec9c0800001ffdb7ae7a0d00004a11cfecd3",
+   "records": [
+    "BTLD 000078AF_189.164.082",
+    "BTLD 00001275_153.126.246",
+    "SWFL 00001FFD_183.174.122",
+    "SWFK 00004A11_207.236.211"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "189.164.082",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800001ffd1e59ec0700003f3692d4f40900004a111924ac41",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010900001275879d4006000020348cf84d0500003f36da80760900001ffd0213ac090000e4581d350a0200004a114027a30100005f32fde94406000029cd94b266",
+   "records": [
+    "BTLD 00002034_140.248.077",
+    "CAFD 00003F36_218.128.118",
+    "HWEL 00005F32_253.233.068",
+    "BTLD 000029CD_148.178.102"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "140.248.077",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "dc27ee255662f1010200003f362578f70300004a110fd5e00800001275d237c06e5bcd",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "fc469b486b62f101aeec8f",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010800003f364f8bf50600001ffdcbdf6c060000b86b7d26a3",
+   "records": [
+    "SWFL 00003F36_079.139.245",
+    "BTLD 00001FFD_203.223.108",
+    "BTLD 0000B86B_125.038.163"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "203.223.108",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "969774fb1862f1010d00007c79fbea720500003f36e31f000200004a11a7560b0100003f2aea1b59",
+   "records": [
+    "SWFK 00007C79_251.234.114",
+    "CAFD 00003F36_227.031.000",
+    "HWEL 00003F2A_234.027.089"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "0baf62f1010500005f3150fda90800001275dbcfdb0100001ffd34d5a90600003f365c1d10",
+   "records": [
+    "CAFD 00005F31_080.253.169",
+    "SWFL 00001275_219.207.219",
+    "HWEL 00001FFD_052.213.169",
+    "BTLD 00003F36_092.029.016"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "092.029.016",
+    "it": "MGU riconosciuta (hardware 00001FFD, software 092.029.016): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware 00001FFD, software 092.029.016): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "9c62f1010600004a1123edd70100003f2a9164ab0600004a11bfd5f30700001ffdf865f2050000438c955d1a0700004a115d83b69850fdfdb5aae6",
+   "records": [
+    "BTLD 00004A11_035.237.215",
+    "HWEL 00003F2A_145.100.171",
+    "BTLD 00004A11_191.213.243",
+    "CAFD 0000438C_149.093.026"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "035.237.215",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010500001275c728ef0d0000127580f2d50900001275a370b5",
+   "records": [
+    "CAFD 00001275_199.040.239",
+    "SWFK 00001275_128.242.213"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101050000e0177d64a30200003f368dc831",
+   "records": [
+    "CAFD 0000E017_125.100.163"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800003f36a02cd30d00004a11d939890900003f2a87902107000053ad564b240800001275be97800500003f2a36d31c0600003f2a7eae1ccb",
+   "records": [
+    "SWFL 00003F36_160.044.211",
+    "SWFK 00004A11_217.057.137",
+    "SWFL 00001275_190.151.128",
+    "CAFD 00003F2A_054.211.028",
+    "BTLD 00003F2A_126.174.028"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "126.174.028",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "09264a254e62f1010d00004a119e8f2c0500003f2a3250b80600001ffdb4d2690700003f3654ed510d0000d401e7974f0100003f2a726e36",
+   "records": [
+    "SWFK 00004A11_158.143.044",
+    "CAFD 00003F2A_050.080.184",
+    "BTLD 00001FFD_180.210.105",
+    "SWFK 0000D401_231.151.079",
+    "HWEL 00003F2A_114.110.054"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "180.210.105",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "bf62f1010200005f3159beae0600004a112e150d0600001ffd70765c0700009d3d2cdda0030000520d187aac0800003f360ecf9c070000892f4d527f0800003f2afbebc50100004a115698d201000012755841a70900005f31a6d70d871415",
+   "records": [
+    "BTLD 00004A11_046.021.013",
+    "BTLD 00001FFD_112.118.092",
+    "SWFL 00003F36_014.207.156",
+    "SWFL 00003F2A_251.235.197",
+    "HWEL 00004A11_086.152.210",
+    "HWEL 00001275_088.065.167"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "046.021.013",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "13c41f25a462f101166e0fba59b59dae19836c60a2",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "8e1562f1013e405a9cfce9cb41f72590b3ab5213b67ec98fa78949",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "e362f101020000ca8c5b24fd0900005f319a64c20200004a11dedbc509000012752b583a06000012750d2a600600008b3fafdffb0300003f2a6afe080200004a11e1a0750d00001275a7b473",
+   "records": [
+    "BTLD 00001275_013.042.096",
+    "BTLD 00008B3F_175.223.251",
+    "SWFK 00001275_167.180.115"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "013.042.096",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "7d4f62f1010900003f2aac9d0706000012756b35bf090000b84bfc730606000012753d55110700003f364293da0600005f313856a20d00001ffd5739cd0d0000a0fee0e77b",
+   "records": [
+    "BTLD 00005F31_056.086.162",
+    "SWFK 00001FFD_087.057.205",
+    "SWFK 0000A0FE_224.231.123"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "056.086.162",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "f46062f1010300003f362081350700003f2a1b4d1f0d00005f326cbead0800004a116e954a090000d73ebdaa440200004a11a8d36d0800003f2abe56ec43",
+   "records": [
+    "SWFK 00005F32_108.190.173",
+    "SWFL 00004A11_110.149.074",
+    "SWFL 00003F2A_190.086.236"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "761362f1010d00001ffd9176660700003f2acb0e5c",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "4d62f1010300001ffdc28ba10500005f32f6e7940300005f325f8f1b0800003f36dc3d89060000f0b1655ee20500003f36efcef10300003f3654a3fa",
+   "records": [
+    "SWFL 00003F36_220.061.137",
+    "BTLD 0000F0B1_101.094.226",
+    "CAFD 00003F36_239.206.241"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "101.094.226",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010300001ffdfdb8270700003f2abdd1890600005f32290f8e0500001ffd241f4f060000fb8c1a8de60800001275d6ccef0900004a115cbe870100005f329d6a470100003ddf8672d9090000127563f5080800007d952f48e6",
+   "records": [
+    "BTLD 00005F32_041.015.142",
+    "CAFD 00001FFD_036.031.079",
+    "BTLD 0000FB8C_026.141.230",
+    "SWFL 00001275_214.204.239",
+    "HWEL 00005F32_157.106.071",
+    "HWEL 00003DDF_134.114.217",
+    "SWFL 00007D95_047.072.230"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "041.015.142",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "645762f101",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "4b0462f1010100001275ebf897090000586c6560180800005f31e3bd540600004a117dc05008000012750817450300003f2a02ca090500001275467afbc13463",
+   "records": [
+    "SWFL 00005F31_227.189.084",
+    "BTLD 00004A11_125.192.080",
+    "SWFL 00001275_008.023.069",
+    "CAFD 00001275_070.122.251"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "125.192.080",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010d00005f32e238670700003f2ac3f0120500001ffdb52d5f0500003f2a9972bc0300005f323f9a2153",
+   "records": [
+    "CAFD 00001FFD_181.045.095",
+    "CAFD 00003F2A_153.114.188"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62c170f17f62f101aac0345355620dd9d75c00d8b0fa1477bc93dd4437e9f5ff59f40641d0f95f1683ee4d4d8c2a79ca29",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010600004a11f6bef8",
+   "records": [
+    "BTLD 00004A11_246.190.248"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "246.190.248",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "5962f1010500004a1126dc150200005f31f272190900005f324a1484060000e4326b9417020000cd7bd749140900004a11a3f77201000057e84092a60100005f31ede2d10800005f31f8844f0300003f2a73b67108000012759d0d694d57bb330e3b75",
+   "records": [
+    "HWEL 000057E8_064.146.166",
+    "HWEL 00005F31_237.226.209",
+    "SWFL 00005F31_248.132.079",
+    "SWFL 00001275_157.013.105"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800001ffdf7d9d60900005f32a905fa0700003f2a581bf00300005f31a4ff060600002c8daf7691",
+   "records": [
+    "SWFL 00001FFD_247.217.214",
+    "BTLD 00002C8D_175.118.145"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "175.118.145",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "075662f1012f",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010200003f36065a970100004a116115020900005f32ed03ee29",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "22fbfdd3bc62f1010600005f31a8ce030900003f367deae70500005f326fa60803000012759df5310300001275bc642e0600004a110c2fcd0d00003f36cb00890300003f2a9e27bd0800003f2af9c53e0200005f32acc176090000e495d70172",
+   "records": [
+    "BTLD 00004A11_012.047.205",
+    "SWFK 00003F36_203.000.137",
+    "SWFL 00003F2A_249.197.062"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "012.047.205",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f10107000064d75dc17c0500001275ba349d08000002af527363",
+   "records": [
+    "CAFD 00001275_186.052.157",
+    "SWFL 000002AF_082.115.099"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "85d2dc6b3662f1010100003f3635e0730900005f32b98d520200003f3632b7040900003f363c15dc05000012754411e10900004a11e9e3440600004a115477c40600001ffd6a5cd60500005f3219e678",
+   "records": [
+    "BTLD 00004A11_084.119.196",
+    "BTLD 00001FFD_106.092.214",
+    "CAFD 00005F32_025.230.120"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "084.119.196",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "65b962f1010200005f3195a00c0300005f326bc9760200005f31c6de2f",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "ee0862f101010000127541e71e0d00003920854b680300001ffd4010c70500004a11fbb6b30300001275ace4e90700003f3625f9970500003f36034612",
+   "records": [
+    "HWEL 00001275_065.231.030",
+    "SWFK 00003920_133.075.104",
+    "CAFD 00004A11_251.182.179",
+    "CAFD 00003F36_003.070.018"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010900001ffd82431a0900005f31e196e10800005f3256ba44070000210c6680670d0000083b124e4c0900003f367e1b460300001ffd45c9ce0500001275492410",
+   "records": [
+    "SWFL 00005F32_086.186.068",
+    "SWFK 0000083B_018.078.076",
+    "CAFD 00001275_073.036.016"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "393962f1010700003f2a02a0a50200005f32019b960500001ffdc509890600005f31ebe8f60900001ffdf80f45f3f273",
+   "records": [
+    "CAFD 00001FFD_197.009.137",
+    "BTLD 00005F31_235.232.246"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "235.232.246",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "2040a7be5e62f1010900005f32b70cd773",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010800001ffde79df50700001ffdaf97a30100003f2ade0e5007679c1f940775",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "6c1262f1010200004a11d1014303000012751bb8710800003f2a4212590600004a11ffe4450800003f2aa75c3531",
+   "records": [
+    "SWFL 00003F2A_066.018.089",
+    "BTLD 00004A11_255.228.069",
+    "SWFL 00003F2A_167.092.053"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "255.228.069",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "e062f1010200001ffd612e8d0800003f368166f7060000127568f2090300005f32bf827a",
+   "records": [
+    "SWFL 00003F36_129.102.247",
+    "BTLD 00001275_104.242.009"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "104.242.009",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010900003f2a121f99",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "62f1010100005f32ab894a0900003f2a25a2150600001ffd23aa490800003f2a177533fc9de28ec138be",
+   "records": [
+    "BTLD 00001FFD_035.170.073",
+    "SWFL 00003F2A_023.117.051"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "035.170.073",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "727c62f1010600005f32915b770900005b86b73eb90100005f3132990203000012757d41aa0d0000fcdd6810390600009f86e918080d00001275f685b105000012752ebec30800005f322827c7",
+   "records": [
+    "SWFK 0000FCDD_104.016.057",
+    "BTLD 00009F86_233.024.008",
+    "SWFK 00001275_246.133.177",
+    "CAFD 00001275_046.190.195",
+    "SWFL 00005F32_040.039.199"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "233.024.008",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010100004a11f0692b0500003f36545e0b0d00005f31c3aa760300005f312a11d10200003f36d98e510100005f32745bf0020000127558e1018ca431",
+   "records": [
+    "HWEL 00004A11_240.105.043",
+    "CAFD 00003F36_084.094.011",
+    "SWFK 00005F31_195.170.118",
+    "HWEL 00005F32_116.091.240"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "f4a462f10108000067823947a90500003f36480b180200002dbed0522fbead7e",
+   "records": [
+    "SWFL 00006782_057.071.169",
+    "CAFD 00003F36_072.011.024"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800001275f07d7e03000012750725090700005f312aa7830800005f3272836b080000acdf598dbb56ca433228e147",
+   "records": [
+    "SWFL 00005F32_114.131.107",
+    "SWFL 0000ACDF_089.141.187"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010600003f368ac5090100005f3224ae2c070000be3859e3d6080000ecd0fb30630800005f31be7cbb0500003f2a187d570900005f32e39089017100",
+   "records": [
+    "BTLD 00003F36_138.197.009",
+    "HWEL 00005F32_036.174.044",
+    "SWFL 0000ECD0_251.048.099",
+    "SWFL 00005F31_190.124.187",
+    "CAFD 00003F2A_024.125.087"
+   ],
+   "variant": {
+    "code": "id7",
+    "family": "id7",
+    "confidence": "sure",
+    "software": "138.197.009",
+    "it": "MGU iDrive 7 (MGU18, hardware 00005F32, software 138.197.009): variante impostata in automatico.",
+    "en": "MGU iDrive 7 (MGU18, hardware 00005F32, software 138.197.009): variant set automatically."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "62f1010100005f32e4df31020000a8dc3fc6f90d00005f31b6a9710800004a11fd3120090000caedd9f90b0500003f36e47d230d00005f316c38780800003f2af528b30100005f31987a2b0900005f316b331e0100005f31dc98773590d1",
+   "records": [
+    "SWFK 00005F31_182.169.113",
+    "SWFL 00004A11_253.049.032",
+    "CAFD 00003F36_228.125.035",
+    "SWFK 00005F31_108.056.120",
+    "SWFL 00003F2A_245.040.179",
+    "HWEL 00005F31_152.122.043",
+    "HWEL 00005F31_220.152.119"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "bc62f1010100007e064972100300005f31fa948c080000430a202c370d0000b44e582ef10300001ffda8d339020000ff7d29a812",
+   "records": [
+    "SWFL 0000430A_032.044.055",
+    "SWFK 0000B44E_088.046.241"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010200001275a4553087c32796f6e8b3",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "a47362f1010d00003f361642ae",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101d4f77b0a60476d",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010600005f32fe8cf60500005f313228af0100003f3601515c0300005f3203aa620d00003f2af30ffc09000033eb5447630300005f3115359f0700005f3211f4560d00003f367c57400200005f31d137c4",
+   "records": [
+    "BTLD 00005F32_254.140.246",
+    "CAFD 00005F31_050.040.175",
+    "HWEL 00003F36_001.081.092",
+    "SWFK 00003F2A_243.015.252",
+    "SWFK 00003F36_124.087.064"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "254.140.246",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "14156395a462f1010700001ffd7728f00800005f31197cb9020000e74c71a3ed0100001275e541cb0200005f327d6e140d00003f2ad473230100005f32d19b7d0100004a11d6bbcb0800001275b6bc4901000097ad590504fb240224a95021",
+   "records": [
+    "SWFK 00003F2A_212.115.035",
+    "HWEL 00005F32_209.155.125",
+    "HWEL 00004A11_214.187.203",
+    "SWFL 00001275_182.188.073",
+    "HWEL 000097AD_089.005.004"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1016ee90da680e25bcef133a2cb9454fc04b6fe778d083eeb8d96ced57bdfc7281b271358877a3f170989f06c572df82610e8e17897a9f97859b5c8b8",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010d00001ffdbe9ca20800005f3132bfb805000012757b6b130d00003f2a3fbb7c0900005f3136d18b0700003f2a2fdc530500003f2a2e84240500005f310c091b",
+   "records": [
+    "SWFK 00001FFD_190.156.162",
+    "SWFL 00005F31_050.191.184",
+    "CAFD 00001275_123.107.019",
+    "SWFK 00003F2A_063.187.124",
+    "CAFD 00003F2A_046.132.036",
+    "CAFD 00005F31_012.009.027"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010100004a1138d1230900001ffd561104020000373a72d0290100003e27b2a2d401000012757fc44f",
+   "records": [
+    "HWEL 00004A11_056.209.035",
+    "HWEL 00003E27_178.162.212",
+    "HWEL 00001275_127.196.079"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f101d0",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "ad218baa1662f1010900001ffdbce5950900005f3179e6ca0d00004a1167292c0600004a1111d4260900003f2ae367740200001ffd40e35d0200003f36d586d30900005f3285a6ee0500004a1136aa92fc",
+   "records": [
+    "SWFK 00004A11_103.041.044",
+    "BTLD 00004A11_017.212.038",
+    "CAFD 00004A11_054.170.146"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "017.212.038",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "b68862f101",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "d262f1010d00003f3672177d0200003f2aa2ae920d00005f32dfd0910300001ffdd1e2b60900005f3242def10d00003f36e9cb130500005f3116510f0300005f31971f10",
+   "records": [
+    "SWFK 00003F36_233.203.019",
+    "CAFD 00005F31_022.081.015"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "aa5662f101",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "7562f1010800001a60d796f40900001ffd0cab040100004a11a46b58",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f101",
+   "error": "The SVK response contains no known records."
+  },
+  {
+   "payload": "af3562f1010200004a11d674100300001ffd3cd0a2020000fde2c68c28020000af4c39a8090100001275b7e443",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f10196",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "7cdc983db062f101030000127508450f0100001275e9a45f171eee",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010700003f2aa69ccd0900005f3225deea0d0000a023dcf56e0200003f367389ef0200001ffd6cd05e0300005f32b9c9f20200005f322f963807000067ce7def430600003f36403cb30600003f2ac39805050000224b17d5fb",
+   "records": [
+    "SWFK 0000A023_220.245.110",
+    "BTLD 00003F36_064.060.179",
+    "BTLD 00003F2A_195.152.005",
+    "CAFD 0000224B_023.213.251"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "064.060.179",
+    "it": "MGU riconosciuta (hardware ?, software 064.060.179): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware ?, software 064.060.179): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "4762f101eec0913e1c9ffd14adcfae8c9488e8ac9a244405efa78d264253189c9f13fd7a939fa7e4b41fd6a8b9",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "d662f1010200001ffd1a71500800001ffd72ac60050000127568afe20d00003f2a8b7c8a0600001ffd9aeb4f",
+   "records": [
+    "SWFL 00001FFD_114.172.096",
+    "CAFD 00001275_104.175.226",
+    "SWFK 00003F2A_139.124.138",
+    "BTLD 00001FFD_154.235.079"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "154.235.079",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": true,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "1f1c2fa6b362f1016164fb",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f10196778532a22c9b",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010200001ffd47e6ff0700005f314c0a730800001275b3a6a6d5",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "bbefa4af3762f1010600001275af373e020000127524171a0600005f31824372",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "3e1f09429162f1010600003f2a350a970900000dd7fdbe370800005f326fabf203000050ff7892d40d00003f36da03dc0d00004a1176792b0600005f31deebfd0700003f3649f4ffb9e8bf5159e7f0",
+   "records": [
+    "SWFK 00003F36_218.003.220",
+    "SWFK 00004A11_118.121.043",
+    "BTLD 00005F31_222.235.253"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "222.235.253",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010900001275a0be390200001275fa82a60100004a1158b4880600003f36f0afb00100004a11c134938a1f3141ed84e0",
+   "records": [
+    "HWEL 00004A11_088.180.136",
+    "BTLD 00003F36_240.175.176",
+    "HWEL 00004A11_193.052.147"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "240.175.176",
+    "it": "MGU riconosciuta (hardware 00004A11, software 240.175.176): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware 00004A11, software 240.175.176): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "ff43d443c162f10107000048732af1c60800005f323ff8a40900003f2a4119855d0bd4",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010200001ffd968c680700001ffd284be20600003f362587b00800008b3d353c8a0200001ffd6c93e10500001275100bf90d00003f36ca711d0900004a11e81a790500009d11153bc10300003f2afa4ead",
+   "records": [
+    "BTLD 00003F36_037.135.176",
+    "SWFL 00008B3D_053.060.138",
+    "CAFD 00001275_016.011.249",
+    "SWFK 00003F36_202.113.029",
+    "CAFD 00009D11_021.059.193"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "037.135.176",
+    "it": "MGU riconosciuta (hardware ?, software 037.135.176): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware ?, software 037.135.176): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "62f1010600005f316d6d6a0100005f328514b20d00005f317171320800003f2af6d94c0900005f3193ac980900005f31c2781a0d00003f2a29d3240800005f325049b10700003f36955c31030000ee48ec6a3e761e1a",
+   "records": [
+    "BTLD 00005F31_109.109.106",
+    "HWEL 00005F32_133.020.178",
+    "SWFK 00005F31_113.113.050",
+    "SWFL 00003F2A_246.217.076",
+    "SWFK 00003F2A_041.211.036",
+    "SWFL 00005F32_080.073.177"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "109.109.106",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "52fbdf5b1262f1010700001275ae7587080000c2c6f221400700003f3646ef310900001ffdf3bd170600003f2a1d415b0500005f32921a16",
+   "records": [
+    "BTLD 00003F2A_029.065.091",
+    "CAFD 00005F32_146.026.022"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "029.065.091",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "2a62f101060000127575860e0200005f3242c3bc0600005f32996a150500001ffde2cb6b0300001ffd78b8de0700005f318995c9efbeb0",
+   "records": [
+    "BTLD 00005F32_153.106.021",
+    "CAFD 00001FFD_226.203.107"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "153.106.021",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "0e0862f1010100003f2a678b5c0d00005f3235824d",
+   "records": [
+    "HWEL 00003F2A_103.139.092",
+    "SWFK 00005F32_053.130.077"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": null,
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800001ffda417e408000068cec67c760d00003f2a24d6280600005f3138e2970900004a112486600800005f31a84c16",
+   "records": [
+    "SWFL 00001FFD_164.023.228",
+    "SWFL 000068CE_198.124.118",
+    "SWFK 00003F2A_036.214.040",
+    "BTLD 00005F31_056.226.151",
+    "SWFL 00005F31_168.076.022"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "056.226.151",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  },
+  {
+   "payload": "62f1010800003f2afefef5e1",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "132bda428162f101879666a98a268886aa58eeb1c254b30adb916d939d976f1864227f733c469691ec355f70bd2a32076f753d123352c95cd88c",
+   "error": "The SVK response contains no known record pairs."
+  },
+  {
+   "payload": "62f1010d00004a11f98a4e0300001275c3ca730700005f319309ab0900003f2a3b20250200005f317304040d00004a11153bac0700003f2a229e9b0800003f365f10e80600003f36e6d5b4ad8ac7",
+   "records": [
+    "SWFL 00003F36_095.016.232",
+    "BTLD 00003F36_230.213.180"
+   ],
+   "variant": {
+    "code": null,
+    "family": "mgu",
+    "confidence": "partial",
+    "software": "230.213.180",
+    "it": "MGU riconosciuta (hardware ?, software 230.213.180): conferma tu il tipo prima del flash.",
+    "en": "MGU recognised (hardware ?, software 230.213.180): confirm the type before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "ecdd62f1010300003f2a32f5d70600003f2a3e38790100005f32d86dad0200004a11b836e20700003f368c0bbd0100005f323d1b96080000210d1fa3920200005f32aa80570200001ffde8894838",
+   "records": [
+    "BTLD 00003F2A_062.056.121",
+    "HWEL 00005F32_216.109.173",
+    "HWEL 00005F32_061.027.150",
+    "SWFL 0000210D_031.163.146"
+   ],
+   "variant": {
+    "code": null,
+    "family": null,
+    "confidence": "unknown",
+    "software": "062.056.121",
+    "it": "Variante non riconosciuta dai dati: scegli tu il tipo di MGU.",
+    "en": "Variant not recognised from the data: choose the MGU type yourself."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": false
+  }
+ ],
+ "replies": [
+  {
+   "data": "",
+   "vin": null
+  },
+  {
+   "data": "000000320011444941474144523130424d574d4143303031413337443541314534424d5756494e574d575852333130363054455354313233",
+   "vin": "WMWXR31060TEST123"
+  },
+  {
+   "data": "000000100011424d5756494e57424131",
+   "vin": "WBA1"
+  },
+  {
+   "data": "6e6f206d61726b65722068657265",
+   "vin": null
+  },
+  {
+   "data": "0042004d5756494e0041424300444546c3a94748494a4b4c4d4e4f50515253",
+   "vin": "ABCDEF��GHIJKLMNO"
+  },
+  {
+   "data": "424d5756494e808182838485868788898a8b8c8d8e8f9091929394",
+   "vin": "�����������������"
+  }
+ ]
+}

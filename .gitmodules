@@ -1,0 +1,9 @@
+[submodule "modules/nbt-companion"]
+	path = modules/nbt-companion
+	url = https://github.com/deathwalker80/nbt-companion
+[submodule "modules/nbt-companion-classic"]
+	path = modules/nbt-companion-classic
+	url = https://github.com/deathwalker80/nbt-companion-classic
+[submodule "modules/entry-plus"]
+	path = modules/entry-plus
+	url = https://github.com/deathwalker80/entry-plus

@@ -1,0 +1,112 @@
+name: Build, test and screenshots
+
+# On every push and by hand: runs the detection tests, builds HU-Suite-Plus.exe on Windows, checks the version inside
+# the exe, and takes screenshots of the real windows (home page in Italian and English, a module opened from the
+# suite, the question shown when the module is closed). Exe and screenshots are kept as artifacts of the run.
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Detection tests
+        shell: pwsh
+        run: |
+          dotnet run --project tests/HuSuite.Tests -c Release -- tests/data/svk-cases.json
+          if ($LASTEXITCODE -ne 0) { throw "tests failed" }
+
+      - name: Build
+        shell: pwsh
+        run: dotnet publish src/HuSuite/HuSuite.csproj -c Release -o out
+
+      - name: Check the version inside the exe
+        shell: pwsh
+        run: |
+          $exe = "out/HU-Suite-Plus.exe"
+          $inside = (Get-Item $exe).VersionInfo.ProductVersion
+          $wanted = ([xml](Get-Content src/HuSuite/HuSuite.csproj)).Project.PropertyGroup.Version | Where-Object { $_ } | Select-Object -First 1
+          Write-Host "ProductVersion $inside, csproj $wanted"
+          if ($inside -ne $wanted) { throw "The exe reports $inside, the csproj says $wanted" }
+          (Get-FileHash $exe -Algorithm SHA256).Hash.ToLowerInvariant() | Tee-Object -FilePath out/HU-Suite-Plus.exe.sha256
+
+      - name: Screenshots
+        shell: powershell
+        run: |
+          $ErrorActionPreference = "Stop"
+          try { Set-DisplayResolution -Width 1920 -Height 1080 -Force } catch { Write-Host "resolution not changed: $_" }
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing, UIAutomationClient, UIAutomationTypes
+          New-Item -ItemType Directory -Force shots | Out-Null
+          function Shot($name) {
+            $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+            $bmp = New-Object System.Drawing.Bitmap $b.Width, $b.Height
+            $g = [System.Drawing.Graphics]::FromImage($bmp)
+            $g.CopyFromScreen($b.Location, [System.Drawing.Point]::Empty, $b.Size)
+            $bmp.Save("shots/$name.png", [System.Drawing.Imaging.ImageFormat]::Png)
+            $g.Dispose(); $bmp.Dispose()
+            Write-Host "shot $name"
+          }
+          function Find-Window($titlePart, $seconds) {
+            $root = [System.Windows.Automation.AutomationElement]::RootElement
+            for ($i = 0; $i -lt $seconds * 2; $i++) {
+              foreach ($w in $root.FindAll([System.Windows.Automation.TreeScope]::Children, [System.Windows.Automation.Condition]::TrueCondition)) {
+                if ($w.Current.Name -like "*$titlePart*") { return $w }
+              }
+              Start-Sleep -Milliseconds 500
+            }
+            return $null
+          }
+          function Click($window, $name) {
+            $cond = New-Object System.Windows.Automation.PropertyCondition([System.Windows.Automation.AutomationElement]::NameProperty, $name)
+            $el = $window.FindFirst([System.Windows.Automation.TreeScope]::Descendants, $cond)
+            if ($el -eq $null) { throw "button '$name' not found" }
+            $el.GetCurrentPattern([System.Windows.Automation.InvokePattern]::Pattern).Invoke()
+          }
+          $settings = Join-Path $env:LOCALAPPDATA "HU-Suite-Plus"
+          New-Item -ItemType Directory -Force $settings | Out-Null
+          foreach ($lang in @("it", "en")) {
+            Set-Content -Path (Join-Path $settings "settings.json") -Value ('{ "Language": "' + $lang + '" }')
+            $p = Start-Process out/HU-Suite-Plus.exe -PassThru
+            $w = Find-Window "HU Suite Plus" 60
+            if ($w -eq $null) { throw "home page not shown" }
+            Start-Sleep -Seconds 8
+            Shot "1-home-$lang"
+            if ($lang -eq "it") {
+              Click $w "Apri NBT Companion"
+              $m = Find-Window "NBT Companion" 60
+              Start-Sleep -Seconds 10
+              Shot "2-module-nbt-companion-$lang"
+              $m.GetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern).Close()
+              Start-Sleep -Seconds 3
+              Shot "3-module-closed-question-$lang"
+              $q = Find-Window "HU Suite Plus" 20
+              Click $q "No"
+              Start-Sleep -Seconds 3
+            }
+            if (-not $p.HasExited) { Stop-Process -Id $p.Id -Force }
+            Start-Sleep -Seconds 2
+          }
+          Copy-Item (Join-Path $settings "logs\*.log") shots/ -ErrorAction SilentlyContinue
+          Copy-Item (Join-Path $env:LOCALAPPDATA "NBT-Companion\logs\*.log") shots/ -ErrorAction SilentlyContinue
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: HU-Suite-Plus
+          path: |
+            out/HU-Suite-Plus.exe
+            out/HU-Suite-Plus.exe.sha256
+            shots/

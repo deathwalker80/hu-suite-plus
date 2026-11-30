@@ -1,0 +1,64 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    NBT Companion Classic inside HU Suite Plus. The sources are those of the submodule modules/nbt-companion-classic
+    (fixed commit), compiled as they are. Only two files are left out: Program.cs (the suite has its own) and Core/SelfUpdate.cs,
+    replaced by Hosted/SelfUpdate.cs (same API, no self-update: inside the suite the suite updates itself).
+    Version, assembly info and logo come from the module itself (see ReadModuleVersion below).
+  -->
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>12.0</LangVersion>
+    <RootNamespace>NbtClassic</RootNamespace>
+    <AssemblyName>HuSuite.Module.NbtClassic</AssemblyName>
+    <Product>NBT Companion Classic</Product>
+    <Company>DeathWalkeR</Company>
+    <Authors>DeathWalkeR</Authors>
+    <Copyright>Copyright (c) 2026 DeathWalkeR</Copyright>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <SatelliteResourceLanguages>en;it</SatelliteResourceLanguages>
+    <DebugType>embedded</DebugType>
+    <ModuleDir>$(MSBuildThisFileDirectory)..\..\..\modules\nbt-companion-classic\src\NbtClassic\</ModuleDir>
+    <ModuleProject>$(ModuleDir)NbtClassic.csproj</ModuleProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="$(ModuleDir)**\*.cs"
+             Exclude="$(ModuleDir)Program.cs;$(ModuleDir)Core\SelfUpdate.cs;$(ModuleDir)obj\**;$(ModuleDir)bin\**" />
+    <Compile Include="Hosted\SelfUpdate.cs" />
+    <EmbeddedResource Include="$(ModuleDir)Assets\NbtClassic.png" LogicalName="NbtClassic.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- same SSH.NET as the module: 2024.2.0 is the last one with ssh-dss host keys -->
+    <PackageReference Include="SSH.NET" Version="2024.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- same suppressions as the module: both advisories are about ScpClient, never used -->
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-mggc-4xg6-vcxf" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-q939-rpr3-3284" />
+  </ItemGroup>
+
+  <!-- The module keeps its own version (AppInfo.Version reads it): taken from the module's csproj, never typed here. -->
+  <Target Name="ReadModuleVersion" BeforeTargets="GetAssemblyVersion;GenerateAssemblyInfo">
+    <XmlPeek XmlInputPath="$(ModuleProject)" Query="/Project/PropertyGroup/Version/text()">
+      <Output TaskParameter="Result" PropertyName="PeekedVersion" />
+    </XmlPeek>
+    <Error Condition="'$(PeekedVersion)' == ''" Text="Version not found in $(ModuleProject)" />
+    <PropertyGroup>
+      <Version>$(PeekedVersion)</Version>
+      <AssemblyVersion>$(PeekedVersion).0</AssemblyVersion>
+      <FileVersion>$(PeekedVersion).0</FileVersion>
+      <InformationalVersion>$(PeekedVersion)</InformationalVersion>
+    </PropertyGroup>
+  </Target>
+
+</Project>
