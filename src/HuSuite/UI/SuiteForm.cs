@@ -22,8 +22,9 @@ namespace HuSuite.UI
         private readonly Settings _settings;
         private readonly Func<ModuleSpec, bool> _open;
         private readonly System.Windows.Forms.Timer _timer = new System.Windows.Forms.Timer { Interval = DetectIntervalMs };
-        /// <summary>Log blocks written before the window exists: shown as soon as it does.</summary>
+        /// <summary>Log blocks written before the window is on screen: shown as soon as it is.</summary>
         private readonly List<string> _early = new List<string>();
+        private bool _ready;
         private Detection? _last;
         private string _lastLogged = "";
         private volatile bool _detecting;
@@ -64,19 +65,6 @@ namespace HuSuite.UI
                 // default icon
             }
             Log.Line += OnLogLine;
-            HandleCreated += (s, e) =>
-            {
-                List<string> early;
-                lock (_early)
-                {
-                    early = new List<string>(_early);
-                    _early.Clear();
-                }
-                foreach (string block in early)
-                {
-                    OnLogLine(block);
-                }
-            };
             BuildUi();
             Log.Write(AppInfo.Name + " " + AppInfo.Version + " started. Complete log: " + Log.FilePath);
             foreach (ModuleSpec m in ModuleCatalog.All)
@@ -86,6 +74,18 @@ namespace HuSuite.UI
             _timer.Tick += (s, e) => DetectTick();
             Shown += (s, e) =>
             {
+                // lines written before the window was on screen (a ListBox fed before its handle exists drops them)
+                List<string> early;
+                lock (_early)
+                {
+                    _ready = true;
+                    early = new List<string>(_early);
+                    _early.Clear();
+                }
+                foreach (string block in early)
+                {
+                    OnLogLine(block);
+                }
                 DetectTick();
                 _timer.Start();
                 RunTask(L.T("Controllo aggiornamenti di HU Suite Plus", "HU Suite Plus update check"), () => CheckUpdate(false));
@@ -547,13 +547,13 @@ namespace HuSuite.UI
             {
                 return;
             }
-            if (!IsHandleCreated)
+            lock (_early)
             {
-                lock (_early)
+                if (!_ready)
                 {
                     _early.Add(block);
+                    return;
                 }
-                return;
             }
             if (InvokeRequired)
             {
