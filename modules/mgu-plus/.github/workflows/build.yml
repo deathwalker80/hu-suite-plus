@@ -95,17 +95,16 @@ jobs:
             }
             return $null
           }
+          Add-Type -MemberDefinition '[DllImport("user32.dll")] public static extern void mouse_event(int f, int x, int y, int d, int e);' -Name M -Namespace W
+          # a real mouse click in the middle of the element (the page list entries are drawn controls, not buttons)
           function Click($window, $name) {
             $cond = New-Object System.Windows.Automation.PropertyCondition([System.Windows.Automation.AutomationElement]::NameProperty, $name)
             $el = $window.FindFirst([System.Windows.Automation.TreeScope]::Descendants, $cond)
             if ($el -eq $null) { throw "'$name' not found" }
-            try { $el.GetCurrentPattern([System.Windows.Automation.InvokePattern]::Pattern).Invoke() }
-            catch {
-              $r = $el.Current.BoundingRectangle
-              [System.Windows.Forms.Cursor]::Position = New-Object System.Drawing.Point ([int]($r.X + $r.Width / 2)), ([int]($r.Y + $r.Height / 2))
-              Add-Type -MemberDefinition '[DllImport("user32.dll")] public static extern void mouse_event(int f, int x, int y, int d, int e);' -Name M -Namespace W -ErrorAction SilentlyContinue
-              [W.M]::mouse_event(2, 0, 0, 0, 0); [W.M]::mouse_event(4, 0, 0, 0, 0)
-            }
+            $r = $el.Current.BoundingRectangle
+            [System.Windows.Forms.Cursor]::Position = New-Object System.Drawing.Point ([int]($r.X + $r.Width / 2)), ([int]($r.Y + $r.Height / 2))
+            Start-Sleep -Milliseconds 200
+            [W.M]::mouse_event(2, 0, 0, 0, 0); [W.M]::mouse_event(4, 0, 0, 0, 0)
           }
           $data = Join-Path $env:LOCALAPPDATA "MGU-Plus\data"
           New-Item -ItemType Directory -Force $data | Out-Null
