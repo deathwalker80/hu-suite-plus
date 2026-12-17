@@ -34,6 +34,9 @@
              Exclude="$(ModuleDir)Program.cs;$(ModuleDir)Core\SelfUpdate.cs;$(ModuleDir)obj\**;$(ModuleDir)bin\**" />
     <Compile Include="Hosted\SelfUpdate.cs" />
     <EmbeddedResource Include="$(ModuleDir)Assets\EntryPlus.png" LogicalName="EntryPlus.png" />
+    <!-- same as the module: the original Android Auto icon of the Media menu (row and preview) -->
+    <EmbeddedResource Include="$(ModuleDir)Assets\aa_row_icon_63x54.png" LogicalName="aa_row_icon_63x54.png" />
+    <EmbeddedResource Include="$(ModuleDir)Assets\aa_content_preview_549x484.png" LogicalName="aa_content_preview_549x484.png" />
   </ItemGroup>
 
   <ItemGroup>
