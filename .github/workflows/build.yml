@@ -3,7 +3,7 @@ name: Build, test and screenshots
 # On every push and by hand: runs the detection tests, builds HU-Suite-Plus.exe on Windows, checks the version inside
 # the exe, and takes screenshots of the real windows (home page in Italian and English, modules opened from the
 # suite - NBT Companion, MGU Plus, Entry Plus -, the question shown when a module is closed, the home page again after
-# answering Yes). Exe and screenshots are kept as artifacts of the run.
+# answering Yes, the remote session window). Exe and screenshots are kept as artifacts of the run.
 
 on:
   push:
@@ -86,6 +86,14 @@ jobs:
             Start-Sleep -Seconds 8
             Shot "1-home-$lang"
             if ($lang -eq "it") {
+              # remote session window (no Tailscale app and no OAuth client on the runner: shows what is missing)
+              Click $w "Sessione remota"
+              $r = Find-Window "Sessione remota" 30
+              if ($r -eq $null) { throw "remote session window not shown" }
+              Start-Sleep -Seconds 6
+              Shot "6-remote-session-$lang"
+              $r.GetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern).Close()
+              Start-Sleep -Seconds 2
               Click $w "Apri NBT Companion"
               $m = Find-Window "NBT Companion" 60
               Start-Sleep -Seconds 10

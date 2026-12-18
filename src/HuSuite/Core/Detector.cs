@@ -159,6 +159,69 @@ namespace HuSuite.Core
             return d;
         }
 
+        /// <summary>
+        /// Same steps as Run, on the PC of a remote session (HU Suite Remote Agent): adapters, vehicle announcement,
+        /// SVK read by the Agent (22 F1 01 only), rules of this PC on the raw answer.
+        /// </summary>
+        public static Detection RunRemote(Remote.RemoteClient rc)
+        {
+            List<string> ll = rc.Adapters();
+            if (ll.Count == 0)
+            {
+                return new Detection
+                {
+                    State = DetectState.NoLink,
+                    It = "PC remoto: nessuna scheda di rete con indirizzo 169.254.x.x. Il cavo ENET va collegato all'auto e a quel PC.",
+                    En = "Remote PC: no network adapter with a 169.254.x.x address. The ENET cable must be plugged into the car and that PC.",
+                };
+            }
+            Gateway? gw = rc.Discover();
+            if (gw == null)
+            {
+                return new Detection
+                {
+                    State = DetectState.NoGateway,
+                    It = "PC remoto: cavo collegato (" + string.Join(", ", ll) + ") ma l'auto non risponde all'annuncio HSFZ (UDP 6811): il quadro va acceso.",
+                    En = "Remote PC: cable plugged in (" + string.Join(", ", ll) + ") but the car does not answer the HSFZ announcement (UDP 6811): the ignition must be on.",
+                };
+            }
+            Log.Write("Remote car found: gateway " + gw.Ip + (gw.LocalAddress.Length > 0 ? " (adapter " + gw.LocalAddress + ")" : "") + ", VIN " + (gw.Vin.Length > 0 ? gw.Vin : "-"));
+            var reading = new SvkReading();
+            try
+            {
+                reading.Payload = rc.ReadSvk(gw.Ip);
+                Log.Write("Remote SVK raw (" + reading.Payload.Length + " bytes): " + Hex.Of(reading.Payload));
+                reading.Svk = Svk.Parse(reading.Payload);
+            }
+            catch (StepException ex)
+            {
+                reading.Error = ex.Message;
+            }
+            catch (SvkException ex)
+            {
+                reading.Error = ex.Message;
+            }
+            if (reading.Svk == null)
+            {
+                return new Detection
+                {
+                    State = DetectState.NoSvk,
+                    Gateway = gw,
+                    Reading = reading,
+                    It = "PC remoto: auto trovata (gateway " + gw.Ip + "), identificazione della testata non letta: " + reading.Error,
+                    En = "Remote PC: car found (gateway " + gw.Ip + "), head unit identification not read: " + reading.Error,
+                };
+            }
+            Detection d = Classify(reading.Svk);
+            d.State = DetectState.Read;
+            d.Gateway = gw;
+            d.Reading = reading;
+            Log.Write("Remote head unit SVK: " + reading.Svk.Summary());
+            Log.Write("Remote detection: " + d.En + (d.Proposed != null ? " Proposed module: " + d.Proposed + "." : ""));
+            SaveUnitFile(d);
+            return d;
+        }
+
         /// <summary>Rules on the SVK only (no network): used by Run and by the tests.</summary>
         public static Detection Classify(Svk svk)
         {

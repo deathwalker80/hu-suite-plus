@@ -16,6 +16,7 @@ namespace HuSuite.Tests
     ///  2. Announcement reply parser against MGU Plus's parse_reply.
     ///  3. Classification of the suite (NBT family, MGU, unknown, learned choice).
     ///  4. HSFZ SVK read against a fake gateway on 127.0.0.1:6801 (ack, foreign answer, response pending, answer).
+    ///  5. Remote session (RemoteTests.cs): invite, peer lookup in tailscale status, handshake and detection with a fake Agent.
     /// </summary>
     internal static class Program
     {
@@ -30,6 +31,7 @@ namespace HuSuite.Tests
             RepliesAgainstPython(doc.RootElement.GetProperty("replies"));
             Classification();
             FakeGateway();
+            RemoteTests.Run(Check);
             Console.WriteLine((_fail == 0 ? "ALL PASS" : "FAILED") + ": " + _pass + " passed, " + _fail + " failed");
             return _fail == 0 ? 0 : 1;
         }

@@ -29,6 +29,7 @@ namespace HuSuite.UI
         private string _lastLogged = "";
         private volatile bool _detecting;
         private bool _busy;
+        private RemoteForm? _remote;
 
         private LogView _log = null!;
         private BusyBar _busyBar = null!;
@@ -196,10 +197,15 @@ namespace HuSuite.UI
             upd.MinimumSize = new Size(130, 34);
             upd.Click += (s, e) => RunTask(L.T("Controllo aggiornamenti di HU Suite Plus", "HU Suite Plus update check"), () => CheckUpdate(true));
             header.Controls.Add(upd);
+            var remote = Theme.Button(L.T("Sessione remota", "Remote session"));
+            remote.MinimumSize = new Size(150, 34);
+            remote.Click += (s, e) => OpenRemote();
+            header.Controls.Add(remote);
             header.Resize += (s, e) =>
             {
                 lang.Location = new Point(header.Width - lang.Width - 18, 15);
                 upd.Location = new Point(lang.Left - upd.Width - 10, 15);
+                remote.Location = new Point(upd.Left - remote.Width - 10, 15);
             };
             return header;
         }
@@ -406,6 +412,20 @@ namespace HuSuite.UI
         }
 
         // ------------------------------------------------------------------ actions
+
+        /// <summary>One remote session window at a time, beside the home page (the log stays visible here).</summary>
+        private void OpenRemote()
+        {
+            if (_remote != null && !_remote.IsDisposed)
+            {
+                _remote.Activate();
+                return;
+            }
+            Log.Write("Remote session window opened");
+            _remote = new RemoteForm();
+            _remote.FormClosed += (s, e) => _remote = null;
+            _remote.Show(this);
+        }
 
         private void OnTileAction(ModuleSpec m)
         {

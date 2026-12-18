@@ -4,13 +4,13 @@ One Windows program (a single `.exe`, nothing to install) for people who work on
 head unit is connected with the ENET cable and opens the right program for it. It brings together DeathWalkeR's single
 apps, which stay available on their own for those who work only on their own car.
 
-**Status: 0.3.2, not tested in a car yet.** The detection was checked against MGU Plus's own parser (410 SVK answers,
+**Status: 0.4.0, not tested in a car yet.** The detection was checked against MGU Plus's own parser (410 SVK answers,
 same result case by case) and against a simulated HSFZ gateway. MGU Plus 2.0.0 (C#) was checked against MGU Plus
 1.4.1 (Python) byte for byte and against a simulated MGU, see its repository.
 
 ## Modules
 
-| Module | Head units | In 0.3.2 | Source |
+| Module | Head units | In 0.4.0 | Source |
 |---|---|---|---|
 | NBT Companion | NBT EVO (ID4 / ID5 / ID6) - BMW, MINI, Toyota Supra | 1.3.0 | [deathwalker80/nbt-companion](https://github.com/deathwalker80/nbt-companion) |
 | NBT Companion Classic | Original NBT (2013-2016) - BMW, MINI | 1.0.0 | [deathwalker80/nbt-companion-classic](https://github.com/deathwalker80/nbt-companion-classic) |
@@ -56,6 +56,22 @@ and the suite refuses to open a module whose single app is already running, so t
 head unit together. When the module is closed the suite asks whether to go back to the home page (a new, clean instance
 of the suite: nothing of the module keeps running in the background) or to exit.
 
+## Remote session (beta, read only)
+
+For a car that is not at your PC. The person at the car runs **HU Suite Remote Agent** (a small separate program, not
+this suite) with the ENET cable plugged into the car and into their PC; the two programs meet over
+[Tailscale](https://tailscale.com).
+
+- In this phase the suite can only **read** remotely: the `169.254.x.x` adapters of the remote PC, the vehicle
+  announcement (gateway IP and VIN) and the head unit SVK (`22 F1 01`). The Agent itself refuses every other request.
+  The modules open only with the car connected to this PC.
+- Setup on this PC: the Tailscale app, signed in; an OAuth client of your tailnet with the `auth_keys` scope and the
+  tag `tag:hu-agent` (the suite keeps it encrypted for your Windows user); a tailnet policy that lets your devices reach
+  `tag:hu-agent` on TCP 6870 and gives that tag no access to anything.
+- For every session the suite creates a one-time, ephemeral, pre-approved auth key valid 60 minutes and an invite code
+  that carries it together with a random 32-byte session secret. Both sides prove they hold the secret (HMAC-SHA256,
+  both ways) before anything is asked. When the session ends Tailscale removes the Agent's node.
+
 ## Build
 
 ```
@@ -79,3 +95,10 @@ giusto (NBT Companion, NBT Companion Classic, Entry Plus, MGU Plus). Le app
 singole restano disponibili per chi lavora solo sulla propria auto. Il rilevamento e' in sola lettura: annuncio HSFZ
 (UDP 6811) e una sola lettura SVK (`22 F1 01`) per auto. Quello che la tabella non sa lo scegli tu, e la scelta viene
 ricordata su quel PC come proposta. Ogni lettura viene salvata in `Documenti\HU-Suite-Plus\units\`.
+
+Sessione remota (beta, sola lettura): per un'auto che non e' al tuo PC. Chi e' all'auto avvia HU Suite Remote Agent
+col cavo ENET collegato all'auto e al suo PC; i due programmi si trovano tramite Tailscale. In questa fase a distanza si
+legge solo l'identificazione (schede 169.254.x.x, gateway e telaio, SVK della testata): ogni altra richiesta viene
+rifiutata dall'Agent. Per ogni sessione la suite crea una chiave Tailscale monouso e temporanea (60 minuti) e un codice
+di invito con un segreto casuale; i due programmi dimostrano a vicenda di avere quel segreto prima di qualsiasi
+richiesta.
