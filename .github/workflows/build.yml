@@ -60,11 +60,16 @@ jobs:
             $g.Dispose(); $bmp.Dispose()
             Write-Host "shot $name"
           }
-          function Find-Window($titlePart, $seconds) {
+          # top-level windows and the windows they own (UI Automation lists an owned window under its owner)
+          function Find-Window($titlePart, $seconds, $exclude = $null) {
             $root = [System.Windows.Automation.AutomationElement]::RootElement
+            $isWindow = New-Object System.Windows.Automation.PropertyCondition([System.Windows.Automation.AutomationElement]::ControlTypeProperty, [System.Windows.Automation.ControlType]::Window)
             for ($i = 0; $i -lt $seconds * 2; $i++) {
               foreach ($w in $root.FindAll([System.Windows.Automation.TreeScope]::Children, [System.Windows.Automation.Condition]::TrueCondition)) {
-                if ($w.Current.Name -like "*$titlePart*") { return $w }
+                if ($w.Current.Name -like "*$titlePart*" -and ($exclude -eq $null -or $w.Current.Name -notlike "*$exclude*")) { return $w }
+                foreach ($o in $w.FindAll([System.Windows.Automation.TreeScope]::Children, $isWindow)) {
+                  if ($o.Current.Name -like "*$titlePart*" -and ($exclude -eq $null -or $o.Current.Name -notlike "*$exclude*")) { return $o }
+                }
               }
               Start-Sleep -Milliseconds 500
             }
@@ -75,6 +80,21 @@ jobs:
             $el = $window.FindFirst([System.Windows.Automation.TreeScope]::Descendants, $cond)
             if ($el -eq $null) { throw "button '$name' not found" }
             $el.GetCurrentPattern([System.Windows.Automation.InvokePattern]::Pattern).Invoke()
+          }
+          # a real mouse click: does not wait for the handler, so it works on buttons that open a modal question
+          Add-Type -Name Mouse -Namespace Ci -MemberDefinition @"
+          [DllImport("user32.dll")] public static extern bool SetCursorPos(int x, int y);
+          [DllImport("user32.dll")] public static extern void mouse_event(uint f, uint dx, uint dy, uint d, System.UIntPtr e);
+          "@
+          function Click-Mouse($window, $name) {
+            $cond = New-Object System.Windows.Automation.PropertyCondition([System.Windows.Automation.AutomationElement]::NameProperty, $name)
+            $el = $window.FindFirst([System.Windows.Automation.TreeScope]::Descendants, $cond)
+            if ($el -eq $null) { throw "button '$name' not found" }
+            $r = $el.Current.BoundingRectangle
+            [Ci.Mouse]::SetCursorPos([int]($r.X + $r.Width / 2), [int]($r.Y + $r.Height / 2)) | Out-Null
+            Start-Sleep -Milliseconds 200
+            [Ci.Mouse]::mouse_event(0x0002, 0, 0, 0, [System.UIntPtr]::Zero)
+            [Ci.Mouse]::mouse_event(0x0004, 0, 0, 0, [System.UIntPtr]::Zero)
           }
           $settings = Join-Path $env:LOCALAPPDATA "HU-Suite-Plus"
           New-Item -ItemType Directory -Force $settings | Out-Null
@@ -138,6 +158,20 @@ jobs:
             if (-not $p.HasExited) { Stop-Process -Id $p.Id -Force }
             Start-Sleep -Seconds 2
           }
+
+      - name: Logs
+        if: always()
+        shell: powershell
+        run: |
+          New-Item -ItemType Directory -Force shots | Out-Null
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+          $bmp = New-Object System.Drawing.Bitmap $b.Width, $b.Height
+          $g = [System.Drawing.Graphics]::FromImage($bmp)
+          $g.CopyFromScreen($b.Location, [System.Drawing.Point]::Empty, $b.Size)
+          $bmp.Save("shots/9-screen-at-end.png", [System.Drawing.Imaging.ImageFormat]::Png)
+          $g.Dispose(); $bmp.Dispose()
+          $settings = Join-Path $env:LOCALAPPDATA "HU-Suite-Plus"
           Copy-Item (Join-Path $settings "logs\*.log") shots/ -ErrorAction SilentlyContinue
           Copy-Item (Join-Path $env:LOCALAPPDATA "NBT-Companion\logs\*.log") shots/ -ErrorAction SilentlyContinue
           Copy-Item (Join-Path $env:LOCALAPPDATA "Entry-Plus\logs\*.log") shots/ -ErrorAction SilentlyContinue
