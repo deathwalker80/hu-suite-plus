@@ -17,6 +17,7 @@ namespace HuSuite.Tests
     ///  3. Classification of the suite (NBT family, MGU, unknown, learned choice).
     ///  4. HSFZ SVK read against a fake gateway on 127.0.0.1:6801 (ack, foreign answer, response pending, answer).
     ///  5. Remote session (RemoteTests.cs): invite, peer lookup in tailscale status, handshake and detection with a fake Agent.
+    ///  6. carimage-tool carried by the suite: its bytes, and the module's sources, are the ones written in carimage-tool.sha256.
     /// </summary>
     internal static class Program
     {
@@ -32,6 +33,7 @@ namespace HuSuite.Tests
             Classification();
             FakeGateway();
             RemoteTests.Run(Check);
+            HeadUnitProgram(Path.GetFullPath(Path.Combine(Path.GetDirectoryName(Path.GetFullPath(casesFile))!, "..", "..")));
             Console.WriteLine((_fail == 0 ? "ALL PASS" : "FAILED") + ": " + _pass + " passed, " + _fail + " failed");
             return _fail == 0 ? 0 : 1;
         }
@@ -47,6 +49,26 @@ namespace HuSuite.Tests
                 _fail++;
                 Console.WriteLine("FAIL " + what);
             }
+        }
+
+        /// <summary>The program for the head unit was built from the sources of the module as it is now.</summary>
+        private static void HeadUnitProgram(string repo)
+        {
+            string dir = Path.Combine(repo, "src", "Modules", "CarImage", "HeadUnit");
+            int seen = 0;
+            foreach (string line in File.ReadAllLines(Path.Combine(dir, "carimage-tool.sha256")).Where(l => l.Length > 66 && l[0] != '#'))
+            {
+                string name = line.Substring(66);
+                bool program = name == "carimage-tool";
+                byte[] data = File.ReadAllBytes(program ? Path.Combine(dir, name) : Path.Combine(repo, "modules", "car-image-plus", name));
+                if (!program)
+                {
+                    data = System.Text.Encoding.Latin1.GetBytes(System.Text.Encoding.Latin1.GetString(data).Replace("\r\n", "\n"));
+                }
+                Check(Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(data)).ToLowerInvariant() == line.Substring(0, 64), "carimage-tool.sha256: " + name);
+                seen++;
+            }
+            Check(seen == 6, "carimage-tool.sha256: program and 5 sources");
         }
 
         private static byte[] FromHex(string h)

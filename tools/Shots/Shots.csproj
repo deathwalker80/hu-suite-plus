@@ -1,0 +1,56 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Pictures of the suite's own windows (home page, remote session) at every screen case, without changing the scale of
+    the screen: each window is built with the scale and the room of the chosen screen (Theme.Init(dpi),
+    SuiteForm.FitClient), out of sight, and drawn to a PNG. Same sources as the suite, only Program.cs is this one.
+    Used by build.yml, not shipped. Never touches a head unit: the identified car in the pictures is simulated.
+  -->
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>12.0</LangVersion>
+    <RootNamespace>HuSuite</RootNamespace>
+    <AssemblyName>HU-Suite-Plus-Shots</AssemblyName>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <SatelliteResourceLanguages>en;it</SatelliteResourceLanguages>
+    <SuiteDir>$(MSBuildThisFileDirectory)..\..\src\HuSuite\</SuiteDir>
+  </PropertyGroup>
+
+  <!-- the version shown is the suite's own -->
+  <Target Name="ReadSuiteVersion" BeforeTargets="GetAssemblyVersion;GenerateAssemblyInfo;CoreGenerateAssemblyInfo">
+    <XmlPeek XmlInputPath="$(SuiteDir)HuSuite.csproj" Query="/Project/PropertyGroup/InformationalVersion/text()">
+      <Output TaskParameter="Result" PropertyName="InformationalVersion" />
+    </XmlPeek>
+    <PropertyGroup>
+      <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    </PropertyGroup>
+  </Target>
+
+  <ItemGroup>
+    <Compile Include="$(SuiteDir)**\*.cs" Exclude="$(SuiteDir)Program.cs;$(SuiteDir)obj\**;$(SuiteDir)bin\**" />
+    <Compile Include="Program.cs" />
+    <EmbeddedResource Include="$(SuiteDir)Assets\HuSuite.png" LogicalName="HuSuite.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Modules\NbtEvo\NbtEvo.csproj" />
+    <ProjectReference Include="..\..\src\Modules\NbtClassic\NbtClassic.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Entry\Entry.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Mgu\Mgu.csproj" />
+    <ProjectReference Include="..\..\src\Modules\CarImage\CarImage.csproj" />
+  </ItemGroup>
+
+</Project>

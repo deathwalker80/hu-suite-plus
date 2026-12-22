@@ -44,6 +44,18 @@ jobs:
           if ($inside -ne $wanted) { throw "The exe reports $inside, the csproj says $wanted" }
           (Get-FileHash $exe -Algorithm SHA256).Hash.ToLowerInvariant() | Tee-Object -FilePath out/HU-Suite-Plus.exe.sha256
 
+      # the suite's own windows at every screen case (scale of Windows and size of the screen), checked for anything cut
+      - name: Screen cases
+        shell: powershell
+        run: |
+          $ErrorActionPreference = "Stop"
+          try { Set-DisplayResolution -Width 1920 -Height 1080 -Force } catch { Write-Host "resolution not changed: $_" }
+          dotnet build tools/Shots/Shots.csproj -c Release -o out-shots
+          if ($LASTEXITCODE -ne 0) { throw "Shots not built" }
+          $p = Start-Process out-shots/HU-Suite-Plus-Shots.exe -ArgumentList "shots/screens" -PassThru -Wait
+          Get-Content shots/screens/*.txt
+          if ($p.ExitCode -ne 0) { throw "$($p.ExitCode) screen cases with something cut" }
+
       - name: Screenshots
         shell: powershell
         run: |
@@ -153,6 +165,21 @@ jobs:
               $q = Find-Window "HU Suite Plus" 20
               Click $q "No"
               Start-Sleep -Seconds 3
+              # "No" closed the suite: started again for Car Image Plus
+              $p = Start-Process out/HU-Suite-Plus.exe -PassThru
+              $w = Find-Window "HU Suite Plus" 60
+              if ($w -eq $null) { throw "home page not shown again" }
+              Start-Sleep -Seconds 8
+              Click $w "Apri Car Image Plus"
+              $m = Find-Window "Car Image Plus" 60
+              if ($m -eq $null) { throw "Car Image Plus not shown" }
+              Start-Sleep -Seconds 6
+              Shot "2d-module-car-image-plus-$lang"
+              $m.GetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern).Close()
+              Start-Sleep -Seconds 3
+              $q = Find-Window "HU Suite Plus" 20
+              Click $q "No"
+              Start-Sleep -Seconds 3
             }
             if ($lang -eq "en") {
               # back to the home page: closing a module and answering Yes starts a new, clean instance
@@ -191,6 +218,7 @@ jobs:
           Copy-Item (Join-Path $env:LOCALAPPDATA "NBT-Companion\logs\*.log") shots/ -ErrorAction SilentlyContinue
           Copy-Item (Join-Path $env:LOCALAPPDATA "Entry-Plus\logs\*.log") shots/ -ErrorAction SilentlyContinue
           Copy-Item (Join-Path $env:LOCALAPPDATA "MGU-Plus\data\logs\*.log") shots/ -ErrorAction SilentlyContinue
+          Copy-Item (Join-Path $env:LOCALAPPDATA "Car-Image-Plus\logs\*.log") shots/ -ErrorAction SilentlyContinue
 
       - uses: actions/upload-artifact@v4
         if: always()

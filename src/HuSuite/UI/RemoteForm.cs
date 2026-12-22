@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Drawing;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -31,6 +32,10 @@ namespace HuSuite.UI
         private Button _again = null!;
         private Button _close = null!;
         private BusyBar _busyBar = null!;
+        private TableLayoutPanel _root = null!;
+        private Label _note = null!;
+        private ScrollPane _pane = null!;
+        private readonly List<Label> _lines = new List<Label>();
 
         private Invite? _invite;
         private RemoteClient? _client;
@@ -42,11 +47,10 @@ namespace HuSuite.UI
             BackColor = Theme.Back;
             ForeColor = Theme.Text;
             Font = Theme.Body;
-            MinimumSize = new Size(940, 760);
-            Size = new Size(1040, 820);
             StartPosition = FormStartPosition.CenterParent;
             Theme.DarkTitleBar(this);
             BuildUi();
+            StartSize();
             _poll.Tick += (s, e) => Poll();
             Shown += (s, e) => RefreshTailscale();
             FormClosed += (s, e) =>
@@ -61,23 +65,23 @@ namespace HuSuite.UI
 
         private void BuildUi()
         {
-            var root = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 6, BackColor = Theme.Back, Padding = new Padding(16, 0, 16, 14) };
+            var root = new TableLayoutPanel { ColumnCount = 1, RowCount = 6, BackColor = Theme.Back, Padding = Theme.P(16, 0, 16, 14) };
             root.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
-            root.RowStyles.Add(new RowStyle(SizeType.Absolute, 3));
+            root.RowStyles.Add(new RowStyle(SizeType.Absolute, Theme.S(3)));
             root.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             root.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             root.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             root.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
             root.RowStyles.Add(new RowStyle(SizeType.AutoSize));
 
-            _busyBar = new BusyBar { Dock = DockStyle.Fill, Margin = new Padding(0, 0, 0, 10) };
+            _busyBar = new BusyBar { Dock = DockStyle.Fill, Margin = new Padding(0) };
             root.Controls.Add(_busyBar, 0, 0);
 
             // 1. Tailscale on this PC + OAuth client
             var ts = NewCard(L.T("1. Tailscale su questo PC", "1. Tailscale on this PC"), out TableLayoutPanel tsGrid);
             _tsState = Line(tsGrid);
             _oauthState = Line(tsGrid);
-            var fields = new TableLayoutPanel { AutoSize = true, ColumnCount = 4, BackColor = Theme.Panel, Dock = DockStyle.Fill, Margin = new Padding(0, 4, 0, 4) };
+            var fields = new TableLayoutPanel { AutoSize = true, ColumnCount = 4, BackColor = Theme.Panel, Dock = DockStyle.Fill, Margin = Theme.P(0, 4, 0, 4) };
             fields.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
             fields.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 40));
             fields.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
@@ -88,9 +92,9 @@ namespace HuSuite.UI
             _clientSecret.Dock = DockStyle.Fill;
             _clientSecret.UseSystemPasswordChar = true;
             fields.Controls.Add(Theme.Label(L.T("Client ID", "Client ID"), Theme.Small, Theme.Dim), 0, 0);
-            fields.Controls.Add(new Frame(_clientId) { Dock = DockStyle.Fill, Height = 30, Margin = new Padding(0, 0, 14, 0) }, 1, 0);
+            fields.Controls.Add(new Frame(_clientId) { Dock = DockStyle.Fill, Height = Theme.S(30), Margin = Theme.P(0, 0, 14, 0) }, 1, 0);
             fields.Controls.Add(Theme.Label(L.T("Segreto", "Secret"), Theme.Small, Theme.Dim), 2, 0);
-            fields.Controls.Add(new Frame(_clientSecret) { Dock = DockStyle.Fill, Height = 30 }, 3, 0);
+            fields.Controls.Add(new Frame(_clientSecret) { Dock = DockStyle.Fill, Height = Theme.S(30), Margin = new Padding(0) }, 3, 0);
             tsGrid.Controls.Add(fields);
             var tsButtons = Buttons(tsGrid);
             var save = Theme.Button(L.T("Salva client", "Save client"));
@@ -104,6 +108,7 @@ namespace HuSuite.UI
             var check = Theme.Button(L.T("Controlla di nuovo", "Check again"));
             check.Click += (s, e) => RefreshTailscale();
             tsButtons.Controls.AddRange(new Control[] { save, forget, check });
+            ts.Margin = Theme.P(0, 10, 0, 10);
             root.Controls.Add(ts, 0, 1);
 
             // 2. invite
@@ -113,7 +118,7 @@ namespace HuSuite.UI
             _code = Theme.TextBox(true, true);
             _code.ReadOnly = true;
             _code.Dock = DockStyle.Fill;
-            invGrid.Controls.Add(new Frame(_code) { Dock = DockStyle.Fill, Height = 64, Margin = new Padding(0, 4, 0, 4) });
+            invGrid.Controls.Add(new Frame(_code) { Dock = DockStyle.Fill, Height = Theme.S(64), Margin = Theme.P(0, 4, 0, 4) });
             _codeInfo = Line(invGrid);
             var invButtons = Buttons(invGrid);
             _create = Theme.Button(L.T("Crea invito", "Create invite"), true);
@@ -150,20 +155,50 @@ namespace HuSuite.UI
             {
                 Dock = DockStyle.Fill,
                 AutoSize = true,
-                MaximumSize = new Size(1600, 0),
                 ForeColor = Theme.Dim,
-                Margin = new Padding(0, 10, 0, 0),
+                Margin = Theme.P(0, 10, 0, 0),
                 Text = L.T("Fase 1: a distanza si legge solo l'identificazione (gateway, telaio, SVK della testata). I moduli si aprono solo con l'auto collegata a questo PC. Tutto il dialogo con l'Agent e' nel log della finestra principale.",
                     "Phase 1: remotely only the identification is read (gateway, VIN, head unit SVK). The modules open only with the car connected to this PC. The whole talk with the Agent is in the log of the main window."),
             };
             root.Controls.Add(note, 0, 5);
-            Controls.Add(root);
+            _note = note;
+            _root = root;
+            _pane = new ScrollPane(root, NeedHeight) { Dock = DockStyle.Fill };
+            Controls.Add(_pane);
             ShowSession();
+        }
+
+        /// <summary>Height of the whole content at a given width, with every text wrapped at that width.</summary>
+        private int NeedHeight(int width)
+        {
+            int inner = width - _root.Padding.Horizontal - Theme.S(6);
+            _note.MaximumSize = new Size(inner, 0);
+            foreach (Label l in _lines)
+            {
+                l.MaximumSize = new Size(inner - Theme.S(32), 0);
+            }
+            return _root.GetPreferredSize(new Size(width, 0)).Height;
+        }
+
+        /// <summary>Size computed by StartSize (tools/Shots: Windows holds the real one to the screen it runs on).</summary>
+        internal Size WantedClient { get; private set; }
+
+        /// <summary>As high as its content, never larger than the screen: with less room the content scrolls.</summary>
+        private void StartSize()
+        {
+            Size room = SuiteForm.FitClient ?? (Screen.PrimaryScreen?.WorkingArea.Size ?? new Size(1366, 728));
+            int frameW = Width - ClientSize.Width;
+            int frameH = Height - ClientSize.Height;
+            int w = Math.Min(room.Width - frameW, Theme.S(1040));
+            int h = Math.Min(room.Height - frameH, NeedHeight(w) + Theme.S(60));
+            WantedClient = new Size(w, h);
+            ClientSize = WantedClient;
+            MinimumSize = new Size(Math.Min(room.Width, Theme.S(760)), Math.Min(room.Height, Theme.S(420)));
         }
 
         private static Card NewCard(string title, out TableLayoutPanel grid)
         {
-            var card = new Card { Dock = DockStyle.Fill, AutoSize = true, AutoSizeMode = AutoSizeMode.GrowAndShrink, Margin = new Padding(0, 0, 0, 10) };
+            var card = new Card { Dock = DockStyle.Fill, AutoSize = true, AutoSizeMode = AutoSizeMode.GrowAndShrink, Margin = Theme.P(0, 0, 0, 10) };
             grid = new TableLayoutPanel { Dock = DockStyle.Fill, AutoSize = true, ColumnCount = 1, BackColor = Theme.Panel };
             grid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
             grid.Controls.Add(Theme.Label(title, Theme.Bold, Theme.Dim));
@@ -171,16 +206,17 @@ namespace HuSuite.UI
             return card;
         }
 
-        private static Label Line(TableLayoutPanel grid)
+        private Label Line(TableLayoutPanel grid)
         {
-            var l = new Label { AutoSize = true, MaximumSize = new Size(1500, 0), ForeColor = Theme.Text, Margin = new Padding(0, 3, 0, 3) };
+            var l = new Label { AutoSize = true, ForeColor = Theme.Text, Margin = Theme.P(0, 3, 0, 3) };
+            _lines.Add(l);
             grid.Controls.Add(l);
             return l;
         }
 
         private static FlowLayoutPanel Buttons(TableLayoutPanel grid)
         {
-            var f = new FlowLayoutPanel { AutoSize = true, WrapContents = false, BackColor = Theme.Panel, Margin = new Padding(0, 6, 0, 0) };
+            var f = new FlowLayoutPanel { AutoSize = true, WrapContents = false, BackColor = Theme.Panel, Margin = Theme.P(0, 6, 0, 0) };
             grid.Controls.Add(f);
             return f;
         }
@@ -310,6 +346,7 @@ namespace HuSuite.UI
                 _result.Text = d.Text + (d.Gateway != null && d.Gateway.Vin.Length > 0 ? "  " + L.T("Telaio ", "VIN ") + d.Gateway.Vin + "." : "");
                 _result.ForeColor = d.State == DetectState.Read ? Theme.Good : Theme.Warn;
                 _svk.Text = d.Reading?.Svk != null ? "SVK: " + d.Reading.Svk.Summary() : "";
+                _pane.PerformLayout();
             });
         }
 
@@ -367,6 +404,7 @@ namespace HuSuite.UI
             _copy.Enabled = _invite != null;
             _again.Enabled = _client != null;
             _close.Enabled = _client != null || _invite != null;
+            _pane?.PerformLayout();
         }
 
         // ------------------------------------------------------------------ helpers

@@ -1,0 +1,66 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Car Image Plus inside HU Suite Plus. The sources are those of the submodule modules/car-image-plus (fixed commit),
+    compiled as they are. Only Program.cs is left out (the suite has its own); the app has no self-update.
+    HeadUnit/carimage-tool is the program for the head unit (ARM, QNX) built from the module's own sources with its
+    tool/build.sh: Windows has no need of clang to build the suite, and every build carries the same bytes
+    (carimage-tool.sha256, checked by HuSuite.Tests).
+    Version, assembly info and logo come from the module itself (see ReadModuleVersion below).
+  -->
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>12.0</LangVersion>
+    <RootNamespace>CarImagePlus</RootNamespace>
+    <AssemblyName>HuSuite.Module.CarImage</AssemblyName>
+    <Product>Car Image Plus</Product>
+    <Company>DeathWalkeR</Company>
+    <Authors>DeathWalkeR</Authors>
+    <Copyright>Copyright (c) 2026 DeathWalkeR</Copyright>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <SatelliteResourceLanguages>en;it</SatelliteResourceLanguages>
+    <DebugType>embedded</DebugType>
+    <ModuleDir>$(MSBuildThisFileDirectory)..\..\..\modules\car-image-plus\win\CarImagePlus\</ModuleDir>
+    <ModuleProject>$(ModuleDir)CarImagePlus.csproj</ModuleProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="$(ModuleDir)**\*.cs"
+             Exclude="$(ModuleDir)Program.cs;$(ModuleDir)obj\**;$(ModuleDir)bin\**" />
+    <EmbeddedResource Include="$(ModuleDir)Assets\CarImagePlus.png" LogicalName="CarImagePlus.png" />
+    <EmbeddedResource Include="HeadUnit\carimage-tool" LogicalName="carimage-tool" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- same SSH.NET as the module: 2024.2.0 is the last one with ssh-dss host keys -->
+    <PackageReference Include="SSH.NET" Version="2024.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- same suppressions as the module: both advisories are about ScpClient, never used -->
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-mggc-4xg6-vcxf" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-q939-rpr3-3284" />
+  </ItemGroup>
+
+  <!-- The module keeps its own version (AppInfo.Version reads it): taken from the module's csproj, never typed here. -->
+  <Target Name="ReadModuleVersion" BeforeTargets="GetAssemblyVersion;GenerateAssemblyInfo">
+    <XmlPeek XmlInputPath="$(ModuleProject)" Query="/Project/PropertyGroup/Version/text()">
+      <Output TaskParameter="Result" PropertyName="PeekedVersion" />
+    </XmlPeek>
+    <Error Condition="'$(PeekedVersion)' == ''" Text="Version not found in $(ModuleProject)" />
+    <PropertyGroup>
+      <Version>$(PeekedVersion)</Version>
+      <AssemblyVersion>$(PeekedVersion).0</AssemblyVersion>
+      <FileVersion>$(PeekedVersion).0</FileVersion>
+      <InformationalVersion>$(PeekedVersion)</InformationalVersion>
+    </PropertyGroup>
+  </Target>
+
+</Project>

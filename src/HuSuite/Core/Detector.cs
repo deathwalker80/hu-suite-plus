@@ -16,7 +16,11 @@ namespace HuSuite.Core
         public const string Entry = "entry";
         public const string Mgu = "mgu";
 
+        /// <summary>The modules the detection can point to.</summary>
         public static readonly string[] All = { NbtEvo, NbtClassic, Entry, Mgu };
+
+        /// <summary>Extra program for NBT EVO units (picture of the car): never proposed by the detection nor remembered as a choice.</summary>
+        public const string CarImage = "carimage";
     }
 
     public enum DetectState
@@ -319,6 +323,8 @@ namespace HuSuite.Core
                     return "Entry Plus";
                 case ModuleIds.Mgu:
                     return "MGU Plus";
+                case ModuleIds.CarImage:
+                    return "Car Image Plus";
                 default:
                     return id;
             }

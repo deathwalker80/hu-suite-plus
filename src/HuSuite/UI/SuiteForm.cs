@@ -15,7 +15,7 @@ namespace HuSuite.UI
     /// with the same layout and the action always in the same place, complete log at the bottom.
     /// The look is the one of the single apps: the suite uses NBT Companion's Theme and controls as they are.
     /// </summary>
-    public sealed class SuiteForm : Form
+    public sealed partial class SuiteForm : Form
     {
         private const int DetectIntervalMs = 4000;
 
@@ -44,15 +44,15 @@ namespace HuSuite.UI
         /// <param name="open">Opens a module (returns false when it was not opened).</param>
         public SuiteForm(Settings settings, Func<ModuleSpec, bool> open)
         {
+            Theme.Init();
             _settings = settings;
             _open = open;
             Text = AppInfo.Name + " " + AppInfo.Version + " by DeathWalkeR";
             BackColor = Theme.Back;
             ForeColor = Theme.Text;
             Font = Theme.Body;
-            MinimumSize = new Size(1100, 760);
-            Size = new Size(1280, 900);
             StartPosition = FormStartPosition.CenterScreen;
+            StartSize();
             Theme.DarkTitleBar(this);
             try
             {
@@ -73,6 +73,7 @@ namespace HuSuite.UI
                 Log.Write("Module " + m.Name + (m.Available ? " " + m.Version + " (" + m.Repo + ")" : ": not in the suite yet"));
             }
             _timer.Tick += (s, e) => DetectTick();
+            Shown += (s, e) => FitToScreen();
             Shown += (s, e) =>
             {
                 // lines written before the window was on screen (a ListBox fed before its handle exists drops them)
@@ -122,11 +123,12 @@ namespace HuSuite.UI
                 Padding = new Padding(0),
             };
             root.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
-            root.RowStyles.Add(new RowStyle(SizeType.Absolute, 64));
-            root.RowStyles.Add(new RowStyle(SizeType.Absolute, 3));
-            root.RowStyles.Add(new RowStyle(SizeType.Absolute, 46));
+            root.RowStyles.Add(new RowStyle(SizeType.Absolute, Theme.S(HeaderHeight)));
+            root.RowStyles.Add(new RowStyle(SizeType.Absolute, Theme.S(BusyHeight)));
+            root.RowStyles.Add(new RowStyle(SizeType.Absolute, Theme.S(StateHeight)));
             root.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
-            root.RowStyles.Add(new RowStyle(SizeType.Absolute, 200));
+            root.RowStyles.Add(new RowStyle(SizeType.Absolute, Theme.S(LogStart)));
+            root.SizeChanged += (s, e) => PlaceLog(root);
 
             root.Controls.Add(BuildHeader(), 0, 0);
 
@@ -137,7 +139,7 @@ namespace HuSuite.UI
             {
                 Dock = DockStyle.Fill,
                 BackColor = Theme.Back,
-                Padding = new Padding(16, 10, 0, 0),
+                Padding = Theme.P(16, 10, 0, 0),
                 WrapContents = false,
                 Margin = new Padding(0),
             };
@@ -161,24 +163,24 @@ namespace HuSuite.UI
             var header = new Panel { Dock = DockStyle.Fill, BackColor = Theme.Panel, Margin = new Padding(0) };
             var logo = new PictureBox
             {
-                Size = new Size(46, 46),
-                Location = new Point(14, 9),
+                Size = Theme.S(46, 46),
+                Location = new Point(Theme.S(14), Theme.S(9)),
                 SizeMode = PictureBoxSizeMode.Zoom,
                 Image = ModuleCatalog.Resource(typeof(SuiteForm).Assembly, "HuSuite.png"),
             };
             header.Controls.Add(logo);
             var title = Theme.Label(AppInfo.Name, Theme.Heading);
-            title.Location = new Point(68, 9);
+            title.Location = new Point(Theme.S(68), Theme.S(9));
             header.Controls.Add(title);
             var version = Theme.Label(AppInfo.Version + "  by DeathWalkeR", Theme.Small, Theme.Dim);
-            version.Location = new Point(70, 37);
+            version.Location = new Point(Theme.S(70), Theme.S(37));
             header.Controls.Add(version);
             var sub = Theme.Label(L.T("Riconosce la testata collegata col cavo ENET e apre il programma giusto",
                 "Recognises the head unit connected with the ENET cable and opens the right program"), Theme.Small, Theme.Dim);
-            sub.Location = new Point(68 + Math.Max(title.PreferredWidth, version.PreferredWidth) + 34, 23);
+            sub.Location = new Point(Theme.S(68) + Math.Max(title.PreferredWidth, version.PreferredWidth) + Theme.S(34), Theme.S(23));
             header.Controls.Add(sub);
             var lang = Theme.Button(L.English ? "Italiano" : "English");
-            lang.MinimumSize = new Size(100, 34);
+            lang.MinimumSize = Theme.S(100, 34);
             lang.Click += (s, e) =>
             {
                 if (_busy)
@@ -191,22 +193,25 @@ namespace HuSuite.UI
                 var lines = new List<(string text, Color color)>(_log.Lines);
                 BuildUi();
                 _log.SetLines(lines);
+                FitToScreen();
             };
             header.Controls.Add(lang);
             var upd = Theme.Button(L.T("Aggiornamenti", "Updates"));
-            upd.MinimumSize = new Size(130, 34);
+            upd.MinimumSize = Theme.S(130, 34);
             upd.Click += (s, e) => RunTask(L.T("Controllo aggiornamenti di HU Suite Plus", "HU Suite Plus update check"), () => CheckUpdate(true));
             header.Controls.Add(upd);
             var remote = Theme.Button(L.T("Sessione remota", "Remote session"));
-            remote.MinimumSize = new Size(150, 34);
+            remote.MinimumSize = Theme.S(150, 34);
             remote.Click += (s, e) => OpenRemote();
             header.Controls.Add(remote);
             header.Resize += (s, e) =>
             {
-                lang.Location = new Point(header.Width - lang.Width - 18, 15);
-                upd.Location = new Point(lang.Left - upd.Width - 10, 15);
-                remote.Location = new Point(upd.Left - remote.Width - 10, 15);
+                lang.Location = new Point(header.Width - lang.Width - Theme.S(18), Theme.S(15));
+                upd.Location = new Point(lang.Left - upd.Width - Theme.S(10), Theme.S(15));
+                remote.Location = new Point(upd.Left - remote.Width - Theme.S(10), Theme.S(15));
             };
+            _headerNeed = () => sub.Left + sub.PreferredWidth + Theme.S(20) + Theme.S(10) * 2 + Theme.S(18)
+                + remote.GetPreferredSize(Size.Empty).Width + upd.GetPreferredSize(Size.Empty).Width + lang.GetPreferredSize(Size.Empty).Width;
             return header;
         }
 
@@ -218,24 +223,24 @@ namespace HuSuite.UI
                 ColumnCount = 1,
                 RowCount = 2,
                 BackColor = Theme.Back,
-                Padding = new Padding(16, 4, 16, 6),
+                Padding = Theme.P(16, 4, 16, 6),
                 Margin = new Padding(0),
             };
             center.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
-            center.RowStyles.Add(new RowStyle(SizeType.Absolute, 170));
+            center.RowStyles.Add(new RowStyle(SizeType.Absolute, Theme.S(CarHeight)));
             center.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
 
             // connected car
-            var car = new Card { Dock = DockStyle.Fill, Margin = new Padding(0, 0, 0, 10) };
+            var car = new Card { Dock = DockStyle.Fill, Margin = Theme.P(0, 0, 0, 10) };
             var carGrid = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 4, BackColor = Theme.Panel };
             carGrid.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             carGrid.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
             carGrid.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             carGrid.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             carGrid.Controls.Add(Theme.Label(L.T("Auto collegata", "Connected car"), Theme.Bold, Theme.Dim), 0, 0);
-            _carText = new Label { Dock = DockStyle.Fill, ForeColor = Theme.Text, Font = Theme.Body, AutoSize = false, Margin = new Padding(0, 2, 0, 2) };
+            _carText = new Label { Dock = DockStyle.Fill, ForeColor = Theme.Text, Font = Theme.Body, AutoSize = false, Margin = Theme.P(0, 2, 0, 2) };
             carGrid.Controls.Add(_carText, 0, 1);
-            _carSvk = new Label { Dock = DockStyle.Fill, ForeColor = Theme.Dim, Font = Theme.Mono, AutoSize = false, Height = 22, AutoEllipsis = true, Margin = new Padding(0, 0, 0, 4) };
+            _carSvk = new Label { Dock = DockStyle.Fill, ForeColor = Theme.Dim, Font = Theme.Mono, AutoSize = false, Height = Theme.S(22), AutoEllipsis = true, Margin = Theme.P(0, 0, 0, 4) };
             carGrid.Controls.Add(_carSvk, 0, 2);
             var carButtons = new FlowLayoutPanel { AutoSize = true, WrapContents = false, BackColor = Theme.Panel, Margin = new Padding(0) };
             var again = Theme.Button(L.T("Rileva di nuovo", "Detect again"));
@@ -273,7 +278,7 @@ namespace HuSuite.UI
                 var tile = new ModuleTile(m)
                 {
                     Dock = DockStyle.Fill,
-                    Margin = new Padding(i == 0 ? 0 : 6, 0, i == ModuleCatalog.All.Count - 1 ? 0 : 6, 0),
+                    Margin = Theme.P(i == 0 ? 0 : 6, 0, i == ModuleCatalog.All.Count - 1 ? 0 : 6, 0),
                 };
                 tile.Action.Click += (s, e) => OnTileAction(m);
                 _tiles[m.Id] = tile;
@@ -285,10 +290,10 @@ namespace HuSuite.UI
 
         private Control BuildLog()
         {
-            var logOuter = new Panel { Dock = DockStyle.Fill, BackColor = Theme.Back, Padding = new Padding(16, 6, 16, 14), Margin = new Padding(0) };
-            var logCard = new Card { Dock = DockStyle.Fill, Padding = new Padding(14, 8, 14, 12) };
+            var logOuter = new Panel { Dock = DockStyle.Fill, BackColor = Theme.Back, Padding = Theme.P(16, 6, 16, 14), Margin = new Padding(0) };
+            var logCard = new Card { Dock = DockStyle.Fill, Padding = Theme.P(14, 8, 14, 12) };
             _log = new LogView { Dock = DockStyle.Fill };
-            var logBar = new TableLayoutPanel { Dock = DockStyle.Top, Height = 46, ColumnCount = 2, BackColor = Theme.Panel };
+            var logBar = new TableLayoutPanel { Dock = DockStyle.Top, Height = Theme.S(46), ColumnCount = 2, BackColor = Theme.Panel };
             logBar.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
             logBar.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
             var logTitle = Theme.Label(L.T("Log completo", "Complete log"), Theme.Bold, Theme.Dim);
@@ -298,7 +303,7 @@ namespace HuSuite.UI
             openLog.Click += (s, e) => OpenFolder(AppPaths.Logs);
             var clear = Theme.Button(L.T("Pulisci finestra", "Clear window"));
             clear.Click += (s, e) => _log.ClearLines();
-            var logButtons = new FlowLayoutPanel { AutoSize = true, WrapContents = false, BackColor = Theme.Panel, Margin = new Padding(0, 2, 0, 0) };
+            var logButtons = new FlowLayoutPanel { AutoSize = true, WrapContents = false, BackColor = Theme.Panel, Margin = Theme.P(0, 2, 0, 0) };
             logButtons.Controls.Add(openLog);
             logButtons.Controls.Add(clear);
             logBar.Controls.Add(logButtons, 1, 0);
@@ -408,7 +413,22 @@ namespace HuSuite.UI
             {
                 return TileState.Proposed;
             }
+            if (m.ExtraFor.Length > 0)
+            {
+                return FitsUnit(m, d) ? TileState.Extra : TileState.NotForThisUnit;
+            }
             return d.Candidates.Contains(m.Id) ? TileState.Possible : TileState.NotForThisUnit;
+        }
+
+        /// <summary>
+        /// The module fits the identification. An extra program fits where its module does, unless the choice remembered
+        /// for this unit is another module.
+        /// </summary>
+        private static bool FitsUnit(ModuleSpec m, Detection d)
+        {
+            return m.ExtraFor.Length == 0
+                ? d.Candidates.Contains(m.Id)
+                : d.Candidates.Contains(m.ExtraFor) && (d.Proposed == null || d.Proposed == m.ExtraFor);
         }
 
         // ------------------------------------------------------------------ actions
@@ -439,7 +459,7 @@ namespace HuSuite.UI
                 return;
             }
             Detection? d = _last;
-            if (d != null && d.State == DetectState.Read && !d.Candidates.Contains(m.Id))
+            if (d != null && d.State == DetectState.Read && !FitsUnit(m, d))
             {
                 DialogResult r = MessageBox.Show(this,
                     L.T("Secondo l'identificazione letta dalla testata, " + m.Name + " non e' il programma per questa unita'.\n\n", "According to the identification read from the head unit, " + m.Name + " is not the program for this unit.\n\n")
@@ -457,7 +477,7 @@ namespace HuSuite.UI
                 _timer.Start();
                 return;
             }
-            if (d != null && d.State == DetectState.Read && d.Match != DetectMatch.Known && d.Gateway != null)
+            if (m.ExtraFor.Length == 0 && d != null && d.State == DetectState.Read && d.Match != DetectMatch.Known && d.Gateway != null)
             {
                 Learned.Remember(d.Key, m.Id, d.Gateway.Vin);
             }

@@ -37,6 +37,12 @@
   </ItemGroup>
 
   <ItemGroup>
+    <!-- ScrollPane, used by the suite's own windows as the module has it -->
+    <InternalsVisibleTo Include="HU-Suite-Plus" />
+    <InternalsVisibleTo Include="HU-Suite-Plus-Shots" />
+  </ItemGroup>
+
+  <ItemGroup>
     <!-- same SSH.NET as the module: 2024.2.0 is the last one with ssh-dss host keys -->
     <PackageReference Include="SSH.NET" Version="2024.2.0" />
   </ItemGroup>

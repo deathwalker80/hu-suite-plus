@@ -21,6 +21,14 @@ namespace HuSuite.UI
         /// <summary>Mutex of the single app: while it is open the suite does not open the same module, and the reverse.</summary>
         public string MutexName { get; set; } = "";
 
+        /// <summary>
+        /// Empty for the modules the detection points to. For an extra program: the module whose units it works on.
+        /// </summary>
+        public string ExtraFor { get; set; } = "";
+
+        /// <summary>Never tried in a car: said on the tile, next to the version.</summary>
+        public bool Untried { get; set; }
+
         /// <summary>Null: the module is not in the suite yet.</summary>
         public Func<Form>? Create { get; set; }
 
@@ -115,6 +123,26 @@ namespace HuSuite.UI
                     s.Save();
                 },
                 Logo = () => Resource(typeof(MguPlus.UI.MainForm).Assembly, "MguPlus.png"),
+            },
+            new ModuleSpec
+            {
+                Id = ModuleIds.CarImage,
+                Name = "Car Image Plus",
+                UnitsIt = "Immagine dell'auto su NBT EVO (ID6) - BMW, MINI",
+                UnitsEn = "Picture of the car on NBT EVO (ID6) - BMW, MINI",
+                Version = AssemblyVersion(typeof(CarImagePlus.UI.MainForm).Assembly),
+                Repo = "deathwalker80/car-image-plus",
+                MutexName = "Car-Image-Plus-DeathWalkeR",
+                ExtraFor = ModuleIds.NbtEvo,
+                Untried = true,
+                Create = () => new CarImagePlus.UI.MainForm(),
+                SetEnglish = en =>
+                {
+                    CarImagePlus.Core.Settings s = CarImagePlus.Core.Settings.Load();
+                    s.Language = en ? "en" : "it";
+                    s.Save();
+                },
+                Logo = () => Resource(typeof(CarImagePlus.UI.MainForm).Assembly, "CarImagePlus.png"),
             },
         };
 

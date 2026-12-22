@@ -103,6 +103,8 @@ namespace HuSuite
             try
             {
                 m.SetEnglish?.Invoke(L.English);
+                // NBT Companion shares the theme with the home page: it computes its own fit from full size
+                NbtCompanion.UI.Theme.SetZoom(1f);
                 Log.Write("Opening " + m.Name + " " + m.Version + " (language " + (L.English ? "en" : "it") + ")");
                 form = m.Create();
             }
