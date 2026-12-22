@@ -3,9 +3,8 @@
   <!--
     Car Image Plus inside HU Suite Plus. The sources are those of the submodule modules/car-image-plus (fixed commit),
     compiled as they are. Only Program.cs is left out (the suite has its own); the app has no self-update.
-    HeadUnit/carimage-tool is the program for the head unit (ARM, QNX) built from the module's own sources with its
-    tool/build.sh: Windows has no need of clang to build the suite, and every build carries the same bytes
-    (carimage-tool.sha256, checked by HuSuite.Tests).
+    tool/out/carimage-tool is the program for the head unit (ARM, QNX): the build the module's own tests ran on, kept in
+    its repository. HuSuite.Tests checks that it is the one its release workflow asks for.
     Version, assembly info and logo come from the module itself (see ReadModuleVersion below).
   -->
 
@@ -35,7 +34,7 @@
     <Compile Include="$(ModuleDir)**\*.cs"
              Exclude="$(ModuleDir)Program.cs;$(ModuleDir)obj\**;$(ModuleDir)bin\**" />
     <EmbeddedResource Include="$(ModuleDir)Assets\CarImagePlus.png" LogicalName="CarImagePlus.png" />
-    <EmbeddedResource Include="HeadUnit\carimage-tool" LogicalName="carimage-tool" />
+    <EmbeddedResource Include="$(ModuleDir)..\..\tool\out\carimage-tool" LogicalName="carimage-tool" />
   </ItemGroup>
 
   <ItemGroup>

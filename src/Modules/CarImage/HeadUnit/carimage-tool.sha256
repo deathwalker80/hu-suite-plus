@@ -1,9 +1,0 @@
-# carimage-tool: built with modules/car-image-plus/tool/build.sh (clang and ld.lld 18.1.3), the same bytes at every build.
-# SHA-256 of the program and of the sources it was built from (line ends as LF). HuSuite.Tests refuses a module moved
-# to other sources without building the program again.
-4c341bd665d0bb81790b0182d0a3ae40318bb64587a8738206345d39799216d1  carimage-tool
-0e8010e41661c7d50d6f484e6c44ad8f6290104e23829ad8f3c32848074f7390  core/carimg.h
-7b0759bbe6631a82bc222403cfd80f4d33600c3b7d95f57c85e1be924bc2f9a8  tool/build.sh
-c9ceb8879d6563855ba645aeb37c51b3a754d7d9cc57e11200f575ca566fcb78  tool/carimage_tool.c
-652f76c67bc0ca7046cf921c46cd2dc1d53efc44c02da76996224f93ac2f7812  tool/crt0.S
-5af293674a069217c973b4c5e3ec9801e262b38948a1f892fd355bbfd2c1a5a0  tool/libc_stub.c

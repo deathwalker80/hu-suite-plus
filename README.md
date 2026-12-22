@@ -4,27 +4,27 @@ One Windows program (a single `.exe`, nothing to install) for people who work on
 head unit is connected with the ENET cable and opens the right program for it. It brings together DeathWalkeR's single
 apps, which stay available on their own for those who work only on their own car.
 
-**Status: 0.5.0, not tested in a car yet.** The detection was checked against MGU Plus's own parser (410 SVK answers,
+**Status: 0.5.1, not tested in a car yet.** The detection was checked against MGU Plus's own parser (410 SVK answers,
 same result case by case) and against a simulated HSFZ gateway. MGU Plus 2.0.0 (C#) was checked against MGU Plus
 1.4.1 (Python) byte for byte and against a simulated MGU, see its repository.
 
 ## Modules
 
-| Module | Head units | In 0.5.0 | Source |
+| Module | Head units | In 0.5.1 | Source |
 |---|---|---|---|
 | NBT Companion | NBT EVO (ID4 / ID5 / ID6) - BMW, MINI, Toyota Supra | 1.3.3 | [deathwalker80/nbt-companion](https://github.com/deathwalker80/nbt-companion) |
 | NBT Companion Classic | Original NBT (2013-2016) - BMW, MINI | 1.1.1 | [deathwalker80/nbt-companion-classic](https://github.com/deathwalker80/nbt-companion-classic) |
 | Entry Plus | EntryNav2 / Entry Evo - BMW, MINI | 1.0.7 | [deathwalker80/entry-plus](https://github.com/deathwalker80/entry-plus) |
 | MGU Plus | MGU iDrive 7 / iDrive 8 - BMW, MINI, Toyota | 2.3.0 | [deathwalker80/mgu-plus](https://github.com/deathwalker80/mgu-plus) |
-| Car Image Plus (extra) | Picture of the car on NBT EVO (ID6) - BMW, MINI. Not tried in a car yet | 0.0.1 | [deathwalker80/car-image-plus](https://github.com/deathwalker80/car-image-plus) |
+| Car Image Plus (extra) | Picture of the car on NBT EVO (ID6) - BMW, MINI. Not tried in a car yet | 0.1.0 | [deathwalker80/car-image-plus](https://github.com/deathwalker80/car-image-plus) |
 
 The modules are **not copies**: the suite repository holds the single apps as git submodules (`modules/`) at a fixed
 commit, and compiles their sources as they are. Only two files of each app are left out: `Program.cs` (the suite has its
 own) and `Core/SelfUpdate.cs`, replaced at build time by `src/Modules/<Module>/Hosted/SelfUpdate.cs` (same API, no
 self-update: inside the suite the running exe is `HU-Suite-Plus.exe`, and the suite updates itself, modules included).
-Car Image Plus has no self-update; its program for the head unit (`carimage-tool`, ARM QNX) is kept ready built in
-`src/Modules/CarImage/HeadUnit/`, with the SHA-256 of the program and of the sources it was built from, checked by the
-tests. It is an extra for units that NBT Companion works on: the detection never proposes it.
+Car Image Plus has no self-update; its program for the head unit (`carimage-tool`, ARM QNX) comes ready built from its
+repository (`tool/out/`), and the tests check that it is the build tested there. It is an extra for units that NBT
+Companion works on: the detection never proposes it.
 Moving a module to a newer version is moving its submodule to the new commit. Each module keeps its own version, its
 own settings, logs and backups (the same folders as the single app), so a car's data is the same in both.
 

@@ -17,7 +17,7 @@ namespace HuSuite.Tests
     ///  3. Classification of the suite (NBT family, MGU, unknown, learned choice).
     ///  4. HSFZ SVK read against a fake gateway on 127.0.0.1:6801 (ack, foreign answer, response pending, answer).
     ///  5. Remote session (RemoteTests.cs): invite, peer lookup in tailscale status, handshake and detection with a fake Agent.
-    ///  6. carimage-tool carried by the suite: its bytes, and the module's sources, are the ones written in carimage-tool.sha256.
+    ///  6. carimage-tool carried by the suite is the build tested in its own repository.
     /// </summary>
     internal static class Program
     {
@@ -51,24 +51,16 @@ namespace HuSuite.Tests
             }
         }
 
-        /// <summary>The program for the head unit was built from the sources of the module as it is now.</summary>
+        /// <summary>carimage-tool in the module is the build its author tested: the SHA-256 is in its release workflow.</summary>
         private static void HeadUnitProgram(string repo)
         {
-            string dir = Path.Combine(repo, "src", "Modules", "CarImage", "HeadUnit");
-            int seen = 0;
-            foreach (string line in File.ReadAllLines(Path.Combine(dir, "carimage-tool.sha256")).Where(l => l.Length > 66 && l[0] != '#'))
-            {
-                string name = line.Substring(66);
-                bool program = name == "carimage-tool";
-                byte[] data = File.ReadAllBytes(program ? Path.Combine(dir, name) : Path.Combine(repo, "modules", "car-image-plus", name));
-                if (!program)
-                {
-                    data = System.Text.Encoding.Latin1.GetBytes(System.Text.Encoding.Latin1.GetString(data).Replace("\r\n", "\n"));
-                }
-                Check(Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(data)).ToLowerInvariant() == line.Substring(0, 64), "carimage-tool.sha256: " + name);
-                seen++;
-            }
-            Check(seen == 6, "carimage-tool.sha256: program and 5 sources");
+            string dir = Path.Combine(repo, "modules", "car-image-plus");
+            var wanted = System.Text.RegularExpressions.Regex.Match(
+                File.ReadAllText(Path.Combine(dir, ".github", "workflows", "release-exe.yml")), "\\$wanted = \"([0-9a-f]{64})\"");
+            Check(wanted.Success, "carimage-tool: SHA-256 in the module's release workflow");
+            byte[] data = File.ReadAllBytes(Path.Combine(dir, "tool", "out", "carimage-tool"));
+            string sha = Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(data)).ToLowerInvariant();
+            Check(sha == wanted.Groups[1].Value, "carimage-tool: the tested build (" + sha + ")");
         }
 
         private static byte[] FromHex(string h)
