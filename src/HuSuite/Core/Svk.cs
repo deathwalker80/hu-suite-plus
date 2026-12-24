@@ -209,6 +209,9 @@ namespace HuSuite.Core
         /// <summary>MGU18 hardware (iDrive 7): seen 00005F31, 00005F32 - mgu7/diag.py MGU18_HWEL_PREFIX.</summary>
         public const string Mgu18HwelPrefix = "00005F3";
 
+        /// <summary>Other iDrive 7 hardware, recognised only together with software 030 - mgu7/diag.py ID7_HWEL_030.</summary>
+        public static readonly string[] Id7Hwel030 = { "0000786A", "0000786C", "0000786E" };
+
         /// <summary>Port of detect_variant: same order of checks, same texts.</summary>
         public static MguVariant DetectVariant(Svk svk)
         {
@@ -247,6 +250,18 @@ namespace HuSuite.Core
                     Software = sw,
                     It = "MGU iDrive 7 (MGU18, hardware " + hwelHex + ", software " + (sw ?? "?") + "): variante impostata in automatico.",
                     En = "MGU iDrive 7 (MGU18, hardware " + hwelHex + ", software " + (sw ?? "?") + "): variant set automatically.",
+                };
+            }
+            if (isKnownMgu && Id7Hwel030.Contains(hwelHex) && major == 30)
+            {
+                return new MguVariant
+                {
+                    Code = "id7",
+                    Family = "id7",
+                    Confidence = "sure",
+                    Software = sw,
+                    It = "MGU iDrive 7 (hardware " + hwelHex + ", software " + (sw ?? "?") + "): variante impostata in automatico.",
+                    En = "MGU iDrive 7 (hardware " + hwelHex + ", software " + (sw ?? "?") + "): variant set automatically.",
                 };
             }
             if (major == 36)

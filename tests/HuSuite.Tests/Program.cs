@@ -17,7 +17,8 @@ namespace HuSuite.Tests
     ///  3. Classification of the suite (NBT family, MGU, unknown, learned choice).
     ///  4. HSFZ SVK read against a fake gateway on 127.0.0.1:6801 (ack, foreign answer, response pending, answer).
     ///  5. Remote session (RemoteTests.cs): invite, peer lookup in tailscale status, handshake and detection with a fake Agent.
-    ///  6. carimage-tool carried by the suite is the build tested in its own repository.
+    ///  6. The iDrive 7 hardware list is the one of the MGU Plus carried by the suite.
+    ///  7. carimage-tool carried by the suite is the build tested in its own repository.
     /// </summary>
     internal static class Program
     {
@@ -33,6 +34,7 @@ namespace HuSuite.Tests
             Classification();
             FakeGateway();
             RemoteTests.Run(Check);
+            MguHardware(Path.GetFullPath(Path.Combine(Path.GetDirectoryName(Path.GetFullPath(casesFile))!, "..", "..")));
             HeadUnitProgram(Path.GetFullPath(Path.Combine(Path.GetDirectoryName(Path.GetFullPath(casesFile))!, "..", "..")));
             Console.WriteLine((_fail == 0 ? "ALL PASS" : "FAILED") + ": " + _pass + " passed, " + _fail + " failed");
             return _fail == 0 ? 0 : 1;
@@ -49,6 +51,15 @@ namespace HuSuite.Tests
                 _fail++;
                 Console.WriteLine("FAIL " + what);
             }
+        }
+
+        /// <summary>The iDrive 7 hardware the suite recognises is the list of the MGU Plus it carries.</summary>
+        private static void MguHardware(string repo)
+        {
+            string source = File.ReadAllText(Path.Combine(repo, "modules", "mgu-plus", "src", "MguPlus", "Core", "Diag.cs"));
+            var list = System.Text.RegularExpressions.Regex.Match(source, "string\\[\\] Id7Hwel030 = \\{([^}]*)\\}");
+            string[] theirs = list.Groups[1].Value.Split(',').Select(s => s.Trim().Trim('"')).ToArray();
+            Check(list.Success && theirs.SequenceEqual(MguRules.Id7Hwel030), "iDrive 7 hardware: suite " + string.Join(", ", MguRules.Id7Hwel030) + ", MGU Plus " + string.Join(", ", theirs));
         }
 
         /// <summary>carimage-tool in the module is the build its author tested: the SHA-256 is in its release workflow.</summary>

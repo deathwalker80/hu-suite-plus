@@ -36,6 +36,10 @@ cases.append(case(bytes.fromhex('62F101') + rec(1, 0x1234, 1, 0, 0) + rec(6, 0x1
 cases.append(case(bytes.fromhex('62F101') + rec(1, 0x1234, 1, 0, 0) + rec(6, 0x1FFD, 2, 3, 4) + rec(6, 0x1275, 2, 3, 4)))
 cases.append(case(bytes.fromhex('62F101') + rec(1, 0x2222, 9, 9, 9) + rec(6, 0x3333, 36, 1, 1)))
 cases.append(case(bytes.fromhex('62F101') + rec(3, 0x1, 1, 1, 1) + rec(1, 0x2, 2, 2, 2) + rec(6, 0x3F36, 3, 3, 3)))
+# hardware recognised as iDrive 7 only with software 030: every id of MGU Plus's list, with 030 and with 036
+for ident in diag.ID7_HWEL_030:
+    for major in (30, 36):
+        cases.append(case(bytes.fromhex('62F101') + rec(1, int(ident, 16), 1, 1, 4) + rec(6, 0x3F36, major, 16, 6)))
 cases.append(case(b''))
 cases.append(case(bytes.fromhex('0102030405')))
 cases.append(case(bytes.fromhex('62F101') + b'\xff' * 20))

@@ -106,6 +106,108 @@
    "is_supported_mgu": true
   },
   {
+   "payload": "62f101010000786a0101040600003f361e1006",
+   "records": [
+    "HWEL 0000786A_001.001.004",
+    "BTLD 00003F36_030.016.006"
+   ],
+   "variant": {
+    "code": "id7",
+    "family": "id7",
+    "confidence": "sure",
+    "software": "030.016.006",
+    "it": "MGU iDrive 7 (hardware 0000786A, software 030.016.006): variante impostata in automatico.",
+    "en": "MGU iDrive 7 (hardware 0000786A, software 030.016.006): variant set automatically."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "62f101010000786a0101040600003f36241006",
+   "records": [
+    "HWEL 0000786A_001.001.004",
+    "BTLD 00003F36_036.016.006"
+   ],
+   "variant": {
+    "code": null,
+    "family": "id8",
+    "confidence": "partial",
+    "software": "036.016.006",
+    "it": "MGU iDrive 8 (software 036.016.006): conferma tu se è BDC3 o BCP prima del flash.",
+    "en": "MGU iDrive 8 (software 036.016.006): confirm whether it is BDC3 or BCP before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "62f101010000786c0101040600003f361e1006",
+   "records": [
+    "HWEL 0000786C_001.001.004",
+    "BTLD 00003F36_030.016.006"
+   ],
+   "variant": {
+    "code": "id7",
+    "family": "id7",
+    "confidence": "sure",
+    "software": "030.016.006",
+    "it": "MGU iDrive 7 (hardware 0000786C, software 030.016.006): variante impostata in automatico.",
+    "en": "MGU iDrive 7 (hardware 0000786C, software 030.016.006): variant set automatically."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "62f101010000786c0101040600003f36241006",
+   "records": [
+    "HWEL 0000786C_001.001.004",
+    "BTLD 00003F36_036.016.006"
+   ],
+   "variant": {
+    "code": null,
+    "family": "id8",
+    "confidence": "partial",
+    "software": "036.016.006",
+    "it": "MGU iDrive 8 (software 036.016.006): conferma tu se è BDC3 o BCP prima del flash.",
+    "en": "MGU iDrive 8 (software 036.016.006): confirm whether it is BDC3 or BCP before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "62f101010000786e0101040600003f361e1006",
+   "records": [
+    "HWEL 0000786E_001.001.004",
+    "BTLD 00003F36_030.016.006"
+   ],
+   "variant": {
+    "code": "id7",
+    "family": "id7",
+    "confidence": "sure",
+    "software": "030.016.006",
+    "it": "MGU iDrive 7 (hardware 0000786E, software 030.016.006): variante impostata in automatico.",
+    "en": "MGU iDrive 7 (hardware 0000786E, software 030.016.006): variant set automatically."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
+   "payload": "62f101010000786e0101040600003f36241006",
+   "records": [
+    "HWEL 0000786E_001.001.004",
+    "BTLD 00003F36_036.016.006"
+   ],
+   "variant": {
+    "code": null,
+    "family": "id8",
+    "confidence": "partial",
+    "software": "036.016.006",
+    "it": "MGU iDrive 8 (software 036.016.006): conferma tu se è BDC3 o BCP prima del flash.",
+    "en": "MGU iDrive 8 (software 036.016.006): confirm whether it is BDC3 or BCP before flashing."
+   },
+   "is_nbt": false,
+   "is_supported_mgu": true
+  },
+  {
    "payload": "",
    "error": "The SVK response is missing."
   },
