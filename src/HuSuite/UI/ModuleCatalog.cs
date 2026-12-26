@@ -29,6 +29,12 @@ namespace HuSuite.UI
         /// <summary>Never tried in a car: said on the tile, next to the version.</summary>
         public bool Untried { get; set; }
 
+        /// <summary>
+        /// The window is laid out for 96 dpi and leaves the scale to Windows (DpiUnawareGdiScaled), a mode a process takes
+        /// once at its start: the suite opens the module in a new instance of itself instead of in place of the home page.
+        /// </summary>
+        public bool ScaledByWindows { get; set; }
+
         /// <summary>Null: the module is not in the suite yet.</summary>
         public Func<Form>? Create { get; set; }
 
@@ -115,6 +121,7 @@ namespace HuSuite.UI
                 Version = AssemblyVersion(typeof(MguPlus.UI.MainForm).Assembly),
                 Repo = "deathwalker80/mgu-plus",
                 MutexName = "MGU-Plus-DeathWalkeR",
+                ScaledByWindows = true,
                 Create = () => new MguPlus.UI.MainForm(),
                 SetEnglish = en =>
                 {

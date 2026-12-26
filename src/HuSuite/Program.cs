@@ -1,5 +1,6 @@
 using System;
 using System.Diagnostics;
+using System.Linq;
 using System.Threading;
 using System.Windows.Forms;
 using HuSuite.Core;
@@ -14,6 +15,9 @@ namespace HuSuite
         /// <summary>Started again by the suite itself to go back to the home page after a module.</summary>
         private const string RestartArg = "--home";
 
+        /// <summary>Started again by the suite itself to open a module with its own scale mode; the module's id follows.</summary>
+        private const string ModuleArg = "--module";
+
         private static ApplicationContext _context = null!;
         private static Settings _settings = null!;
 
@@ -22,14 +26,21 @@ namespace HuSuite
 
         private static bool _restart;
 
+        /// <summary>Id of the module to open in the next instance (ModuleSpec.ScaledByWindows).</summary>
+        private static string _nextModule = "";
+
+        /// <summary>This instance was started to open one module, without the home page.</summary>
+        private static bool _direct;
+
         [STAThread]
         private static void Main(string[] args)
         {
             using var single = new Mutex(true, MutexName, out bool first);
-            bool waitPrevious = Array.IndexOf(args, SuiteUpdate.UpdatedArg) >= 0 || Array.IndexOf(args, RestartArg) >= 0;
+            bool waitPrevious = Array.IndexOf(args, SuiteUpdate.UpdatedArg) >= 0 || Array.IndexOf(args, RestartArg) >= 0
+                || Array.IndexOf(args, ModuleArg) >= 0;
             if (!first && waitPrevious)
             {
-                // started by the self-update or by "back to HU Suite Plus": the previous instance is closing, wait for it
+                // started by the self-update or by the suite itself: the previous instance is closing, wait for it
                 try
                 {
                     first = single.WaitOne(TimeSpan.FromSeconds(30));
@@ -47,7 +58,10 @@ namespace HuSuite
                 return;
             }
             SuiteUpdate.Cleanup();
-            Application.SetHighDpiMode(HighDpiMode.PerMonitorV2);
+            int at = Array.IndexOf(args, ModuleArg);
+            ModuleSpec? direct = at >= 0 && at + 1 < args.Length ? ModuleCatalog.All.FirstOrDefault(m => m.Id == args[at + 1]) : null;
+            _direct = direct != null;
+            Application.SetHighDpiMode(direct != null && direct.ScaledByWindows ? HighDpiMode.DpiUnawareGdiScaled : HighDpiMode.PerMonitorV2);
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             Application.SetUnhandledExceptionMode(UnhandledExceptionMode.CatchException);
@@ -58,18 +72,33 @@ namespace HuSuite
             };
             AppDomain.CurrentDomain.UnhandledException += (s, e) => Log.Write("ERROR: " + e.ExceptionObject);
 
-            var home = new SuiteForm(_settings, OpenModule);
-            _context = new ApplicationContext(home);
-            Application.Run(_context);
+            if (direct != null)
+            {
+                _context = new ApplicationContext();
+                if (OpenModule(direct))
+                {
+                    Application.Run(_context);
+                }
+                else
+                {
+                    // the reason was shown: back to the home page
+                    _restart = true;
+                }
+            }
+            else
+            {
+                _context = new ApplicationContext(new SuiteForm(_settings, OpenModule));
+                Application.Run(_context);
+            }
 
             _moduleMutex?.Dispose();
-            if (_restart)
+            if (_restart || _nextModule.Length > 0)
             {
-                // the mutex of the suite is released when Main ends: the new instance waits for it (RestartArg)
+                // the mutex of the suite is released when Main ends: the new instance waits for it (RestartArg, ModuleArg)
                 string? exe = Environment.ProcessPath;
                 if (exe != null)
                 {
-                    Process.Start(new ProcessStartInfo(exe, RestartArg) { UseShellExecute = false });
+                    Process.Start(new ProcessStartInfo(exe, _nextModule.Length > 0 ? ModuleArg + " " + _nextModule : RestartArg) { UseShellExecute = false });
                 }
             }
         }
@@ -78,6 +107,7 @@ namespace HuSuite
         /// Opens a module in place of the home page. The module window becomes the main window of the process; the
         /// home page is closed. When the module is closed the user chooses: back to the home page (a new, clean
         /// instance of the suite: nothing of the module keeps running in the background) or exit.
+        /// A module scaled by Windows is opened the same way by a new instance, started when this one ends.
         /// </summary>
         private static bool OpenModule(ModuleSpec m)
         {
@@ -98,6 +128,20 @@ namespace HuSuite
                     return false;
                 }
                 _moduleMutex = mx;
+            }
+            if (m.ScaledByWindows && !_direct)
+            {
+                // free again for the new instance, which takes it before it opens the module
+                _moduleMutex?.Dispose();
+                _moduleMutex = null;
+                _nextModule = m.Id;
+                Log.Write(m.Name + " " + m.Version + ": opened by a new instance of the suite, scaled by Windows");
+                if (_context.MainForm is SuiteForm open)
+                {
+                    open.StopDetection();
+                    open.Close();
+                }
+                return true;
             }
             Form form;
             try
@@ -135,6 +179,10 @@ namespace HuSuite
             }
             _context.MainForm = form;
             form.Show();
+            if (_direct)
+            {
+                form.Activate();
+            }
             home?.Close();
             return true;
         }

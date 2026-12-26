@@ -210,7 +210,7 @@ namespace HuSuite.Core
         public const string Mgu18HwelPrefix = "00005F3";
 
         /// <summary>Other iDrive 7 hardware, recognised only together with software 030 - mgu7/diag.py ID7_HWEL_030.</summary>
-        public static readonly string[] Id7Hwel030 = { "0000786A", "0000786C", "0000786E" };
+        public static readonly string[] Id7Hwel030 = { "0000786A", "0000786B", "0000786C", "0000786E", "00009537" };
 
         /// <summary>Port of detect_variant: same order of checks, same texts.</summary>
         public static MguVariant DetectVariant(Svk svk)

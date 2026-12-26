@@ -108,6 +108,16 @@ jobs:
             [Ci.Mouse]::mouse_event(0x0002, 0, 0, 0, [System.UIntPtr]::Zero)
             [Ci.Mouse]::mouse_event(0x0004, 0, 0, 0, [System.UIntPtr]::Zero)
           }
+          # scale mode of a window: -4 per monitor v2 (the suite), -5 scaled by Windows (MGU Plus)
+          Add-Type -Name Dpi -Namespace Ci -MemberDefinition @"
+          [DllImport("user32.dll")] public static extern System.IntPtr GetWindowDpiAwarenessContext(System.IntPtr w);
+          [DllImport("user32.dll")] public static extern bool AreDpiAwarenessContextsEqual(System.IntPtr a, System.IntPtr b);
+          "@
+          function Check-Scale($window, [int]$mode) {
+            $c = [Ci.Dpi]::GetWindowDpiAwarenessContext([System.IntPtr]$window.Current.NativeWindowHandle)
+            if (-not [Ci.Dpi]::AreDpiAwarenessContextsEqual($c, (New-Object System.IntPtr -ArgumentList $mode))) { throw "$($window.Current.Name): scale mode is not $mode" }
+            Write-Host "$($window.Current.Name): scale mode $mode"
+          }
           $settings = Join-Path $env:LOCALAPPDATA "HU-Suite-Plus"
           New-Item -ItemType Directory -Force $settings | Out-Null
           foreach ($lang in @("it", "en")) {
@@ -143,13 +153,40 @@ jobs:
               Start-Sleep -Seconds 8
               Click $w "Apri MGU Plus"
               $m = Find-Window "MGU Plus" 60
+              if ($m -eq $null) { throw "MGU Plus not shown" }
               Start-Sleep -Seconds 12
               Shot "2b-module-mgu-plus-$lang"
+              Check-Scale $m -5
               $m.GetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern).Close()
               Start-Sleep -Seconds 3
               $q = Find-Window "HU Suite Plus" 20
               Click $q "No"
               Start-Sleep -Seconds 3
+              # MGU Plus with the room of a 15.6" laptop at 150% (1920x1080 = 1280x720), then back to the home page
+              try { Set-DisplayResolution -Width 1280 -Height 720 -Force } catch { Write-Host "resolution not changed: $_" }
+              Start-Sleep -Seconds 2
+              $p = Start-Process out/HU-Suite-Plus.exe -PassThru
+              $w = Find-Window "HU Suite Plus" 60
+              if ($w -eq $null) { throw "home page not shown at 1280x720" }
+              Start-Sleep -Seconds 8
+              Shot "1-home-$lang-1280x720"
+              Check-Scale $w -4
+              Click $w "Apri MGU Plus"
+              $m = Find-Window "MGU Plus" 60
+              if ($m -eq $null) { throw "MGU Plus not shown at 1280x720" }
+              Start-Sleep -Seconds 12
+              Shot "2b-module-mgu-plus-$lang-1280x720"
+              $m.GetCurrentPattern([System.Windows.Automation.WindowPattern]::Pattern).Close()
+              Start-Sleep -Seconds 3
+              $q = Find-Window "HU Suite Plus" 20
+              Click $q "Yes"
+              Start-Sleep -Seconds 10
+              $h = Find-Window "by DeathWalkeR" 30 "MGU Plus"
+              if ($h -eq $null) { throw "home page not shown after MGU Plus" }
+              Check-Scale $h -4
+              Get-Process HU-Suite-Plus -ErrorAction SilentlyContinue | Stop-Process -Force
+              try { Set-DisplayResolution -Width 1920 -Height 1080 -Force } catch { Write-Host "resolution not changed: $_" }
+              Start-Sleep -Seconds 2
               # "No" closed the suite: started again for NBT Companion Classic
               $p = Start-Process out/HU-Suite-Plus.exe -PassThru
               $w = Find-Window "HU Suite Plus" 60
