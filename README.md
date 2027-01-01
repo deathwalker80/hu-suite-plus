@@ -4,16 +4,16 @@ One Windows program (a single `.exe`, nothing to install) for people who work on
 head unit is connected with the ENET cable and opens the right program for it. It brings together DeathWalkeR's single
 apps, which stay available on their own for those who work only on their own car.
 
-**Status: 0.5.7, not tested in a car yet.** The detection was checked against MGU Plus's own parser (420 SVK answers,
+**Status: 0.5.8, not tested in a car yet.** The detection was checked against MGU Plus's own parser (420 SVK answers,
 same result case by case) and against a simulated HSFZ gateway. MGU Plus 2.0.0 (C#) was checked against MGU Plus
 1.4.1 (Python) byte for byte and against a simulated MGU, see its repository.
 
 ## Modules
 
-| Module | Head units | In 0.5.7 | Source |
+| Module | Head units | In 0.5.8 | Source |
 |---|---|---|---|
-| NBT Companion | NBT EVO (ID4 / ID5 / ID6) - BMW, MINI, Toyota Supra | 1.3.8 | [deathwalker80/nbt-companion](https://github.com/deathwalker80/nbt-companion) |
-| NBT Companion Classic | Original NBT (2013-2016) - BMW, MINI | 1.1.10 | [deathwalker80/nbt-companion-classic](https://github.com/deathwalker80/nbt-companion-classic) |
+| NBT Companion | NBT EVO (ID4 / ID5 / ID6) - BMW, MINI, Toyota Supra | 1.3.9 | [deathwalker80/nbt-companion](https://github.com/deathwalker80/nbt-companion) |
+| NBT Companion Classic | Original NBT (2013-2016) - BMW, MINI | 1.1.11 | [deathwalker80/nbt-companion-classic](https://github.com/deathwalker80/nbt-companion-classic) |
 | Entry Plus | EntryNav2 / Entry Evo - BMW, MINI | 1.0.7 | [deathwalker80/entry-plus](https://github.com/deathwalker80/entry-plus) |
 | MGU Plus | MGU iDrive 7 / iDrive 8 - BMW, MINI, Toyota | 2.3.5 | [deathwalker80/mgu-plus](https://github.com/deathwalker80/mgu-plus) |
 | Car Image Plus (extra) | Picture of the car on NBT EVO (ID6) - BMW, MINI. Not tried in a car yet | 0.1.1 | [deathwalker80/car-image-plus](https://github.com/deathwalker80/car-image-plus) |
