@@ -62,8 +62,8 @@ namespace HuSuite.UI
             {
                 Id = ModuleIds.NbtEvo,
                 Name = "NBT Companion",
-                UnitsIt = "NBT EVO (ID4 / ID5 / ID6) - BMW, MINI, Toyota Supra",
-                UnitsEn = "NBT EVO (ID4 / ID5 / ID6) - BMW, MINI, Toyota Supra",
+                UnitsIt = "NBT EVO (ID5 / ID6) - BMW, MINI, Toyota Supra",
+                UnitsEn = "NBT EVO (ID5 / ID6) - BMW, MINI, Toyota Supra",
                 Version = AssemblyVersion(typeof(NbtCompanion.UI.MainForm).Assembly),
                 Repo = "deathwalker80/nbt-companion",
                 MutexName = "NBT-Companion-DeathWalkeR",
